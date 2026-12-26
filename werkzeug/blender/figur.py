@@ -187,7 +187,7 @@ def teddy(x,z,Yb,n,te):
     g_=np.abs(n)**4;g_/=g_.sum(1,keepdims=True);c=lage(x,z)*g_[:,1:2]+lage(y+300,z)*g_[:,0:1]+lage(x+600,y)*g_[:,2:3];mi=np.median(FELL.reshape(-1,3),0);c=mi+(c-mi)*.62
     c=c*np.clip(.97+.07*n[:,2]+.03*n[:,1],.84,1.05)[:,None]*(1-.16*np.exp(-((z-300)/16.)**2)*(~np.isin(te,['armR','armL'])))[:,None]
     def male(c,w_,f): w_=w_[:,None];return c*(1-w_)+np.array(f,float)*w_
-    kn=(z<150)&(n[:,1]>.1)&(x>90);c=male(c,kn*.8*(1-glatt(13.5,19.,np.hypot(x-158,z-82))),(52,84,128));ko=np.isin(te,['kopf','hals'])&(z<306);vo=n[:,1]>.02;GE=(92,176,226);DU=(30,42,66)
+    kn=(z<150)&(n[:,1]>.1)&(x>90);c=male(c,kn*.85*(1-glatt(25.,33.,np.hypot(x-158,z-82))),(44,72,112));ko=np.isin(te,['kopf','hals'])&(z<306);vo=n[:,1]>.02;GE=(92,176,226);DU=(30,42,66)
     ell=lambda cx_,cz_,a_,b_:np.hypot((x-cx_)/a_,(z-cz_)/b_)
     ohr=(z<150)&(n[:,1]>.35)&(np.abs(x)>118);c=male(c,ohr*.75*(1-glatt(.8,1.05,ell(np.sign(x)*152,86,30,31))),(122,178,214))
     e=ell(0,217,64,55);sn=ko&vo;f_=sn*(1-glatt(.97,1.0,e));ton=np.clip(1.02-.10*np.maximum(0,(z-225)/50),.86,1.04);c=c*(1-f_[:,None])+np.array(GE)*ton[:,None]*f_[:,None];c=male(c,sn*(1-glatt(.012,.034,np.abs(e-1.))),DU)
@@ -366,14 +366,32 @@ mo.vertex_groups.new(name='Kopf').add(list(range(len(MV))),1,'REPLACE')
 if not MUND: bpy.data.objects.remove(mo);mo=None
 kn_=None
 if N.endswith('bobo'):
-    # Knopf im linken Ohr: kleine Messingkuppel mit Rand, ohne Schrift, sitzt auf dem Fell und geht mit dem Kopf mit
-    kx,kz=158.,82.;zv=M['sohle']-V[:,2];from mathutils.bvhtree import BVHTree;ky=BVHTree.FromPolygons(V.tolist(),[tuple(q.vertices) for q in m.polygons]).ray_cast(Vector((kx,400,M['sohle']-kz)),Vector((0,-1,0)))[0][1];KV=[];KT=[];nk=24;RK=[(0,7.2),(5,6.6),(9,4.6),(11.2,3.4),(13,4.4),(14.2,3.2),(14.4,-4)]
-    for r_,h_ in RK: KV+=[(kx+r_*s_,ky+h_,M['sohle']-(kz-r_*c_)) for s_,c_ in((math.sin(w*2*math.pi/nk),math.cos(w*2*math.pi/nk)) for w in range(nk))]
-    for a in range(len(RK)-1):
-        for w in range(nk): i,j_=a*nk+w,a*nk+(w+1)%nk;KT+=[(i,i+nk,j_+nk),(i,j_+nk,j_)]
-    kn_=netz('Knopf',np.array(KV),np.array(KT));bm_=bmesh.new();bm_.from_mesh(kn_.data);bmesh.ops.remove_doubles(bm_,verts=bm_.verts,dist=1e-5);bmesh.ops.recalc_face_normals(bm_,faces=bm_.faces);bm_.to_mesh(kn_.data);bm_.free();mt_=bpy.data.materials.new('Knopf');mt_.use_nodes=True;bs_=mt_.node_tree.nodes['Principled BSDF'];bs_.inputs['Base Color'].default_value=(.68,.36,.045,1);bs_.inputs['Metallic'].default_value=0;bs_.inputs['Roughness'].default_value=.3;kn_.data.materials.append(mt_);[setattr(q_,'use_smooth',True) for q_ in kn_.data.polygons]
-    kn_.vertex_groups.new(name='Kopf').add(list(range(len(kn_.data.vertices))),1,'REPLACE');print('Knopf',kx,round(float(ky),1),kz)
-for q in [q for q in(o,mo,kn_) if q]: q.parent=ar;md=q.modifiers.new('Skelett','ARMATURE');md.object=ar
+    # Knopf im linken Ohr wie in den Zeichnungen: grosser Goldknopf mit gelbem Faehnchen, beides ohne Schrift. Hinten sitzt der Gegenknopf
+    from mathutils.bvhtree import BVHTree
+    kx,kz=158.,82.;BV=BVHTree.FromPolygons(V.tolist(),[tuple(q.vertices) for q in m.polygons]);trifft=lambda x_,z_,s_:(lambda h_:None if h_[0] is None else float(h_[0][1]))(BV.ray_cast(Vector((x_,400*s_,M['sohle']-z_)),Vector((0,-s_,0))))
+    ky,kh=trifft(kx,kz,1),trifft(kx,kz,-1);kn_=[];nk=32
+    def teil(name,KV,KT,farbe,rau):
+        q=netz(name,np.array(KV),np.array(KT));bm_=bmesh.new();bm_.from_mesh(q.data);bmesh.ops.remove_doubles(bm_,verts=bm_.verts,dist=1e-5);bmesh.ops.recalc_face_normals(bm_,faces=bm_.faces);bm_.to_mesh(q.data);bm_.free();mt_=bpy.data.materials.new(name);mt_.use_nodes=True;bs_=mt_.node_tree.nodes['Principled BSDF'];bs_.inputs['Base Color'].default_value=(*farbe,1);bs_.inputs['Metallic'].default_value=0;bs_.inputs['Roughness'].default_value=rau;q.data.materials.append(mt_);[setattr(p_,'use_smooth',True) for p_ in q.data.polygons];q.vertex_groups.new(name='Kopf').add(list(range(len(q.data.vertices))),1,'REPLACE');kn_.append(q)
+    KV=[];KT=[]
+    for y0_,s_,g_ in((ky+7,1,1.),(kh,-1,.8)):
+        n0=len(KV);RK=[(0,15),(8,14),(14,11),(18,7.6),(20,6.6),(22.5,8.2),(25,7.),(26,3.),(26,-12)]
+        for r_,h_ in RK: KV+=[(kx+g_*r_*math.sin(w*2*math.pi/nk),y0_+s_*h_*g_,M['sohle']-(kz-g_*r_*math.cos(w*2*math.pi/nk))) for w in range(nk)]
+        for a in range(len(RK)-1):
+            for w in range(nk): i,j_=n0+a*nk+w,n0+a*nk+(w+1)%nk;KT+=[(i,i+nk,j_+nk),(i,j_+nk,j_)]
+    teil('Knopf',KV,KT,(.80,.42,.04),.25)
+    # Faehnchen: Stoffband, vom Knopf nach aussen ueber den Ohrrand, leicht gewellt
+    KV=[];KT=[];na,nb=16,5;lang,hoch=86.,40.;wi=math.radians(14)
+    for d_ in(0,3.2):
+        for a in range(na+1):
+            for w in range(nb+1):
+                l_=a/na*lang-6;q_=(w/nb-.5)*hoch;x_=kx+l_*math.cos(wi)-q_*math.sin(wi);z_=kz+l_*math.sin(wi)+q_*math.cos(wi);KV.append((x_,ky+5.5+d_-max(0,l_-30)**1.5*.030+2.2*math.sin(l_*.10),M['sohle']-z_))
+    n1=(na+1)*(nb+1);ix=lambda a,w:a*(nb+1)+w
+    for a in range(na):
+        for w in range(nb): f_=[ix(a,w),ix(a+1,w),ix(a+1,w+1),ix(a,w+1)];KT+=[(f_[0],f_[1],f_[2]),(f_[0],f_[2],f_[3]),(n1+f_[0],n1+f_[2],n1+f_[1]),(n1+f_[0],n1+f_[3],n1+f_[2])]
+    rd=[ix(a,0) for a in range(na+1)]+[ix(na,w) for w in range(1,nb+1)]+[ix(a,nb) for a in range(na-1,-1,-1)]+[ix(0,w) for w in range(nb-1,0,-1)]
+    for i,j_ in zip(rd,rd[1:]+rd[:1]): KT+=[(i,j_,n1+j_),(i,n1+j_,n1+i)]
+    teil('Fahne',KV,KT,(1.,.62,.0),.7);print('Knopf',kx,round(ky,1),round(kh,1),kz)
+for q in [q for q in(o,mo,*(kn_ or [])) if q]: q.parent=ar;md=q.modifiers.new('Skelett','ARMATURE');md.object=ar
 # ---------- Bewegungen. Drehungen in Koerperachsen: x = nicken (minus = nach vorn), y = seitlich, z = drehen
 ar.animation_data_create();RQ={b.name:b.matrix_local.to_quaternion() for b in am.bones};rad=math.radians
 def dreh(x=0,y=0,z=0): return Quaternion((0,0,1),rad(z))@Quaternion((0,1,0),rad(y))@Quaternion((1,0,0),rad(x))
