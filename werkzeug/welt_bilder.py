@@ -3,16 +3,18 @@ Aufruf im Hauptordner: python3 werkzeug/welt_bilder.py [name ...]   Szenen stehe
 import os,sys,cv2,numpy as np
 W=os.path.dirname(os.path.abspath(__file__));os.chdir(os.path.dirname(W));sys.path.insert(0,W)
 from concurrent.futures import ProcessPoolExecutor
-from comic import *;from welt import WELT
+from comic import *;from welt import WELT;from zeichnungen import ZU,passend,ohne_foto
 def mach(s):
-    im=cv2.imread(s['datei']);
-    if s.get('schnitt'): x0,y0,x1,y1=s['schnitt'];h,w=im.shape[:2];im=im[int(y0*h):int(y1*h),int(x0*w):int(x1*w)]
-    f=1360/max(im.shape[:2]);im=cv2.resize(im,None,fx=f,fy=f,interpolation=cv2.INTER_AREA if f<1 else cv2.INTER_CUBIC);h,w=im.shape[:2]
-    q=heller(im) if not s.get('dunkel') else im;
-    if s.get('kontrast'): L=cv2.cvtColor(q,cv2.COLOR_BGR2LAB);L[...,0]=cv2.createCLAHE(1.7,(4,4)).apply(L[...,0]);q=cv2.cvtColor(L,cv2.COLOR_LAB2BGR)
-    ti=tusche(q,schwarz=s.get('schwarz',.27))
-    if s.get('zeichnung'): z=cv2.resize(cv2.imread(s['zeichnung'],0),(w,h),interpolation=cv2.INTER_AREA);ti=z.astype(np.float32)/255
-    bu=cv2.resize(cv2.imread(s['bunt']),(w,h),interpolation=cv2.INTER_AREA) if s.get('bunt') else farbe(q,ti)
+    n=os.path.basename(s['datei'])[:-4];gross=lambda x,z:cv2.resize(x,z,interpolation=cv2.INTER_CUBIC)
+    if n in ZU or s.get('ort'):
+        # Eigene Zeichnungen aus assets/animation
+        if s.get('ort'): bu,t=ohne_foto(s['ort']);im=bu
+        else: im,t,bu,_=passend(n)
+        f=1360/max(bu.shape[:2]);z=(int(bu.shape[1]*f),int(bu.shape[0]*f));im,t,bu=gross(im,z),gross(t,z),gross(bu,z);w,h=z;ti=((cv2.cvtColor(t,cv2.COLOR_BGR2GRAY).astype(np.float32)-12)/232).clip(0,1)
+    else:
+        im=cv2.imread(s['datei']);f=1360/max(im.shape[:2]);im=cv2.resize(im,None,fx=f,fy=f,interpolation=cv2.INTER_AREA if f<1 else cv2.INTER_CUBIC);h,w=im.shape[:2];q=heller(im)
+        if s.get('kontrast'): L=cv2.cvtColor(q,cv2.COLOR_BGR2LAB);L[...,0]=cv2.createCLAHE(1.7,(4,4)).apply(L[...,0]);q=cv2.cvtColor(L,cv2.COLOR_LAB2BGR)
+        ti=tusche(q,schwarz=s.get('schwarz',.27));bu=farbe(q,ti)
     hi=himmel(im) if s.get('himmel',1) else np.zeros((h,w),np.float32);wa=np.zeros((h,w),np.float32)
     if s.get('wasser'):
         cv2.fillPoly(wa,[np.array([[int(x*w),int(y*h)] for x,y in p],np.int32) for p in s['wasser']],1.);wa=cv2.GaussianBlur(wa,(0,0),8)

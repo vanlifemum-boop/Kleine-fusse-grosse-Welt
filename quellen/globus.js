@@ -5,7 +5,7 @@ const ruhig=matchMedia('(prefers-reduced-motion: reduce)').matches;
 async function start(el){
   const lw=el.querySelector('canvas'),kn=[...document.querySelectorAll('[data-lon]')],ziele=kn.map(k=>{const z={id:k.dataset.ziel,lon:+k.dataset.lon,lat:+k.dataset.lat,k};z.n=pos(z.lon,z.lat,1);return z});
   const r=new THREE.WebGLRenderer({canvas:lw,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,KLEIN?1.5:2));r.setClearColor('#bfe6f8');
-  const sz=new THREE.Scene(),kam=new THREE.PerspectiveCamera(32,1,.05,200),{g,sonne,comic}=await erde(r);sz.add(g);const kugel=g.children[0];
+  const sz=new THREE.Scene(),kam=new THREE.PerspectiveCamera(32,1,.05,200),{g,sonne,scharf}=await erde(r);sz.add(g);scharf();const kugel=g.children[0];
   // Bruecken zwischen den Orten, dazu ein Lichtpunkt, der sie abfaehrt
   const reihe=['sylt','hamburg','danzig','salzburg','venedig','rom','florenz','pisa','genua','paris'].map(i=>ziele.find(z=>z.id===i)).filter(Boolean),B=reihe.map((a,i)=>{const b=reihe[(i+1)%reihe.length],m=bogen([a.lon,a.lat],[b.lon,b.lat]);m.material.opacity=.8;g.add(m);return m});
   const licht=new THREE.Mesh(new THREE.SphereGeometry(.018,16,12),new THREE.MeshBasicMaterial({color:'#ffffff'}));g.add(licht);
@@ -25,7 +25,7 @@ async function start(el){
   const ORT={sylt:[-78,-52],hamburg:[-112,22],danzig:[70,-26],paris:[-84,14],salzburg:[88,-26],venedig:[112,16],florenz:[128,82],genua:[-98,44],pisa:[-66,112],rom:[28,108]};
   const sch=el.querySelector('.globus-schilder');ziele.forEach(z=>{z.s=document.createElement('span');const[ox,oy]=ORT[z.id]||[0,-50];z.ox=ox;z.oy=oy;z.g=document.createElement('i');z.u=document.createElement('u');z.i=new Image(58,58);z.i.alt='';z.i.src=z.k.dataset.bild;z.b=document.createElement('b');z.b.textContent=z.k.dataset.name;z.g.append(z.i,z.b);z.s.append(z.u,z.g);sch.append(z.s)});
   let l0=performance.now(),T=0;
-  function bild(t){if(!sicht)return;requestAnimationFrame(bild);const dt=Math.max(0,Math.min(.05,(t-l0)/1000));l0=t;T+=dt;comic.value=ruhig?1:Math.min(1,Math.max(0,(T-1)/2.4));
+  function bild(t){if(!sicht)return;requestAnimationFrame(bild);const dt=Math.max(0,Math.min(.05,(t-l0)/1000));l0=t;T+=dt;
     if(!zieht&&!ruhig){zl+=vl;zb=Math.max(-70,Math.min(80,zb+vb));vl*=.93;vb*=.93}
     const f=ruhig?1:1-Math.exp(-dt*2.8);lon+=(zl-lon)*f;lat+=(zb-lat)*f;dist+=((W/H<.8?R+(zd-R)*1.35:zd)-dist)*f;
     const nah=Math.min(1,Math.max(0,(12-dist)/5));kam.position.copy(pos(lon,Math.max(-80,lat-nah*11),dist));kam.lookAt(v.copy(pos(lon,lat,R*nah)));
