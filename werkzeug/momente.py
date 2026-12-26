@@ -4,6 +4,47 @@ Nur schreiben, was auf dem Bild zu sehen ist oder was nachweislich stimmt."""
 # Bilder mit viel leerem Rand: nur diesen Ausschnitt zeigen (Seitenverhaeltnis, Lage)
 SCHNITT={'leba-kreuz.jpg':('1/1','50% 12%')}
 MOMENTE=dict(
+billund=[
+('legoland-eingang.jpg','Die Mauer ist noch nicht fertig','Über dem Eingang bauen Figuren an einer Mauer aus riesigen Steinen. Eine trägt einen blauen Stein, eine andere einen grünen. Und eine schwingt sich am Seil vorbei! Findet ihr alle?'),
+('legoland-safari.jpg','Achtung, Nashorn!','Das Auto hat Streifen wie ein Zebra, und Thadeo sitzt am Lenkrad. Da vorn stehen zwei Nashörner. Keine Angst, sie beißen nicht. Sie bestehen aus lauter kleinen Steinen.'),
+('legoland-bank.jpg','Ist hier noch frei?','Fünf Mädchen aus Lego sind schon da, und auf der Bank sitzt ein großer Husky. Thadeo hat sich dazugesetzt. Wer auf diesem Bild ist aus Steinen, wer aus Plüsch und wer echt?'),
+('legoland-drache.jpg','Frisch geschlüpft','Dieser rote Drache hat noch ein Stück Eierschale auf dem Kopf. Ein paar Zähne hat er schon! Auf dem Rücken trägt er einen blauen Sattel mit gelben Gurten. Thadeo hat sich lieber einen Platz auf seinem Bein ausgesucht.'),
+('legoland-taucher.jpg','Ein Taucher aus Steinen','Das Wasser ist echt, aber der Taucher ist aus Lego. Mit seinem gelben Fahrzeug saust er über den Meeresboden. Thadeo steht ganz still und schaut zu. Was sucht er da unten wohl?'),
+('legoland-pirat.jpg','Ein höflicher Pirat','Er hat einen Totenkopf auf dem Hut und einen langen gelben Säbel in der Hand. An der Tür steht Velkommen. Das ist Dänisch und heißt Willkommen. So schlimm kann er also nicht sein.'),
+('legoland-burg.jpg','Thadeo sitzt im Kamin','Oben liegt ein grüner Drache und macht es sich gemütlich. Unten halten zwei Ritter mit Löwen auf der Brust Wache. Und neben Thadeo liegen zwei gepunktete Eier. Wer da wohl bald schlüpft?')],
+muenchehagen=[
+('muenchehagen-mit-dir.jpg','Bloß nicht umdrehen!','Hinter uns steht ein T-Rex und zeigt alle seine Zähne. Daneben reckt ein Langhals den Kopf in den Himmel. Und was macht Thadeo? Der guckt ganz gelassen zur Seite.'),
+('muenchehagen-dinosaurier.jpg','Vor der Tür steht einer','Noch bevor man hineingeht, reißt ein T-Rex das Maul auf. Schaut euch seine Arme an! Im Vergleich zu den Beinen sind sie winzig.'),
+('muenchehagen-dinofamilie.jpg','Ein Ei ist noch frei','Die Mama ist groß und orange, und ihr Baby schaut gerade aus der Schale. Daneben hat Thadeo Platz genommen. Welches Tier würdet ihr gern ausbrüten?'),
+('muenchehagen-mammut.jpg','Der hier ist kein Dinosaurier','Dieser Riese ist ein Mammut. Einen Dinosaurier hat er nie gesehen, denn dazwischen liegen viele Millionen Jahre. Mit seinem dicken Fell blieb das Mammut auch in der Eiszeit schön warm.'),
+('muenchehagen-thadeo.jpg','Nur der Kopf','Allein dieser Schädel ist größer als Thadeo. An den Zähnen erkennt man, was ein Dinosaurier gefressen hat. Spitze Zähne sind für Fleisch, flache für Blätter. Was gab es wohl bei diesem hier?')],
+cuxhaven=[
+('nordsee-watt-buddeln.jpg','Eine Badewanne im Watt','Thadeo gräbt, und das Loch läuft ganz von allein voll. Im Schlick steckt nämlich überall Wasser. Blaue Schaufel, grüne Schaufel und ein buntes Schiff: Jetzt kann die Reise losgehen.'),
+('nordsee-watt-weite.jpg','Wo ist das Meer?','Es ist Ebbe, und das Wasser ist weit weggelaufen. Die kleinen Punkte ganz hinten sind Menschen. Sie spazieren auf dem Meeresboden. Und rechts in der Pfütze buddelt jemand. Erkennt ihr ihn?'),
+('nordsee-wikinger.jpg','Ein Wikingermädchen aus Holz','Es hat gelbe Zöpfe, einen Helm mit Hörnern und ein eigenes Schiff. Die echten Wikinger trugen wahrscheinlich gar keine Hörner. Das haben sich Leute erst viel später ausgedacht.'),
+('nordsee-kapitaen.jpg','Der Kapitän macht Pause','Weiße Mütze, goldener Anker: So sieht ein Kapitän aus. Auch wenn sein Schiff gerade ein Auto ist. Und jeder Kapitän braucht unterwegs etwas zu essen.')],
+hamburg=[
+('hamburg-schiffsschraube.jpg','So groß ist eine Schiffsschraube','Mit so einer Schraube schiebt sich ein großes Schiff durchs Meer. Sonst dreht sie sich tief unter Wasser, und niemand sieht sie. Thadeo und Bobo sehen daneben ganz klein aus.'),
+('hamburg-bobo-faehre.jpg','Bobo fährt mit','Draußen ist die Elbe, drinnen ist es warm. Wer vom Schauen müde ist, kuschelt sich einfach an. Seht ihr das gelbe Fähnchen in Bobos Ohr?'),
+('hamburg-dockland.jpg','Ein Haus will losfahren','Dieses Haus heißt Dockland. Es ist schräg wie ein Schiff und ragt weit über die Elbe. Außen führt eine lange Treppe bis hinauf auf das Dach. Dort oben darf jeder stehen.'),
+('hamburg-circustrommel.jpg','Bobo macht Zirkus','Auf der dicken Trommel steht Circus Roncalli. Bobo hat sich obendrauf gesetzt, und Thadeo steht daneben wie ein Zirkusdirektor. Welche Nummer würdet ihr vorführen?')],
+sylt=[
+('sylt-morsum-kliff.jpg','Rot wie ein rostiger Nagel','Am Morsum-Kliff ist die Erde rot, weil Eisen darin steckt. Und Eisen rostet. Manche Schichten hier sind bis zu zehn Millionen Jahre alt. Damit das Kliff heil bleibt, laufen alle nur auf den Wegen.'),
+('sylt-rote-erde.jpg','Kapuze auf','Das Gras hält sich am Hang fest, und der Boden leuchtet orange. Thadeo lacht, obwohl der Wind pustet. Woran seht ihr, dass es an diesem Tag kalt war?'),
+('sylt-mit-dir.jpg','Rote Mütze, blaue Kapuze','Auf Sylt weht fast immer Wind. Darum haben wir beide etwas auf dem Kopf. Hinter uns fängt das Watt an.'),
+('sylt-austernpfad.jpg','Der Ellenbogen von Sylt','Diese Tafel zeigt den Norden der Insel. Oben streckt Sylt einen langen Arm ins Meer, und der heißt wirklich Ellenbogen. Der Weg hier heißt Austernpfad und erzählt von den Austern im Watt.'),
+('sylt-aquarium.jpg','Auge in Auge','Eine Meeresschildkröte hat keine Füße, sondern Flossen. An Land kommt sie nur langsam voran. Im Wasser sieht es aus, als würde sie fliegen.')],
+wien=[
+('wien-hundertwasserhaus.jpg','Ein Haus ohne Lineal','Blau, Gelb, Rot und Weiß: Hier sieht jede Wohnung anders aus. Der Künstler Friedensreich Hundertwasser mochte keine geraden Linien. Darum schlängeln sich sogar die Streifen zwischen den Stockwerken. Welches Fenster wäre eures?'),
+('wien-dach-mit-dir.jpg','Mit dem Kopf am Dach','Gleich hinter dem Gitter beginnt das Dach vom Stephansdom. Es besteht aus ungefähr 230.000 bunten Ziegeln, wie ein riesiges Puzzle. Links über Mamas Mütze versteckt sich ein Adler. Findet ihr ihn?'),
+('wien-pummerin.jpg','Schwer wie vier Elefanten','Die Pummerin ist die größte Glocke in ganz Österreich. Lest mal auf der Tafel nach: Sie ist mehr als drei Meter hoch und wiegt über 20.000 Kilogramm. Und sie singt immer nur einen Ton, das C.'),
+('wien-muenze-kurbeln.jpg','Zehnmal kurbeln','In diesem Automaten wird eine kleine Kupfermünze platt gedrückt. Danach ist ein Bild vom Stephansdom darauf. Dafür muss man die Kurbel zehnmal herumdrehen. Thadeo stemmt sich mit aller Kraft dagegen.'),
+('wien-mozarthaus.jpg','Wer ist der rote Kopf?','Es ist nur ein Schatten, und trotzdem erkennt man ihn am Zopf: Wolfgang Amadeus Mozart. In Salzburg kam er zur Welt. In diesem Haus in Wien hat er später gewohnt und Musik geschrieben.'),
+('wien-rote-hand.jpg','Wohin zeigt die Hand?','Diese rote Hand ist größer als die Autos dahinter und hat ganz viele Löcher. Der Finger zeigt genau auf einen Baum. Was könnte dort versteckt sein?'),
+('wien-handbank.jpg','Laufen auf einer Hand','Gleich daneben liegt noch eine Hand, diesmal flach wie ein Tisch. Man kann darauf herumlaufen und sich sogar an den Daumen lehnen. Thadeo hüpft gerade auf einem Bein.'),
+('wien-bunte-treppe.jpg','Eine Treppe wie ein Flickenteppich','Gelbe Steine, rote Steine und dazwischen ein blauer Streifen: Keine Stufe sieht aus wie die andere. Thadeo flitzt so schnell herunter, dass die Kamera kaum mitkommt.'),
+('wien-kunsthaus.jpg','Ein Haus im Schachbrettkleid','Auch dieses Haus hat Hundertwasser gestaltet. Es ist ein Museum. Unten steht eine Säule, die aussieht wie bunte Perlen übereinander. Eine davon glänzt wie ein Spiegel.'),
+('wien-nixe.jpg','Eine Nixe an der Hauswand','Sie schwimmt im Kreis, und das Wasser dreht sich mit. Solche kleinen Bilder übersieht man leicht, wenn man nur geradeaus schaut. Thadeo hat genau hingeguckt.')],
 danzig=[
 ('danzig-gdansk-buchstaben.jpg','Eine Stadt aus Buchstaben','GDAŃSK steht hier so groß am Wasser, dass man sich in den ersten Buchstaben stellen kann. So heißt Danzig auf Polnisch. Der kleine Strich über dem N macht es weich, wie das gn in Champignon.'),
 ('danzig-rieseneis.jpg','Ein Eis wie ein Turm','Hinten steht der Turm vom Rathaus, vorn das Eis von Thadeo. Auf dem Bild sind beide fast gleich hoch! In Wirklichkeit misst der Turm über 80 Meter, und ganz oben steht ein goldener König. Und was hat Thadeo wohl lieb? Schaut auf sein T-Shirt!'),
@@ -58,9 +99,17 @@ koeln=[
 ('koeln-muenze-praegen.jpg','Aus fünf Cent wird ein Dom','Vorn am Dom steht eine Maschine mit Zahnrädern und Kurbel. Oben kommt ein Fünf-Cent-Stück hinein. Dann kurbeln, kurbeln, kurbeln, und zwei Walzen drücken ein neues Bild hinein. Heraus fällt eine ovale Münze. Findet ihr sie? Der Hase mit dem Zylinder hält sie schon in den Händen.'),
 ('koeln-von-oben-mit-dir.jpg','Alles ein bisschen schief','Der Dom ist gar nicht schief, Mama hat nur das Telefon schräg gehalten. Neben den zwei Spitzen steht noch eine Kirche mit einem dicken Turm. Sie heißt Groß St. Martin. Wie viele Schiffe zählt ihr auf dem Rhein?')],
 salzburg=[
+('salzburg-schach.jpg','Schach mit beiden Armen','Auf dem Kapitelplatz muss man die Figuren richtig schleppen. Thadeo trägt gerade einen Bauern. Dahinter glänzt eine riesige goldene Kugel, und ganz oben steht ein Mann. Wie ist er wohl da hinaufgekommen?'),
+('salzburg-mozart-mit-dir.jpg','Mozart zum Anfassen','Weiße Perücke, roter Mantel und ein freundliches Lächeln: Diese große Figur soll Mozart sein. Und wer steht da noch? Ein schwarzer Schatten, der in einem Buch liest.'),
 ('salzburg-kleine-geige.jpg','Konzert auf dem Bett','Lederhose an, Geige unters Kinn, los geht’s! In Salzburg kam Wolfgang Amadeus Mozart zur Welt. Er hat schon als kleiner Junge Geige gespielt, und seine Kindergeige kann man in seinem Geburtshaus anschauen. Wer guckt da eigentlich unter der Bettdecke hervor?'),
 ('salzburg-hellbrunn.jpg','Halb Adler, halb Löwe','In Hellbrunn sitzt ein Greif aus Stein auf der Mauer. Vorn ist er ein Adler, hinten ein Löwe. Thadeo ist hinaufgeklettert, und ein Teddy durfte auch mit aufs Bild.'),
-('salzburg-winter.jpg','Kopf an Kopf','Die Bäume haben noch keine Blätter, aber die Sonne wärmt schon die Nase. Und zu zweit ist es sowieso wärmer.')],
+('salzburg-winter.jpg','Kopf an Kopf','Die Bäume haben noch keine Blätter, aber die Sonne wärmt schon die Nase. Und zu zweit ist es sowieso wärmer.'),
+'## untersberg|Auf den Untersberg',
+('salzburg-seilbahn.jpg','Acht Minuten in der Luft','So lange schwebt die Untersbergbahn nach oben, ungefähr 1300 Meter hoch. Die Gondel hängt an dicken Seilen aus Stahl. Seht ihr die andere? Sie kommt uns gerade entgegen.'),
+('salzburg-untersberg.jpg','Oben ist noch Winter','Der Schnee ist ganz glatt getreten. Da helfen nur kleine Schritte. Links hinter dem Zaun liegt das Tal, und der Fluss sieht aus wie ein dünner heller Faden.'),
+'## mammut|Das Mammut von Siegsdorf',
+('siegsdorf-mammut-mit-dir.jpg','Klettern verboten!','Das steht auf dem kleinen Schild. In Siegsdorf in Bayern haben zwei Schüler 1975 echte Mammutknochen entdeckt. Zehn Jahre lang haben sie es geheim gehalten. Heute steht hier dieses Mammut, und Thadeo passt mit seiner braunen Mütze gut dazu.'),
+('siegsdorf-eiszeitwand.jpg','Ein Blick unter die Wiese','So sieht es tief unter unseren Füßen aus. Ganz oben liegt dunkle Erde, darunter kommen Sand und Kies in Streifen. Je weiter unten, desto älter. Findet ihr die gelbe Spitze?')],
 kaschubei=[
 ('kaschubei-see-mit-schaukel.jpg','Die Bank, die schaukelt','Im Frühling sind die Bäume noch kahl, und das Wasser ist ganz still. Rechts hängt eine Bank an Ketten. So kann die ganze Familie auf einmal schaukeln. Links am Ufer hängt noch eine kleine Schaukel. Findet ihr sie?'),
 ('kaschubei-kajak-mit-dir.jpg','Mama hinten, Thadeo vorn','Im Kajak paddeln beide im gleichen Takt. Sonst dreht sich das Boot im Kreis. Die orange Weste behält Thadeo die ganze Zeit an, denn sie trägt ihn, falls er ins Wasser plumpst.'),
@@ -70,7 +119,8 @@ kaschubei=[
 drachenfels=[
 ('drachenfels-mit-dir.jpg','Der Löwe auf dem Felsen','Thadeo sitzt oben an der alten Burgmauer, mit Löwenmütze. Die Burg ist mehr als 850 Jahre alt. Von ihr steht nur noch ein Rest, aber der ist ziemlich dick.'),
 ('drachenfels-rheinblick.jpg','Der Rhein von oben','Unten liegt der Rhein, und mitten im Fluss schwimmt eine Insel. Von hier aus sehen die Schiffe aus wie Spielzeug in der Badewanne.'),
-('drachenfels-drachenburg.jpg','Ein Schloss zwischen den Zweigen','Das ist Schloss Drachenburg. Es sieht aus wie aus der Ritterzeit, ist aber erst ungefähr 140 Jahre alt. In nur zwei Jahren war es fertig. Der Mann, der es bauen ließ, hat nie darin gewohnt! Wie viele Türmchen zählt ihr?')],
+('drachenfels-drachenburg.jpg','Ein Schloss zwischen den Zweigen','Das ist Schloss Drachenburg. Es sieht aus wie aus der Ritterzeit, ist aber erst ungefähr 140 Jahre alt. In nur zwei Jahren war es fertig. Der Mann, der es bauen ließ, hat nie darin gewohnt! Wie viele Türmchen zählt ihr?'),
+('drachenfels-drachenfenster.jpg','Ein Drache im Fenster','Dieses bunte Fenster ist drinnen in Schloss Drachenburg. Es gehört zu einer uralten Heldensage, den Nibelungen. Unten liegt der Drache mit offenem Maul. Findet ihr auch seine Krallen?')],
 metz=[
 ('metz-graoully.jpg','Ein Drache über der Straße','Er heißt Graoully und hängt in Metz zwischen den Häusern. Die Sage erzählt, dass er mit lauter Schlangen in der alten Arena gewohnt hat. Dann kam der heilige Clemens und brachte ihn zum Fluss. Unten läuft ein Streifen aus bunten Steinen. Welche Farbe ist eure liebste?'),
 ('metz-deutsches-tor.jpg','Burg, Tor und Brücke','Das Deutsche Tor ist alles auf einmal, und es ist fast 800 Jahre alt. Wer von hier in die Stadt wollte, musste mitten hindurch. Unten fließt die Seille. Seht ihr den dicken Turm noch einmal im Wasser?'),
@@ -136,6 +186,7 @@ camper=[
 '## entdeckungen|Kleine Funde am Weg',
 ('camper-swiebodzin.jpg','Größer als jeder Camper','In Świebodzin in Polen steht eine riesige Christusfigur. Sie ist 33 Meter hoch, und die goldene Krone kommt noch obendrauf. Daneben sieht sogar ein Camper aus wie ein Spielzeugauto.'),
 ('unterwegs-kuestenstrasse.jpg','Das Seepferdchen fährt mit','Am Spiegel baumelt ein Seepferdchen aus Holz, und gleich neben der Straße beginnt das Meer. Bei jeder Kurve schaukelt es ein bisschen. Bei den Seepferdchen bekommen übrigens die Papas die Babys.'),
+('unterwegs-strand-mit-tunnel.jpg','Eine Straße verschwindet','Ganz unten liegt ein kleiner Strand mit weißen Sonnenschirmen. Und daneben läuft eine Straße mitten in den Felsen hinein. Wo kommt sie wohl wieder heraus?'),
 ('unterwegs-papagei.jpg','Ein bunter Beifahrer','Dieser Papagei ist ein Ara. Er sitzt ganz ruhig auf Mamas Schulter und schaut sich ihre rosa Mütze an. Mit seinem krummen Schnabel kann er die härtesten Nüsse knacken.'),
 ('unterwegs-buddeln-am-meer.jpg','Erst mal buddeln','Schaufel, Eimer und ein Loch, in das immer wieder Wasser läuft. Mehr braucht ein guter Strandtag nicht.'),
 ('unterwegs-boot-schwimmweste.jpg','Weste an, Hut auf','Auf dem Boot gilt eine einfache Regel: erst die Schwimmweste, dann alles andere. Thadeo trägt dazu seinen Hut.'),
@@ -204,6 +255,8 @@ ostsee=[
 ('polen-lichterkutsche.jpg','Die Kutsche aus Licht','Ein Pferd aus tausend Lichtern zieht eine Kutsche, die wie ein Kürbis aussieht. Welches Märchen ist das?'),
 ('polen-lichterkutsche-selfie.jpg','Tanz unter dem Baum','Links unter dem Weihnachtsbaum tanzt ein Paar aus Licht. Vielleicht ist es gerade erst aus der Kutsche gestiegen.')],
 genua=[
+('genua-kreuzgang-mit-dir.jpg','Ein Garten mit Säulen','Dieser Kreuzgang ist über 800 Jahre alt und gehörte zu einem Kloster. Als das Kloster abgerissen wurde, hat man die Säulen aufgehoben und hier wieder aufgebaut. Gleich daneben soll Christoph Kolumbus als Kind gewohnt haben.'),
+('genua-windraeder.jpg','Windräder über der Straße','Im Sommer 2019 hingen in Genua lauter bunte Windräder an langen Seilen. Pustet der Wind vom Meer herein, drehen sich alle auf einmal. Wie viele zählt ihr?'),
 ('genua-piratenschiff-entdecken.jpg','Das Schiff mit den Figuren','Im Hafen von Genua liegt ein Piratenschiff mit drei Masten. Es heißt Neptun und wurde für einen Film gebaut. Vorn am Bug passt der Meeresgott mit seinem Dreizack auf.'),
 ('genua-piratenschiff-mit-dir.jpg','Klar zum Entern!','Erst ein Foto vor dem Schiff, dann geht es an Bord. Wer ist Kapitän, und wer schrubbt das Deck?'),
 ('genua-riesenrad-rundblick.jpg','Einmal rundherum','Aus der Gondel sieht man den ganzen Hafen: Segelboote, Fähren und Häuser bis hinauf auf den Berg. Die weißen Arme unten gehören zu einem Aufzug, der wie eine Spinne aussieht. Er heißt Bigo.'),

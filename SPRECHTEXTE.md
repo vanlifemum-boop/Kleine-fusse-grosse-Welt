@@ -381,7 +381,72 @@ Thadeo: 2168 Zeichen, Mama: 16122 Zeichen, Bobo: 9977 Zeichen.
 
 # Bilderbuch auf den Seiten der Reiseziele
 
-Wird beim Antippen eines Bildes vorgelesen. Zusammen 43425 Zeichen.
+Wird beim Antippen eines Bildes vorgelesen. Zusammen 52211 Zeichen.
+
+## Legoland
+
+| Dateiname | Text |
+|---|---|
+| `billund-moment-1.mp3` | Die Mauer ist noch nicht fertig. Über dem Eingang bauen Figuren an einer Mauer aus riesigen Steinen. Eine trägt einen blauen Stein, eine andere einen grünen. Und eine schwingt sich am Seil vorbei! Findet ihr alle? |
+| `billund-moment-2.mp3` | Achtung, Nashorn!. Das Auto hat Streifen wie ein Zebra, und Thadeo sitzt am Lenkrad. Da vorn stehen zwei Nashörner. Keine Angst, sie beißen nicht. Sie bestehen aus lauter kleinen Steinen. |
+| `billund-moment-3.mp3` | Ist hier noch frei?. Fünf Mädchen aus Lego sind schon da, und auf der Bank sitzt ein großer Husky. Thadeo hat sich dazugesetzt. Wer auf diesem Bild ist aus Steinen, wer aus Plüsch und wer echt? |
+| `billund-moment-4.mp3` | Frisch geschlüpft. Dieser rote Drache hat noch ein Stück Eierschale auf dem Kopf. Ein paar Zähne hat er schon! Auf dem Rücken trägt er einen blauen Sattel mit gelben Gurten. Thadeo hat sich lieber einen Platz auf seinem Bein ausgesucht. |
+| `billund-moment-5.mp3` | Ein Taucher aus Steinen. Das Wasser ist echt, aber der Taucher ist aus Lego. Mit seinem gelben Fahrzeug saust er über den Meeresboden. Thadeo steht ganz still und schaut zu. Was sucht er da unten wohl? |
+| `billund-moment-6.mp3` | Ein höflicher Pirat. Er hat einen Totenkopf auf dem Hut und einen langen gelben Säbel in der Hand. An der Tür steht Velkommen. Das ist Dänisch und heißt Willkommen. So schlimm kann er also nicht sein. |
+| `billund-moment-7.mp3` | Thadeo sitzt im Kamin. Oben liegt ein grüner Drache und macht es sich gemütlich. Unten halten zwei Ritter mit Löwen auf der Brust Wache. Und neben Thadeo liegen zwei gepunktete Eier. Wer da wohl bald schlüpft? |
+
+## Münchehagen
+
+| Dateiname | Text |
+|---|---|
+| `muenchehagen-moment-1.mp3` | Bloß nicht umdrehen!. Hinter uns steht ein T-Rex und zeigt alle seine Zähne. Daneben reckt ein Langhals den Kopf in den Himmel. Und was macht Thadeo? Der guckt ganz gelassen zur Seite. |
+| `muenchehagen-moment-2.mp3` | Vor der Tür steht einer. Noch bevor man hineingeht, reißt ein T-Rex das Maul auf. Schaut euch seine Arme an! Im Vergleich zu den Beinen sind sie winzig. |
+| `muenchehagen-moment-3.mp3` | Ein Ei ist noch frei. Die Mama ist groß und orange, und ihr Baby schaut gerade aus der Schale. Daneben hat Thadeo Platz genommen. Welches Tier würdet ihr gern ausbrüten? |
+| `muenchehagen-moment-4.mp3` | Der hier ist kein Dinosaurier. Dieser Riese ist ein Mammut. Einen Dinosaurier hat er nie gesehen, denn dazwischen liegen viele Millionen Jahre. Mit seinem dicken Fell blieb das Mammut auch in der Eiszeit schön warm. |
+| `muenchehagen-moment-5.mp3` | Nur der Kopf. Allein dieser Schädel ist größer als Thadeo. An den Zähnen erkennt man, was ein Dinosaurier gefressen hat. Spitze Zähne sind für Fleisch, flache für Blätter. Was gab es wohl bei diesem hier? |
+
+## Cuxhaven und Büsum
+
+| Dateiname | Text |
+|---|---|
+| `cuxhaven-moment-1.mp3` | Eine Badewanne im Watt. Thadeo gräbt, und das Loch läuft ganz von allein voll. Im Schlick steckt nämlich überall Wasser. Blaue Schaufel, grüne Schaufel und ein buntes Schiff: Jetzt kann die Reise losgehen. |
+| `cuxhaven-moment-2.mp3` | Wo ist das Meer?. Es ist Ebbe, und das Wasser ist weit weggelaufen. Die kleinen Punkte ganz hinten sind Menschen. Sie spazieren auf dem Meeresboden. Und rechts in der Pfütze buddelt jemand. Erkennt ihr ihn? |
+| `cuxhaven-moment-3.mp3` | Ein Wikingermädchen aus Holz. Es hat gelbe Zöpfe, einen Helm mit Hörnern und ein eigenes Schiff. Die echten Wikinger trugen wahrscheinlich gar keine Hörner. Das haben sich Leute erst viel später ausgedacht. |
+| `cuxhaven-moment-4.mp3` | Der Kapitän macht Pause. Weiße Mütze, goldener Anker: So sieht ein Kapitän aus. Auch wenn sein Schiff gerade ein Auto ist. Und jeder Kapitän braucht unterwegs etwas zu essen. |
+
+## Hamburg
+
+| Dateiname | Text |
+|---|---|
+| `hamburg-moment-1.mp3` | So groß ist eine Schiffsschraube. Mit so einer Schraube schiebt sich ein großes Schiff durchs Meer. Sonst dreht sie sich tief unter Wasser, und niemand sieht sie. Thadeo und Bobo sehen daneben ganz klein aus. |
+| `hamburg-moment-2.mp3` | Bobo fährt mit. Draußen ist die Elbe, drinnen ist es warm. Wer vom Schauen müde ist, kuschelt sich einfach an. Seht ihr das gelbe Fähnchen in Bobos Ohr? |
+| `hamburg-moment-3.mp3` | Ein Haus will losfahren. Dieses Haus heißt Dockland. Es ist schräg wie ein Schiff und ragt weit über die Elbe. Außen führt eine lange Treppe bis hinauf auf das Dach. Dort oben darf jeder stehen. |
+| `hamburg-moment-4.mp3` | Bobo macht Zirkus. Auf der dicken Trommel steht Circus Roncalli. Bobo hat sich obendrauf gesetzt, und Thadeo steht daneben wie ein Zirkusdirektor. Welche Nummer würdet ihr vorführen? |
+
+## Sylt
+
+| Dateiname | Text |
+|---|---|
+| `sylt-moment-1.mp3` | Rot wie ein rostiger Nagel. Am Morsum-Kliff ist die Erde rot, weil Eisen darin steckt. Und Eisen rostet. Manche Schichten hier sind bis zu zehn Millionen Jahre alt. Damit das Kliff heil bleibt, laufen alle nur auf den Wegen. |
+| `sylt-moment-2.mp3` | Kapuze auf. Das Gras hält sich am Hang fest, und der Boden leuchtet orange. Thadeo lacht, obwohl der Wind pustet. Woran seht ihr, dass es an diesem Tag kalt war? |
+| `sylt-moment-3.mp3` | Rote Mütze, blaue Kapuze. Auf Sylt weht fast immer Wind. Darum haben wir beide etwas auf dem Kopf. Hinter uns fängt das Watt an. |
+| `sylt-moment-4.mp3` | Der Ellenbogen von Sylt. Diese Tafel zeigt den Norden der Insel. Oben streckt Sylt einen langen Arm ins Meer, und der heißt wirklich Ellenbogen. Der Weg hier heißt Austernpfad und erzählt von den Austern im Watt. |
+| `sylt-moment-5.mp3` | Auge in Auge. Eine Meeresschildkröte hat keine Füße, sondern Flossen. An Land kommt sie nur langsam voran. Im Wasser sieht es aus, als würde sie fliegen. |
+
+## Wien
+
+| Dateiname | Text |
+|---|---|
+| `wien-moment-1.mp3` | Ein Haus ohne Lineal. Blau, Gelb, Rot und Weiß: Hier sieht jede Wohnung anders aus. Der Künstler Friedensreich Hundertwasser mochte keine geraden Linien. Darum schlängeln sich sogar die Streifen zwischen den Stockwerken. Welches Fenster wäre eures? |
+| `wien-moment-2.mp3` | Mit dem Kopf am Dach. Gleich hinter dem Gitter beginnt das Dach vom Stephansdom. Es besteht aus ungefähr 230.000 bunten Ziegeln, wie ein riesiges Puzzle. Links über Mamas Mütze versteckt sich ein Adler. Findet ihr ihn? |
+| `wien-moment-3.mp3` | Schwer wie vier Elefanten. Die Pummerin ist die größte Glocke in ganz Österreich. Lest mal auf der Tafel nach: Sie ist mehr als drei Meter hoch und wiegt über 20.000 Kilogramm. Und sie singt immer nur einen Ton, das C. |
+| `wien-moment-4.mp3` | Zehnmal kurbeln. In diesem Automaten wird eine kleine Kupfermünze platt gedrückt. Danach ist ein Bild vom Stephansdom darauf. Dafür muss man die Kurbel zehnmal herumdrehen. Thadeo stemmt sich mit aller Kraft dagegen. |
+| `wien-moment-5.mp3` | Wer ist der rote Kopf?. Es ist nur ein Schatten, und trotzdem erkennt man ihn am Zopf: Wolfgang Amadeus Mozart. In Salzburg kam er zur Welt. In diesem Haus in Wien hat er später gewohnt und Musik geschrieben. |
+| `wien-moment-6.mp3` | Wohin zeigt die Hand?. Diese rote Hand ist größer als die Autos dahinter und hat ganz viele Löcher. Der Finger zeigt genau auf einen Baum. Was könnte dort versteckt sein? |
+| `wien-moment-7.mp3` | Laufen auf einer Hand. Gleich daneben liegt noch eine Hand, diesmal flach wie ein Tisch. Man kann darauf herumlaufen und sich sogar an den Daumen lehnen. Thadeo hüpft gerade auf einem Bein. |
+| `wien-moment-8.mp3` | Eine Treppe wie ein Flickenteppich. Gelbe Steine, rote Steine und dazwischen ein blauer Streifen: Keine Stufe sieht aus wie die andere. Thadeo flitzt so schnell herunter, dass die Kamera kaum mitkommt. |
+| `wien-moment-9.mp3` | Ein Haus im Schachbrettkleid. Auch dieses Haus hat Hundertwasser gestaltet. Es ist ein Museum. Unten steht eine Säule, die aussieht wie bunte Perlen übereinander. Eine davon glänzt wie ein Spiegel. |
+| `wien-moment-10.mp3` | Eine Nixe an der Hauswand. Sie schwimmt im Kreis, und das Wasser dreht sich mit. Solche kleinen Bilder übersieht man leicht, wenn man nur geradeaus schaut. Thadeo hat genau hingeguckt. |
 
 ## Danzig
 
@@ -451,9 +516,15 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 43425 Zeichen.
 
 | Dateiname | Text |
 |---|---|
-| `salzburg-moment-1.mp3` | Konzert auf dem Bett. Lederhose an, Geige unters Kinn, los geht’s! In Salzburg kam Wolfgang Amadeus Mozart zur Welt. Er hat schon als kleiner Junge Geige gespielt, und seine Kindergeige kann man in seinem Geburtshaus anschauen. Wer guckt da eigentlich unter der Bettdecke hervor? |
-| `salzburg-moment-2.mp3` | Halb Adler, halb Löwe. In Hellbrunn sitzt ein Greif aus Stein auf der Mauer. Vorn ist er ein Adler, hinten ein Löwe. Thadeo ist hinaufgeklettert, und ein Teddy durfte auch mit aufs Bild. |
-| `salzburg-moment-3.mp3` | Kopf an Kopf. Die Bäume haben noch keine Blätter, aber die Sonne wärmt schon die Nase. Und zu zweit ist es sowieso wärmer. |
+| `salzburg-moment-1.mp3` | Schach mit beiden Armen. Auf dem Kapitelplatz muss man die Figuren richtig schleppen. Thadeo trägt gerade einen Bauern. Dahinter glänzt eine riesige goldene Kugel, und ganz oben steht ein Mann. Wie ist er wohl da hinaufgekommen? |
+| `salzburg-moment-2.mp3` | Mozart zum Anfassen. Weiße Perücke, roter Mantel und ein freundliches Lächeln: Diese große Figur soll Mozart sein. Und wer steht da noch? Ein schwarzer Schatten, der in einem Buch liest. |
+| `salzburg-moment-3.mp3` | Konzert auf dem Bett. Lederhose an, Geige unters Kinn, los geht’s! In Salzburg kam Wolfgang Amadeus Mozart zur Welt. Er hat schon als kleiner Junge Geige gespielt, und seine Kindergeige kann man in seinem Geburtshaus anschauen. Wer guckt da eigentlich unter der Bettdecke hervor? |
+| `salzburg-moment-4.mp3` | Halb Adler, halb Löwe. In Hellbrunn sitzt ein Greif aus Stein auf der Mauer. Vorn ist er ein Adler, hinten ein Löwe. Thadeo ist hinaufgeklettert, und ein Teddy durfte auch mit aufs Bild. |
+| `salzburg-moment-5.mp3` | Kopf an Kopf. Die Bäume haben noch keine Blätter, aber die Sonne wärmt schon die Nase. Und zu zweit ist es sowieso wärmer. |
+| `salzburg-moment-6.mp3` | Acht Minuten in der Luft. So lange schwebt die Untersbergbahn nach oben, ungefähr 1300 Meter hoch. Die Gondel hängt an dicken Seilen aus Stahl. Seht ihr die andere? Sie kommt uns gerade entgegen. |
+| `salzburg-moment-7.mp3` | Oben ist noch Winter. Der Schnee ist ganz glatt getreten. Da helfen nur kleine Schritte. Links hinter dem Zaun liegt das Tal, und der Fluss sieht aus wie ein dünner heller Faden. |
+| `salzburg-moment-8.mp3` | Klettern verboten!. Das steht auf dem kleinen Schild. In Siegsdorf in Bayern haben zwei Schüler 1975 echte Mammutknochen entdeckt. Zehn Jahre lang haben sie es geheim gehalten. Heute steht hier dieses Mammut, und Thadeo passt mit seiner braunen Mütze gut dazu. |
+| `salzburg-moment-9.mp3` | Ein Blick unter die Wiese. So sieht es tief unter unseren Füßen aus. Ganz oben liegt dunkle Erde, darunter kommen Sand und Kies in Streifen. Je weiter unten, desto älter. Findet ihr die gelbe Spitze? |
 
 ## Kaschubei
 
@@ -471,6 +542,7 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 43425 Zeichen.
 | `drachenfels-moment-1.mp3` | Der Löwe auf dem Felsen. Thadeo sitzt oben an der alten Burgmauer, mit Löwenmütze. Die Burg ist mehr als 850 Jahre alt. Von ihr steht nur noch ein Rest, aber der ist ziemlich dick. |
 | `drachenfels-moment-2.mp3` | Der Rhein von oben. Unten liegt der Rhein, und mitten im Fluss schwimmt eine Insel. Von hier aus sehen die Schiffe aus wie Spielzeug in der Badewanne. |
 | `drachenfels-moment-3.mp3` | Ein Schloss zwischen den Zweigen. Das ist Schloss Drachenburg. Es sieht aus wie aus der Ritterzeit, ist aber erst ungefähr 140 Jahre alt. In nur zwei Jahren war es fertig. Der Mann, der es bauen ließ, hat nie darin gewohnt! Wie viele Türmchen zählt ihr? |
+| `drachenfels-moment-4.mp3` | Ein Drache im Fenster. Dieses bunte Fenster ist drinnen in Schloss Drachenburg. Es gehört zu einer uralten Heldensage, den Nibelungen. Unten liegt der Drache mit offenem Maul. Findet ihr auch seine Krallen? |
 
 ## Metz
 
@@ -543,10 +615,11 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 43425 Zeichen.
 | `camper-moment-27.mp3` | Erst das Licht, dann der Knall. Bei einer Rakete sieht man zuerst das Leuchten, und erst danach hört man es knallen. Licht ist nämlich viel schneller als Schall. Zählt beim nächsten Feuerwerk mit: Wie viele Sekunden liegen dazwischen? |
 | `camper-moment-28.mp3` | Größer als jeder Camper. In Świebodzin in Polen steht eine riesige Christusfigur. Sie ist 33 Meter hoch, und die goldene Krone kommt noch obendrauf. Daneben sieht sogar ein Camper aus wie ein Spielzeugauto. |
 | `camper-moment-29.mp3` | Das Seepferdchen fährt mit. Am Spiegel baumelt ein Seepferdchen aus Holz, und gleich neben der Straße beginnt das Meer. Bei jeder Kurve schaukelt es ein bisschen. Bei den Seepferdchen bekommen übrigens die Papas die Babys. |
-| `camper-moment-30.mp3` | Ein bunter Beifahrer. Dieser Papagei ist ein Ara. Er sitzt ganz ruhig auf Mamas Schulter und schaut sich ihre rosa Mütze an. Mit seinem krummen Schnabel kann er die härtesten Nüsse knacken. |
-| `camper-moment-31.mp3` | Erst mal buddeln. Schaufel, Eimer und ein Loch, in das immer wieder Wasser läuft. Mehr braucht ein guter Strandtag nicht. |
-| `camper-moment-32.mp3` | Weste an, Hut auf. Auf dem Boot gilt eine einfache Regel: erst die Schwimmweste, dann alles andere. Thadeo trägt dazu seinen Hut. |
-| `camper-moment-33.mp3` | Das große rote W. Mitten auf dem Platz steht ein Buchstabe, der höher ist als alle Menschen. Welche Wörter mit W fallen euch ein? Wasser, Wolke, Wohnmobil … |
+| `camper-moment-30.mp3` | Eine Straße verschwindet. Ganz unten liegt ein kleiner Strand mit weißen Sonnenschirmen. Und daneben läuft eine Straße mitten in den Felsen hinein. Wo kommt sie wohl wieder heraus? |
+| `camper-moment-31.mp3` | Ein bunter Beifahrer. Dieser Papagei ist ein Ara. Er sitzt ganz ruhig auf Mamas Schulter und schaut sich ihre rosa Mütze an. Mit seinem krummen Schnabel kann er die härtesten Nüsse knacken. |
+| `camper-moment-32.mp3` | Erst mal buddeln. Schaufel, Eimer und ein Loch, in das immer wieder Wasser läuft. Mehr braucht ein guter Strandtag nicht. |
+| `camper-moment-33.mp3` | Weste an, Hut auf. Auf dem Boot gilt eine einfache Regel: erst die Schwimmweste, dann alles andere. Thadeo trägt dazu seinen Hut. |
+| `camper-moment-34.mp3` | Das große rote W. Mitten auf dem Platz steht ein Buchstabe, der höher ist als alle Menschen. Welche Wörter mit W fallen euch ein? Wasser, Wolke, Wohnmobil … |
 
 ## Krakau
 
@@ -617,12 +690,14 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 43425 Zeichen.
 
 | Dateiname | Text |
 |---|---|
-| `genua-moment-1.mp3` | Das Schiff mit den Figuren. Im Hafen von Genua liegt ein Piratenschiff mit drei Masten. Es heißt Neptun und wurde für einen Film gebaut. Vorn am Bug passt der Meeresgott mit seinem Dreizack auf. |
-| `genua-moment-2.mp3` | Klar zum Entern!. Erst ein Foto vor dem Schiff, dann geht es an Bord. Wer ist Kapitän, und wer schrubbt das Deck? |
-| `genua-moment-3.mp3` | Einmal rundherum. Aus der Gondel sieht man den ganzen Hafen: Segelboote, Fähren und Häuser bis hinauf auf den Berg. Die weißen Arme unten gehören zu einem Aufzug, der wie eine Spinne aussieht. Er heißt Bigo. |
-| `genua-moment-4.mp3` | Bobo ist angeschnallt. Im Bus ohne Dach fährt der Wind mit. Bobo sitzt auf seinem eigenen Platz, und der Gurt ist zu. Sicher ist sicher. |
-| `genua-moment-5.mp3` | Fenster ohne Scheibe. Wo sonst Glas ist, sind hier nur zwei gelbe Stangen. So hört und riecht man die ganze Stadt: Roller, Kaffee und das Meer. |
-| `genua-moment-6.mp3` | Der Hai passt auf. In Italien heißen die Strandbäder Bagni. Hier ist der Strand grau und voller kleiner Steine. Der Hai mit den großen Zähnen ist zum Glück nur eine Tasche. |
+| `genua-moment-1.mp3` | Ein Garten mit Säulen. Dieser Kreuzgang ist über 800 Jahre alt und gehörte zu einem Kloster. Als das Kloster abgerissen wurde, hat man die Säulen aufgehoben und hier wieder aufgebaut. Gleich daneben soll Christoph Kolumbus als Kind gewohnt haben. |
+| `genua-moment-2.mp3` | Windräder über der Straße. Im Sommer 2019 hingen in Genua lauter bunte Windräder an langen Seilen. Pustet der Wind vom Meer herein, drehen sich alle auf einmal. Wie viele zählt ihr? |
+| `genua-moment-3.mp3` | Das Schiff mit den Figuren. Im Hafen von Genua liegt ein Piratenschiff mit drei Masten. Es heißt Neptun und wurde für einen Film gebaut. Vorn am Bug passt der Meeresgott mit seinem Dreizack auf. |
+| `genua-moment-4.mp3` | Klar zum Entern!. Erst ein Foto vor dem Schiff, dann geht es an Bord. Wer ist Kapitän, und wer schrubbt das Deck? |
+| `genua-moment-5.mp3` | Einmal rundherum. Aus der Gondel sieht man den ganzen Hafen: Segelboote, Fähren und Häuser bis hinauf auf den Berg. Die weißen Arme unten gehören zu einem Aufzug, der wie eine Spinne aussieht. Er heißt Bigo. |
+| `genua-moment-6.mp3` | Bobo ist angeschnallt. Im Bus ohne Dach fährt der Wind mit. Bobo sitzt auf seinem eigenen Platz, und der Gurt ist zu. Sicher ist sicher. |
+| `genua-moment-7.mp3` | Fenster ohne Scheibe. Wo sonst Glas ist, sind hier nur zwei gelbe Stangen. So hört und riecht man die ganze Stadt: Roller, Kaffee und das Meer. |
+| `genua-moment-8.mp3` | Der Hai passt auf. In Italien heißen die Strandbäder Bagni. Hier ist der Strand grau und voller kleiner Steine. Der Hai mit den großen Zähnen ist zum Glück nur eine Tasche. |
 
 ## Paris
 

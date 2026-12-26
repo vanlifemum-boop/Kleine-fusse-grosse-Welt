@@ -109,9 +109,9 @@
     {
       "file": "legoland-eingang.jpg",
       "place": "Legoland",
-      "alt": "Der Eingang zu einem Tag voller kleiner Bauwelten",
-      "width": 900,
-      "height": 1200
+      "alt": "Eingang vom Legoland mit großen bunten Steinen und Figuren, die daran bauen",
+      "width": 1200,
+      "height": 927
     },
     {
       "file": "legoland-burg.jpg",
@@ -1771,6 +1771,279 @@
       "alt": "Rosa Streifen am Himmel über Hügeln und Wasser, davor dunkle Bäume",
       "width": 1023,
       "height": 1200
+    },
+    {
+      "file": "legoland-safari.jpg",
+      "place": "Legoland",
+      "alt": "Thadeo sitzt am Steuer eines gestreiften Safari-Autos, vor ihm zwei Nashörner aus Lego",
+      "width": 1059,
+      "height": 1200
+    },
+    {
+      "file": "legoland-drache.jpg",
+      "place": "Legoland",
+      "alt": "Thadeo sitzt auf dem Bein eines großen roten Lego-Drachen mit Eierschale auf dem Kopf",
+      "width": 937,
+      "height": 1200
+    },
+    {
+      "file": "legoland-bank.jpg",
+      "place": "Legoland",
+      "alt": "Thadeo zwischen großen Lego-Mädchen und einem Plüschhusky auf einer rosa Bank",
+      "width": 1200,
+      "height": 1184
+    },
+    {
+      "file": "legoland-pirat.jpg",
+      "place": "Legoland",
+      "alt": "Thadeo neben einem Lego-Piraten mit gelbem Säbel und einem Holzfass",
+      "width": 883,
+      "height": 1200
+    },
+    {
+      "file": "legoland-taucher.jpg",
+      "place": "Legoland",
+      "alt": "Thadeo von hinten vor einem Aquarium, darin ein Taucher aus Lego auf einem gelben Fahrzeug",
+      "width": 1000,
+      "height": 1200
+    },
+    {
+      "file": "muenchehagen-mit-dir.jpg",
+      "place": "Münchehagen",
+      "alt": "Mama und Thadeo vor einem T-Rex mit weit offenem Maul",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "muenchehagen-dinofamilie.jpg",
+      "place": "Münchehagen",
+      "alt": "Thadeo sitzt in einer Eierschale neben einem orangefarbenen Dinosaurier mit Baby",
+      "width": 1126,
+      "height": 1200
+    },
+    {
+      "file": "muenchehagen-mammut.jpg",
+      "place": "Münchehagen",
+      "alt": "Großes Mammut mit langen gebogenen Stoßzähnen zwischen kahlen Birken",
+      "width": 1158,
+      "height": 1200
+    },
+    {
+      "file": "hamburg-bobo-faehre.jpg",
+      "place": "Hamburg",
+      "alt": "Thadeo kuschelt sich auf der Hafenfähre an Teddy Bobo, hinter dem Fenster die Elbe",
+      "width": 920,
+      "height": 1200
+    },
+    {
+      "file": "hamburg-dockland.jpg",
+      "place": "Hamburg",
+      "alt": "Das schräge Bürohaus Dockland ragt wie ein Schiff über die Elbe",
+      "width": 1200,
+      "height": 766
+    },
+    {
+      "file": "hamburg-schiffsschraube.jpg",
+      "place": "Hamburg",
+      "alt": "Thadeo mit Bobo neben einer riesigen Schiffsschraube an Deck",
+      "width": 1085,
+      "height": 1200
+    },
+    {
+      "file": "hamburg-circustrommel.jpg",
+      "place": "Hamburg",
+      "alt": "Thadeo neben einer großen Trommel vom Circus Roncalli, obendrauf sitzt Bobo",
+      "width": 1200,
+      "height": 1117
+    },
+    {
+      "file": "sylt-morsum-kliff.jpg",
+      "place": "Sylt",
+      "alt": "Das rotbraune Morsum-Kliff auf Sylt, dahinter das Watt",
+      "width": 1200,
+      "height": 672
+    },
+    {
+      "file": "sylt-rote-erde.jpg",
+      "place": "Sylt",
+      "alt": "Thadeo lacht mit Kapuze vor einem Hang aus roter Erde",
+      "width": 1189,
+      "height": 1200
+    },
+    {
+      "file": "sylt-austernpfad.jpg",
+      "place": "Sylt",
+      "alt": "Blaue Tafel vom Lister Austernpfad mit einer Karte vom Norden der Insel",
+      "width": 941,
+      "height": 1200
+    },
+    {
+      "file": "nordsee-wikinger.jpg",
+      "place": "Nordsee",
+      "alt": "Thadeo neben einem großen Wikingermädchen aus Holz, dahinter ein Schiff",
+      "width": 941,
+      "height": 1200
+    },
+    {
+      "file": "nordsee-kapitaen.jpg",
+      "place": "Nordsee",
+      "alt": "Thadeo mit weißer Kapitänsmütze im Kindersitz",
+      "width": 1095,
+      "height": 1151
+    },
+    {
+      "file": "nordsee-watt-buddeln.jpg",
+      "place": "Nordsee",
+      "alt": "Thadeo gräbt mit einer blauen Schaufel ein großes Loch im Watt, davor ein buntes Spielzeugschiff",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "file": "nordsee-watt-weite.jpg",
+      "place": "Nordsee",
+      "alt": "Weites Watt bei Ebbe, ganz hinten viele Menschen und vorn ein buddelndes Kind",
+      "width": 958,
+      "height": 1018
+    },
+    {
+      "file": "genua-windraeder.jpg",
+      "place": "Genua",
+      "alt": "Bunte Windräder hängen an Seilen vor gelben Häusern in Genua",
+      "width": 1089,
+      "height": 1200
+    },
+    {
+      "file": "genua-kreuzgang-mit-dir.jpg",
+      "place": "Genua",
+      "alt": "Mama und Thadeo sitzen zwischen den Säulen eines alten Kreuzgangs in Genua",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "wien-dach-mit-dir.jpg",
+      "place": "Wien",
+      "alt": "Mama und Thadeo Kopf an Kopf vor den bunten Dachziegeln vom Stephansdom",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "wien-mozarthaus.jpg",
+      "place": "Wien",
+      "alt": "Schild vom Mozarthaus in Wien mit einem roten Schattenbild von Mozart",
+      "width": 1072,
+      "height": 1200
+    },
+    {
+      "file": "wien-muenze-kurbeln.jpg",
+      "place": "Wien",
+      "alt": "Thadeo dreht die Kurbel an einem Automaten, der Münzen platt drückt",
+      "width": 723,
+      "height": 1200
+    },
+    {
+      "file": "wien-rote-hand.jpg",
+      "place": "Wien",
+      "alt": "Eine riesige rote Hand mit vielen Löchern zeigt mit dem Finger auf einen Baum",
+      "width": 1200,
+      "height": 806
+    },
+    {
+      "file": "wien-pummerin.jpg",
+      "place": "Wien",
+      "alt": "Tafel mit einem Glockengießer und der Glocke Pummerin",
+      "width": 1200,
+      "height": 803
+    },
+    {
+      "file": "wien-hundertwasserhaus.jpg",
+      "place": "Wien",
+      "alt": "Das bunte Hundertwasserhaus in Wien mit krummen Linien und vielen verschiedenen Fenstern",
+      "width": 1200,
+      "height": 726
+    },
+    {
+      "file": "wien-handbank.jpg",
+      "place": "Wien",
+      "alt": "Thadeo läuft über eine riesige flache rote Hand",
+      "width": 1200,
+      "height": 604
+    },
+    {
+      "file": "wien-bunte-treppe.jpg",
+      "place": "Wien",
+      "alt": "Thadeo läuft eine Treppe aus gelben und roten Steinen hinunter",
+      "width": 844,
+      "height": 1200
+    },
+    {
+      "file": "wien-kunsthaus.jpg",
+      "place": "Wien",
+      "alt": "Das Kunst Haus Wien mit schwarz-weißem Schachbrettmuster und bunten Säulen",
+      "width": 750,
+      "height": 1200
+    },
+    {
+      "file": "wien-nixe.jpg",
+      "place": "Wien",
+      "alt": "Thadeo betrachtet zwei kleine bunte Bilder an einer Hauswand, auf einem schwimmt eine Nixe",
+      "width": 938,
+      "height": 1200
+    },
+    {
+      "file": "salzburg-mozart-mit-dir.jpg",
+      "place": "Salzburg",
+      "alt": "Mama und Thadeo mit einer großen Mozartfigur im roten Mantel",
+      "width": 1200,
+      "height": 785
+    },
+    {
+      "file": "salzburg-schach.jpg",
+      "place": "Salzburg",
+      "alt": "Thadeo trägt eine große weiße Schachfigur, dahinter eine riesige goldene Kugel mit einem Mann obendrauf",
+      "width": 742,
+      "height": 1200
+    },
+    {
+      "file": "salzburg-seilbahn.jpg",
+      "place": "Salzburg",
+      "alt": "Gondel der Untersbergbahn über Felsen mit Schneeresten",
+      "width": 1080,
+      "height": 960
+    },
+    {
+      "file": "salzburg-untersberg.jpg",
+      "place": "Salzburg",
+      "alt": "Thadeo läuft oben auf dem Untersberg vorsichtig über glatten Schnee, dahinter das Tal",
+      "width": 1055,
+      "height": 1200
+    },
+    {
+      "file": "siegsdorf-mammut-mit-dir.jpg",
+      "place": "Siegsdorf",
+      "alt": "Mama und Thadeo vor einem riesigen Mammut in Siegsdorf",
+      "width": 785,
+      "height": 1200
+    },
+    {
+      "file": "siegsdorf-eiszeitwand.jpg",
+      "place": "Siegsdorf",
+      "alt": "Thadeo vor einer Wand am Museum, die viele Schichten aus Erde, Sand und Kies zeigt",
+      "width": 810,
+      "height": 1200
+    },
+    {
+      "file": "unterwegs-strand-mit-tunnel.jpg",
+      "place": "Unterwegs",
+      "alt": "Blick von oben auf einen kleinen Strand mit weißen Sonnenschirmen und einem Tunnel im Felsen",
+      "width": 719,
+      "height": 921
+    },
+    {
+      "file": "drachenfels-drachenfenster.jpg",
+      "place": "Drachenfels",
+      "alt": "Buntes Glasfenster in Schloss Drachenburg mit einem Drachen, einem Ritterhelm und roten Blüten",
+      "width": 719,
+      "height": 972
     }
   ]
 }
