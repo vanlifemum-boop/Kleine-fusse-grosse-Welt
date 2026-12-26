@@ -28,4 +28,7 @@ Eigenes Programm im Ordner `zaehler`, Anleitung in `zaehler/LIESMICH.md`. Brauch
 
 ## Vor der Veröffentlichung
 
+- Zeile `noindex` in `werkzeug/bauen.py` entfernen (hält die Testfassung aus Suchmaschinen heraus).
+- Die Ordner `manuskripte` und `hochladen` nicht mit auf den Server legen.
+
 Impressum und Datenschutz mit echten Angaben ausfüllen.

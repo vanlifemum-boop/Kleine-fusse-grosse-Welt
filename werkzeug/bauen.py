@@ -23,6 +23,7 @@ def seite(datei,titel,desc,main,aktiv=None,js=(),klasse='',kopf=''):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- Testfassung: vor der echten Veroeffentlichung entfernen -->
 <title>{e(t)}</title>
 <meta name="description" content="{e(desc)}">
 <meta name="theme-color" content="#bfe6f8">

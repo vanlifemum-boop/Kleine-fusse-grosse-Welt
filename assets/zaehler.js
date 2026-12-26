@@ -2,7 +2,7 @@
    Keine Cookies, keine Kennung, nichts wird auf dem Geraet gespeichert. Leer lassen = aus. */
 (function(){"use strict";
 var ZIEL='zaehler/zaehler.php';
-if(!ZIEL||location.protocol==='file:'||!navigator.sendBeacon)return;
+if(!ZIEL||location.protocol==='file:'||/\.github\.io$/.test(location.hostname)||!navigator.sendBeacon)return;
 var s=location.pathname.split('/').pop()||'index.html',neu=1,t=document.visibilityState==='visible'?Date.now():0,summe=0;
 try{if(document.referrer&&new URL(document.referrer).origin===location.origin)neu=0}catch(e){}
 function sende(d){navigator.sendBeacon(ZIEL,new URLSearchParams(d))}
