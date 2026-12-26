@@ -124,3 +124,160 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `paris-bobo-1.mp3` | Vor dem Louvre steht eine Pyramide aus Glas. In dem großen Haus dahinter wohnten früher Könige. Heute wohnen dort Bilder. |
 | Bobo | `paris-bobo-2.mp3` | Abends funkelt der Eiffelturm zu jeder vollen Stunde ein paar Minuten lang. Dann blinken zwanzigtausend kleine Lichter. |
 | Bobo | `paris-bobo-3.mp3` | Zum Frühstück gibt es Croissants. Die sehen aus wie ein kleiner Mond. Ein Mond, der überall Krümel macht. |
+
+# Bilderbuch auf den Seiten der Reiseziele
+
+Wird beim Antippen eines Bildes vorgelesen. Zusammen 15353 Zeichen.
+
+## Danzig
+
+| Dateiname | Text |
+|---|---|
+| `danzig-moment-1.mp3` | Eine Stadt aus Buchstaben. GDAŃSK steht hier so groß am Wasser, dass man sich in den ersten Buchstaben stellen kann. So heißt Danzig auf Polnisch. Der kleine Strich über dem N macht es weich, wie das gn in Champignon. |
+| `danzig-moment-2.mp3` | Die Auster. Außen sieht sie aus wie ein alter Stein. Dabei ist die Auster ein Tier und putzt das Meer: Sie saugt Wasser ein, holt sich ihr Futter heraus, und sauberes Wasser fließt wieder hinaus. Thadeo schaut sie sich erst einmal ganz genau an. |
+| `danzig-moment-3.mp3` | Käpt’n Thadeo. Ein großes Steuerrad, ein Fluss voller Schiffe und dahinter die Altstadt. Der Fluss heißt Mottlau und fließt von hier aus weiter Richtung Ostsee. |
+| `danzig-moment-4.mp3` | Das Schiff gegenüber. Drüben liegt die Sołdek. Sie war das erste Seeschiff, das nach dem Krieg in Polen gebaut wurde. Heute ist sie ein Museum, und man darf hineinklettern. |
+
+## Warschau
+
+| Dateiname | Text |
+|---|---|
+| `warschau-moment-1.mp3` | Neue alte Häuser. Die Häuser hinter uns sehen uralt aus. Im Krieg wurde die Altstadt fast ganz zerstört. Danach haben die Menschen sie wieder aufgebaut, Stein für Stein. Alte Gemälde haben ihnen gezeigt, wie jedes Haus einmal ausgesehen hat. |
+| `warschau-moment-2.mp3` | Das dicke Tor. Das ist der Barbakan. Durch dieses runde Tor musste früher, wer von Norden in die Stadt wollte. Oben auf der Mauer standen die Wachen. Heute hängen Tannenzweige über dem Bogen, und jeder darf hindurch. |
+
+## Breslau
+
+| Dateiname | Text |
+|---|---|
+| `breslau-moment-1.mp3` | Drei Freunde. Diese drei stehen mitten auf dem Weg. Einer kann nichts hören, einer kann nichts sehen, und einer fährt im Rollstuhl. Zusammen zeigen sie: Die Stadt gehört allen. |
+| `breslau-moment-2.mp3` | Zwerge brauchen auch Geld. Hier steht ein Geldautomat, der Thadeo nur bis zum Knie reicht. Ein Zwerg passt auf, der andere hebt schon ab. Wie viel Zwergengeld da wohl herauskommt? |
+| `breslau-moment-3.mp3` | Guten Tag, Janinek. Vor manchen Zwergen liegt ein Schild. Auf diesem steht auf Polnisch: Ich heiße Janinek. Wer Zwerge sucht, muss sich bücken, denn die meisten sind kaum größer als eine Milchtüte. |
+| `breslau-moment-4.mp3` | Prost, kleiner Mann. Dieser Zwerg sitzt an der Hauswand und hebt seinen Becher. Man läuft leicht an ihm vorbei. Thadeo hat ihn trotzdem gefunden. |
+| `breslau-moment-5.mp3` | Ein Pferd im Laden. Der Süßigkeitenladen hat ein eigenes kleines Karussell. Das Pferdchen ist gelb, hat eine blaue Mähne und hält ganz still. |
+| `breslau-moment-6.mp3` | Hand in Hand. Schwarz-weißer Boden, Dosen bis zur Decke und eine rote Schokolinse mit Armen und Beinen. Durchs Fenster sieht man den Marktplatz. Er ist einer der größten alten Marktplätze in Europa. |
+| `breslau-moment-7.mp3` | Kakao für Riesen. Ein blauer Stiefel als Tasse, so groß, dass Thadeo hineinpasst! Darauf steht Wrocław. So heißt Breslau auf Polnisch. Man spricht es ungefähr Wrotswaff. |
+| `breslau-moment-8.mp3` | Hüa, Rentier!. Dieses Rentier ist nur nachgemacht, aber sein Geweih sieht echt aus. Bei Rentieren tragen auch die Mamas ein Geweih. Bei anderen Hirschen haben das nur die Papas. |
+| `breslau-moment-9.mp3` | Bereit zum Abheben. Der rote Schlitten steht schon richtig, und Thadeo hält die Zügel. Der Weihnachtsbaum dahinter ist höher als ein Haus. Zählt mal, wie viele Stockwerke er hat. |
+| `breslau-moment-10.mp3` | Einer muss fahren. Mama macht das Foto, Thadeo lenkt. So kommen wir bestimmt bis zum Nordpol und sind zum Abendessen wieder da. |
+| `breslau-moment-11.mp3` | Post für den Weihnachtsmann. Im großen Sessel wartet Thadeo neben einem Wichtel mit langem Bart. Der rote Briefkasten ist für Wunschzettel. Vier kleine Wichtel auf dem Kamin passen auf, dass keiner verloren geht. |
+
+## Köln
+
+| Dateiname | Text |
+|---|---|
+| `koeln-moment-1.mp3` | Erst schminken, dann losgehen. Thadeo hat eine rote Nase und einen Schnurrbart, Mama eine blaue Nase und goldene Blätter im Haar. Hinter uns fließt der Rhein, und auf der anderen Seite steht der Dom. |
+| `koeln-moment-2.mp3` | Musik in Grün. Trompeten, Posaunen, eine riesige Tuba: Die Kapelle stellt sich für ein Foto auf. 2023 zog der Rosenmontagszug zum ersten Mal über diese Brücke, denn der Kölner Karneval wurde 200 Jahre alt. |
+| `koeln-moment-3.mp3` | Pferde auf Rädern. Ganz oben auf dem Wagen springen weiße Pferde mit goldenem Geschirr. Sie sind viel größer als echte. Thadeo steht am Straßenrand und staunt. |
+| `koeln-moment-4.mp3` | Der Guckloch-Orden. Im Karneval bekommt man Orden zum Umhängen. Durch diesen hier kann man sogar hindurchschauen. Ein Auge zu, das andere ans Loch, und der Beutel für die Kamelle ist offen. |
+| `koeln-moment-5.mp3` | Ein Engel und ein gelber Freund. Mama trägt einen Heiligenschein aus Federn, Thadeo ist von oben bis unten gelb. Im Karneval darf jeder sein, was er will. Dazu ruft man: Kölle Alaaf! |
+| `koeln-moment-6.mp3` | Zwei Spitzen über den Bäumen. Von hier oben schauen nur die zwei Türme aus den Bäumen heraus. Sie sind 157 Meter hoch. An diesem Dom wurde über 600 Jahre lang gebaut. |
+
+## Drachenfels
+
+| Dateiname | Text |
+|---|---|
+| `drachenfels-moment-1.mp3` | Der Löwe auf dem Felsen. Thadeo sitzt oben an der alten Burgmauer, mit Löwenmütze. Die Burg ist mehr als 850 Jahre alt. Von ihr steht nur noch ein Rest, aber der ist ziemlich dick. |
+| `drachenfels-moment-2.mp3` | Der Rhein von oben. Unten liegt der Rhein, und mitten im Fluss schwimmt eine Insel. Von hier aus sehen die Schiffe aus wie Spielzeug in der Badewanne. |
+
+## Leipzig
+
+| Dateiname | Text |
+|---|---|
+| `leipzig-moment-1.mp3` | Schnee auf der Nase. Auf den Tannen liegt Schnee, und hinter uns leuchtet ein Baum, der nur aus Lichtern besteht. Das schmale Hochhaus daneben sieht aus wie ein aufgeschlagenes Buch. |
+| `leipzig-moment-2.mp3` | Hier geht es ins Märchen. Ein Tor mit Sternen und Zinnen wie bei einer Burg. Wer hindurchgeht, trifft im Schnee lauter Märchenfiguren. |
+| `leipzig-moment-3.mp3` | Der Froschkönig. Links am Brunnen sitzt die Prinzessin mit dem Frosch. Rechts hüpft er schon die Treppe zum Schloss hinauf. Versprochen ist versprochen. |
+| `leipzig-moment-4.mp3` | Wer steckt da drin?. Ein Rentier, ein Wichtel und ein Lebkuchen mit Loch im Gesicht. Aus dem Wichtel schaut ein Löwe heraus. Oder ist es doch Thadeo? |
+| `leipzig-moment-5.mp3` | Lichterbaum und Riesenrad. Durch den Baum kann man hindurchschauen, denn er besteht aus Draht und tausenden kleinen Lampen. Dahinter dreht sich das Riesenrad. |
+| `leipzig-moment-6.mp3` | Alles wird klein. Aus der Gondel vom Riesenrad sehen die Buden aus wie Spielzeughäuser. Der Lichterbaum steht genau in der Mitte. |
+| `leipzig-moment-7.mp3` | Löwe trifft Löwe. Der Löwe ist das Wappentier von Leipzig. Dieser hier steht an der Messe, hat eine blaue Mähne und gelbe Pfoten. Thadeo hat seine eigene Mähne mitgebracht. |
+| `leipzig-moment-8.mp3` | Bitte anschnallen. In der Messehalle stand ein Stück Flugzeug zum Einsteigen. Fenster, Sitze und Bildschirme waren echt. Nur geflogen ist es nicht. |
+
+## Dresden
+
+| Dateiname | Text |
+|---|---|
+| `dresden-moment-1.mp3` | Willkommen auf dem Striezelmarkt. Striezel ist ein altes Wort für den Dresdner Weihnachtsstollen. Den Markt gibt es seit 1434. Er ist damit einer der ältesten Weihnachtsmärkte in Deutschland. |
+| `dresden-moment-2.mp3` | Die Riesenpyramide. Zu Hause drehen sich Weihnachtspyramiden, weil die warme Luft der Kerzen nach oben steigt. Diese hier ist über 14 Meter hoch. Als größte ihrer Art kam sie sogar ins Buch der Rekorde. |
+| `dresden-moment-3.mp3` | Der Pflaumentoffel. Arme, Beine und Bauch sind aus Backpflaumen, oben sitzt ein Zylinder. Der Pflaumentoffel ist ein kleiner Schornsteinfeger und soll Glück bringen. Dieser hier ist allerdings riesig. |
+| `dresden-moment-4.mp3` | Bei Frau Holle. Oben schüttelt Frau Holle ihr Kissen, dann schneit es auf der Welt. Unten steht die Goldmarie unter dem Tor. Und wer kräht auf dem Bogen? Der Hahn! |
+| `dresden-moment-5.mp3` | Der Aufpasser. Auf dem Dach vom Nussstand sitzt ein Nussknacker mit rotem Hut. Er ist so groß, dass er wohl auch Kokosnüsse schaffen würde. |
+| `dresden-moment-6.mp3` | Ochse und Schaf. Die Krippe ist aus Holz geschnitzt, und mitten hindurch wächst ein Tannenbaum. Die Figuren sind ganz rund und glatt. |
+| `dresden-moment-7.mp3` | Das alte Riesenrad. Es ist nicht das höchste, aber vielleicht das schönste. Die Gondeln sehen aus wie kleine Schiffchen mit Dach. |
+| `dresden-moment-8.mp3` | Die Kirche am Ende der Gasse. Das ist die Frauenkirche. Im Krieg ist sie eingestürzt, und lange lagen hier nur Steine. Dann wurde sie wieder aufgebaut. Die dunklen Steine in der Mauer sind die alten. |
+| `dresden-moment-9.mp3` | Pause an der Elbe. Der Fluss heißt Elbe. Er fließt von hier aus weiter bis nach Hamburg und dann in die Nordsee. |
+
+## Camper
+
+| Dateiname | Text |
+|---|---|
+| `camper-moment-1.mp3` | Hallo, Hörnchen. Düsseldorf, 2023: In den Messehallen stehen so viele Wohnmobile, dass man sich verlaufen kann. Zum Glück winkt uns ein riesiges Hörnchen mit blauem Halstuch. |
+| `camper-moment-2.mp3` | Daumen hoch. Eine Schildkröte hat ihr Haus immer dabei. Genau wie ein Camper! Diese hier trägt eine rote Kappe und rote Schuhe. |
+| `camper-moment-3.mp3` | Der Camper wartet schon. In Gorzów in Polen holen wir den Camper ab. Thadeo schaut noch schnell durch seine Fingerbrille, ob alles dran ist: Räder, Lampen, großes Fenster. Alles da. |
+| `camper-moment-4.mp3` | Probesitzen. Auf der Reisemesse in Leipzig durfte man auch in einem Flugzeugsitz Platz nehmen. Bequem war er. Aber einen Herd und ein Bett hat nur der Camper. |
+| `camper-moment-5.mp3` | Restaurant am Waldrand. Eine Pfanne, ein Holzlöffel und ringsherum nur Bäume. Heute gibt es Bohnen mit Zucchini, Tomaten und Pilzen. Draußen schmeckt es immer ein bisschen besser. |
+| `camper-moment-6.mp3` | Weihnachten im Fenster. Ein geschmückter Baum passt nicht in den Bus. Aber er kann sich darin spiegeln. Seht ihr auch die Kutsche aus Licht? |
+
+## Krakau
+
+| Dateiname | Text |
+|---|---|
+| `krakau-moment-1.mp3` | Der Drache spuckt Feuer!. Das ist der Wawel-Drache. Er steht unter der Burg am Fluss, und alle paar Minuten kommt eine echte Flamme aus seinem Maul. Schaut genau hin: Vor seinen Zähnen schwebt noch ein orangefarbenes Wölkchen. |
+| `krakau-moment-2.mp3` | Unter der goldenen Kuppel. Hinter uns steht die Kathedrale auf dem Wawel, dem Burgberg von Krakau. Hier wurden früher die polnischen Könige gekrönt. Eine der Kuppeln glänzt golden. Findet ihr sie? |
+
+## Energylandia
+
+| Dateiname | Text |
+|---|---|
+| `energylandia-moment-1.mp3` | Willkommen im Weihnachtsschloss. Witamy heißt Willkommen, und Wesołych Świąt heißt Frohe Weihnachten. Zwei Schneemänner halten Wache. Welcher hat den schöneren Hut? |
+| `energylandia-moment-2.mp3` | Vier Riesen zum Frühstück. Ein grüner Kerl mit blauer Maske, ein rosa Hase und zwei blaue Drachen. Sie sind viel größer als Thadeo, aber der schaut lieber erst einmal ganz woandershin. |
+| `energylandia-moment-3.mp3` | Bereit zum Abflug. Arme hoch, Brust raus, Flügel an! Halb Löwe, halb Drache. Wie würdet ihr so ein Tier nennen? |
+| `energylandia-moment-4.mp3` | Auf dem Rücken des Drachen. In diesem Wagen sitzt man zwischen zwei Drachenflügeln und tritt in die Pedale. So geht es gemütlich über den Garten. Die wilde Bahn dahinter schauen wir uns nur an. |
+| `energylandia-moment-5.mp3` | Ganz oben. Im Riesenrad wird der Park zum Spielzeugland. Unten liegen bunte Dracheneier im Gras. Findet ihr alle drei? |
+| `energylandia-moment-6.mp3` | Der Berg aus Holz. Diese Achterbahn heißt Zadra, das ist Polnisch für Holzsplitter. Sie ist über sechzig Meter hoch, so hoch wie ein Haus mit zwanzig Stockwerken. Dafür muss Thadeo noch ein gutes Stück wachsen. |
+| `energylandia-moment-7.mp3` | Liebes Christkind, lieber Mikołaj. Draußen ist es kalt, drinnen liegen Stifte in einer Trommel. Thadeo malt seinen Wunschzettel in Orange. Was draufsteht, wird nicht verraten. |
+| `energylandia-moment-8.mp3` | Ab die Post. Listy do Świętego Mikołaja steht auf dem Kasten: Briefe an den Nikolaus. In Polen heißt der Weihnachtsmann nämlich Święty Mikołaj. |
+| `energylandia-moment-9.mp3` | Ein Stein, den man essen könnte. Der graue Brocken ist Salz aus einem Bergwerk! Thadeo darf mit Hammer und Meißel klopfen. Wo heute das Bergwerk ist, war vor sehr langer Zeit ein Meer. Es ist ausgetrocknet, und das Salz ist geblieben. |
+| `energylandia-moment-10.mp3` | Zwei neue Bergleute. Solche Hüte mit Federbusch tragen Bergleute an Festtagen. Das Bergwerk gehört zu Wieliczka bei Krakau. Dort gibt es tief unter der Erde sogar Kronleuchter aus Salz. |
+| `energylandia-moment-11.mp3` | Drei, zwei, eins, los!. Rein in den Gummireifen, Beine hoch und festhalten. Thadeo ist schon fast unten angekommen. Wer will gleich noch einmal? |
+| `energylandia-moment-12.mp3` | Der Geschenke-Express. Wenn es dunkel wird, geht das Licht an. Die Lok ist voller Sterne, und in den Wagen stapeln sich die Päckchen. Wie viele Räder seht ihr? |
+| `energylandia-moment-13.mp3` | Zu groß für unter den Baum. Diese Geschenke sind größer als wir. Hinten leuchtet eine Mauer, die aussieht wie das Kolosseum in Rom. Dort waren wir auch schon! |
+| `energylandia-moment-14.mp3` | Pinguin und Löwe. Mama trägt einen Pinguin auf dem Kopf und Thadeo einen Löwen. Im Baum hängen Lebkuchenmänner, Herzen und Sterne aus Licht. Was entdeckt ihr noch? |
+
+## Polnische Ostsee
+
+| Dateiname | Text |
+|---|---|
+| `ostsee-moment-1.mp3` | Der Vogel auf dem Schild. Woliński Park Narodowy heißt Nationalpark Wolin. Auf dem runden Schild sitzt ein Seeadler auf seinem Nest. Er lebt hier wirklich. Breitet er die Flügel aus, sind sie länger als ein Erwachsener groß ist. |
+| `ostsee-moment-2.mp3` | Der runde Leuchtturm. Thadeo sitzt schon auf dem Schiff und schaut hinüber zum Leuchtturm von Kolberg. Er ist 26 Meter hoch, und sein dicker Fuß gehörte früher zu einer Festung. Nachts zeigt sein Licht den Schiffen den Weg nach Hause. |
+| `ostsee-moment-3.mp3` | Leinen los!. Der Wind pfeift, und das Land wird immer kleiner. Gut, dass eine Löwenmähne so schön warm hält. |
+| `ostsee-moment-4.mp3` | Die Welt in Lila. Durch das Busfenster sieht der Himmel ganz lila aus. Draußen steht ein großes Kreuz bei den Kiefern, und am Rand der Scheibe glitzert etwas. Wasser oder Eis? Was meint ihr? Łeba spricht man ungefähr wie Ueba, ganz schnell. Das Ł mit dem Strich klingt nämlich fast wie ein U. |
+| `ostsee-moment-5.mp3` | Eine Bank mit Schneekissen. Hoch oben auf der Steilküste steht eine Bank und schaut aufs Meer. Heute hat der Schnee dort Platz genommen. Unten rollen die Wellen ganz langsam an den weißen Strand. |
+| `ostsee-moment-6.mp3` | Schnee am Meer. Sand oder Schnee? Hier gibt es beides auf einmal. Thadeo hat die Hände vorsichtshalber in den Handschuhen gelassen. |
+| `ostsee-moment-7.mp3` | Die rosa Qualle. Jemand hat eine Qualle auf ein altes Boot gemalt. Echte Quallen haben kein Gehirn, kein Herz und keine Knochen. Trotzdem schwimmen sie schon viel länger durch die Meere, als es Dinosaurier gab. |
+| `ostsee-moment-8.mp3` | Hier fängt Polen an. Das steht auf dem Stein: Hel, Początek Polski. Das Tier darüber ist ein Greif, halb Adler und halb Löwe. Er ist das Wappentier der Kaschuben, die hier an der Küste zu Hause sind. |
+| `ostsee-moment-9.mp3` | Ein Boot im Ruhestand. Dieses Holzboot fährt nicht mehr hinaus. Dafür hat es ein neues Kleid in Türkis bekommen. Findet ihr die gemalten Wasserblasen? |
+| `ostsee-moment-10.mp3` | Das Tor zum Meer. Kąpielisko morskie heißt Badestelle am Meer. Im Sommer laufen hier Kinder mit Eimern und Schaufeln hindurch. Im Winter gehört das Tor den Wellen und dem Wind. |
+| `ostsee-moment-11.mp3` | Da ist es!. Erst kommt der Wald, dann kommen die Dünen, und dann hört man es rauschen. Wer zuerst das Meer sieht, darf rufen. |
+| `ostsee-moment-12.mp3` | Ausguck auf dem Baumstamm. Oben an der Kante stehen die Bäume dicht am Abgrund. Wenn Sturm und Wellen den Sand wegholen, rutscht manchmal einer herunter. Dann wird aus dem Baum ein Balancierbalken. |
+| `ostsee-moment-13.mp3` | Ein Tier aus Holz. Ist das ein Elefant, der den Rüssel hebt? Oder ein Seeungeheuer mit vielen Armen? Das Wasser hat diesen Baum ganz allein hierhergelegt. Was seht ihr? |
+| `ostsee-moment-14.mp3` | Das graue Schwanenkind. Junge Schwäne sind erst grau und braun. Weiß werden sie später, wenn sie erwachsen sind. Das Märchen vom hässlichen Entlein stimmt also ein bisschen. |
+| `ostsee-moment-15.mp3` | Alle in einer Reihe. Ein Schwan, zwei Schwäne, drei Schwäne … Wie viele schwimmen hier hintereinander her? |
+| `ostsee-moment-16.mp3` | Hallo, ist da jemand?. Im Winter ist der Strand leer und so breit wie ein Fußballplatz. Da kann man laut rufen und winken, und nur der Wind antwortet. |
+| `ostsee-moment-17.mp3` | Halt dich fest!. Die Birke am Weg ist dünn, aber zum Festhalten reicht sie. Der Sand unter den Stiefeln gibt bei jedem Schritt nach. |
+| `ostsee-moment-18.mp3` | Suppe zuerst. Fisch, Kartoffeln und drei Sorten Salat stehen auf dem Tisch. Thadeo sieht nur seine Suppe. Der dunkelrote Salat ist aus Roter Bete. Davon bekommt man eine rosa Zunge. |
+| `ostsee-moment-19.mp3` | Löwe trifft Erdbeereis. Eine Mütze mit Mähne und eine, die aussieht wie Erdbeereis mit Sahne. Welche würdet ihr nehmen? |
+| `ostsee-moment-20.mp3` | Ganz vorsichtig. Thadeo steht still im Schnee, und der kleine Hirsch lässt sich den Nacken kraulen. Seine Ohren sind so groß, dass er jeden Schritt hört. |
+| `ostsee-moment-21.mp3` | Die Kutsche aus Licht. Ein Pferd aus tausend Lichtern zieht eine Kutsche, die wie ein Kürbis aussieht. Welches Märchen ist das? |
+| `ostsee-moment-22.mp3` | Tanz unter dem Baum. Links unter dem Weihnachtsbaum tanzt ein Paar aus Licht. Vielleicht ist es gerade erst aus der Kutsche gestiegen. |
+
+## Rezept
+
+| Dateiname | Text |
+|---|---|
+| `rezept-gurkenquark-moment-1.mp3` | Alles aufs Tablett. Gurke, Joghurt, Zwiebeln, Knoblauch und Petersilie zurechtlegen. Ein Zerkleinerer zum Ziehen ist praktisch, denn er braucht keinen Strom. |
+| `rezept-gurkenquark-moment-2.mp3` | Zuerst die Zwiebeln. Die Zwiebeln in Scheiben schneiden und mit dem geschälten Knoblauch hineingeben. Die Klingen sind scharf. Das machen die Großen. |
+| `rezept-gurkenquark-moment-3.mp3` | Jetzt kommt Thadeo. Deckel fest zu, eine Hand obendrauf und dann ziehen, ziehen, ziehen! Drinnen wird alles klitzeklein. |
+| `rezept-gurkenquark-moment-4.mp3` | Die Gurke hinterher. Dicke Scheiben reichen. Deckel wieder zu und noch einmal kräftig ziehen. |
+| `rezept-gurkenquark-moment-5.mp3` | Halt, das genügt. Kleine Stückchen sollen übrig bleiben, damit es beim Essen knackt. Mit Salz und Pfeffer würzen. |
+| `rezept-gurkenquark-moment-6.mp3` | Weiß und grün. Die Klingen herausnehmen. Joghurt und grob geschnittene Petersilie dazugeben und alles umrühren. |
+| `rezept-gurkenquark-moment-7.mp3` | Die Cracker-Krone. Cracker rundherum hineinstecken, Tomaten in die Mitte und noch etwas Petersilie darüber. Fertig! |

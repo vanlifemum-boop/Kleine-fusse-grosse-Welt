@@ -1,6 +1,6 @@
 # Reisefotos für Kleine Füße, große Welt
 
-22 ausgewählte Reisefotos aus dem bereitgestellten Fotoarchiv. Die Bilddateien sind für die Internetseite verkleinert; ihre ursprünglichen Proportionen bleiben erhalten.
+72 Reisefotos. Die großen Fassungen der neueren Bilder liegen in `bilder-zum-bearbeiten/`. Die Bilddateien sind für die Internetseite verkleinert; ihre ursprünglichen Proportionen bleiben erhalten.
 
 `manifest.json` enthält Orte, Bildgrößen und deutsche Alternativtexte für die Einbindung. Aufnahmedaten wurden nicht ergänzt, wenn sie nicht belegt sind.
 

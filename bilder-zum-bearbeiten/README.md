@@ -13,8 +13,8 @@ Beim nächsten Bauen der Seite wird die neue Fassung übernommen.
 **Schon erledigt**
 
 - Orts- und Kameradaten sind aus allen Bildern entfernt.
-- Fremde Gesichter und Autokennzeichen sind unscharf, weil dieser Ordner öffentlich ist.
-- Zwei gespiegelte Selfies sind umgedreht, damit man die Schrift lesen kann (`gorzow-camper-abholen`, `duesseldorf-messe-hoernchen`).
+- Fremde Gesichter und Autokennzeichen sind nach bestem Wissen unscharf, weil dieser Ordner öffentlich ist.
+- Vier gespiegelte Selfies sind umgedreht (`gorzow-camper-abholen`, `duesseldorf-messe-hoernchen`, `krakau-wawel-mit-dir`, `breslau-schlitten-mit-dir`).
 - Das Video `koeln-domblick.mp4` ist ohne Ton gespeichert.
 
 Die älteren Reisefotos liegen in `assets/reisefotos/`.

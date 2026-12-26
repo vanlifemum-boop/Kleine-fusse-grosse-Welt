@@ -7,6 +7,10 @@ Familienreisen, Reiseplaner und Vorlesegeschichten mit Thadeo, Mama und Bobo. St
 | Was | Wo |
 |---|---|
 | Reiseziele, Ausflugstipps, Bücherliste | `werkzeug/daten.py` |
+| Bilder mit Geschichten auf den Reisezielseiten | `werkzeug/momente.py` |
+| Rezepte der Camperküche | `werkzeug/rezepte.py` |
+| Küstenkarte der polnischen Ostsee | `werkzeug/kueste.py` |
+| Alle weiteren besuchten Orte (Punkte auf der Weltkarte) | `werkzeug/besucht.py` |
 | Geschichten | `Buch-*.md` |
 | Texte der übrigen Seiten | `inhalt/*.html` |
 | Booking-Partnernummer | `assets/partner.js` (sofort wirksam, Links werden automatisch als Werbung markiert) |

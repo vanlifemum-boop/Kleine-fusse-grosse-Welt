@@ -196,6 +196,685 @@
       "alt": "Eis am Strand: Thadeo und Mama an der Riviera westlich von Genua",
       "width": 900,
       "height": 1200
+    },
+    {
+      "file": "danzig-gdansk-buchstaben.jpg",
+      "place": "Danzig",
+      "alt": "Thadeo steht im riesigen Buchstaben G des Schriftzugs Gdańsk",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "danzig-auster.jpg",
+      "place": "Danzig",
+      "alt": "Thadeo betrachtet eine große Auster",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "loewenzahnwiese.jpg",
+      "place": "",
+      "alt": "Thadeo pflückt Löwenzahn auf einer gelben Wiese",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "warschau-mit-dir.jpg",
+      "place": "Warschau",
+      "alt": "Mama und Thadeo vor den bunten Häusern der Warschauer Altstadt",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "warschau-barbakan.jpg",
+      "place": "Warschau",
+      "alt": "Das runde Tor aus roten Ziegeln am Rand der Altstadt",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-drei-zwerge.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo entdeckt drei kleine Bronzezwerge auf dem Pflaster",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "breslau-zwerge-geldautomat.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo zeigt auf Bronzezwerge an einem winzigen Geldautomaten",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-zwerg-janinek.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo bückt sich zu einem kleinen Bronzezwerg",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-zwerg-mit-becher.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo steht neben einem Bronzezwerg, der einen Becher hebt",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "breslau-karussell.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo sitzt auf einem bunten Karussellpferd im Süßigkeitenladen",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "breslau-suessigkeiten.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo im Süßigkeitenladen, hinter dem Fenster der Marktplatz",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "koeln-karneval.jpg",
+      "place": "Köln",
+      "alt": "Mama mit Heiligenschein und Thadeo im gelben Kostüm beim Karneval",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "koeln-karneval-am-rhein.jpg",
+      "place": "Köln",
+      "alt": "Mama und Thadeo geschminkt am Rhein, dahinter der Kölner Dom",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "koeln-karneval-kapelle.jpg",
+      "place": "Köln",
+      "alt": "Thadeo als Clown beim Karneval in Köln, dahinter eine Musikkapelle und der Dom",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "koeln-karneval-pferdewagen.jpg",
+      "place": "Köln",
+      "alt": "Thadeo schaut zu einem Karnevalswagen mit großen weißen Pferden hinauf",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "koeln-karneval-ausguck.jpg",
+      "place": "Köln",
+      "alt": "Thadeo schaut durch einen bunten Karnevalsorden",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "koeln-domblick.jpg",
+      "place": "Köln",
+      "alt": "Die Türme des Kölner Doms über den Bäumen",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "drachenfels-mit-dir.jpg",
+      "place": "Drachenfels",
+      "alt": "Mama und Thadeo an der Burgruine auf dem Drachenfels",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "drachenfels-rheinblick.jpg",
+      "place": "Drachenfels",
+      "alt": "Blick vom Drachenfels auf den Rhein mit einer Insel",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "leipzig-weihnachtsmarkt-mit-dir.jpg",
+      "place": "Leipzig",
+      "alt": "Mama und Thadeo im Schnee auf dem Leipziger Weihnachtsmarkt",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "leipzig-maerchenland.jpg",
+      "place": "Leipzig",
+      "alt": "Das beleuchtete Tor zum Leipziger Märchenland",
+      "width": 1200,
+      "height": 682
+    },
+    {
+      "file": "leipzig-froschkoenig.jpg",
+      "place": "Leipzig",
+      "alt": "Figuren aus dem Froschkönig vor einem verschneiten Schloss",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "leipzig-wichtel.jpg",
+      "place": "Leipzig",
+      "alt": "Thadeo schaut durch das Gesicht eines gemalten Wichtels",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "leipzig-lichterbaum-riesenrad.jpg",
+      "place": "Leipzig",
+      "alt": "Ein Baum aus Lichtern mit roten Kugeln, dahinter das Riesenrad",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "leipzig-von-oben.jpg",
+      "place": "Leipzig",
+      "alt": "Der Leipziger Weihnachtsmarkt vom Riesenrad aus gesehen",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "leipzig-messe-loewe.jpg",
+      "place": "Leipzig",
+      "alt": "Thadeo mit Löwenmütze vor einem blauen Löwen an der Leipziger Messe",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "leipzig-messe-flugzeug.jpg",
+      "place": "Leipzig",
+      "alt": "Thadeo in einem ausgestellten Flugzeugabteil auf der Messe",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "leipzig-messe-flugzeugsitz.jpg",
+      "place": "Leipzig",
+      "alt": "Thadeo sitzt in einem breiten Flugzeugsitz auf der Messe",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-striezelmarkt-mit-dir.jpg",
+      "place": "Dresden",
+      "alt": "Mama und Thadeo auf dem Striezelmarkt in Dresden",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-pyramide.jpg",
+      "place": "Dresden",
+      "alt": "Die große Weihnachtspyramide auf dem Striezelmarkt",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-pflaumentoffel.jpg",
+      "place": "Dresden",
+      "alt": "Ein riesiger Pflaumentoffel mit Zylinder und Leiter",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-frau-holle.jpg",
+      "place": "Dresden",
+      "alt": "Frau Holle am Turmfenster und die Goldmarie unter dem Tor",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-nussknacker.jpg",
+      "place": "Dresden",
+      "alt": "Ein großer Nussknacker auf dem Dach eines Nussstands",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-krippe.jpg",
+      "place": "Dresden",
+      "alt": "Eine große Holzkrippe mit runden Figuren",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-riesenrad.jpg",
+      "place": "Dresden",
+      "alt": "Ein altes Riesenrad über dem verschneiten Weihnachtsmarkt",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-rote-kugeln.jpg",
+      "place": "Dresden",
+      "alt": "Rote Weihnachtskugeln an einem Marktstand",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-frauenkirche.jpg",
+      "place": "Dresden",
+      "alt": "Blick durch eine Gasse zur Frauenkirche",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-sternenpyramide.jpg",
+      "place": "Dresden",
+      "alt": "Eine Pyramide mit Sternenflügeln vor der Frauenkirche",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "dresden-elbe-mit-dir.jpg",
+      "place": "Dresden",
+      "alt": "Mama und Thadeo über der Elbe in Dresden",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "duesseldorf-messe-hoernchen.jpg",
+      "place": "Düsseldorf",
+      "alt": "Mama und Thadeo mit einem großen Hörnchen auf der Campermesse",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "duesseldorf-messe-schildkroete.jpg",
+      "place": "Düsseldorf",
+      "alt": "Thadeo mit einer großen grünen Schildkröte auf der Campermesse",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "gorzow-camper-abholen.jpg",
+      "place": "Gorzów",
+      "alt": "Mama und Thadeo vor einem Camper in Gorzów",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "weihnachten-glaskugeln.jpg",
+      "place": "",
+      "alt": "Bunte Glaskugeln und Schmetterlinge in einem Schaufenster",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "weihnachten-schokoladenladen.jpg",
+      "place": "",
+      "alt": "Thadeo vor einem riesigen Weihnachtsmann im Schokoladenladen",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "krakau-wawel-drache.jpg",
+      "place": "Krakau",
+      "alt": "Der eiserne Drache unter der Wawelburg in Krakau",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "krakau-wawel-mit-dir.jpg",
+      "place": "Krakau",
+      "alt": "Mama und Thadeo vor der Kathedrale auf dem Wawel mit ihrer goldenen Kuppel",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "ostsee-thadeo-baumstamm.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Thadeo steht auf einem Baumstamm am Strand unter der Steilküste",
+      "width": 1200,
+      "height": 1200
+    },
+    {
+      "file": "camper-essen-im-wald.jpg",
+      "place": "",
+      "alt": "Eine dampfende Pfanne auf dem Holztisch, dahinter der rote Bus im Wald",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "wolin-nationalpark.jpg",
+      "place": "Wolin",
+      "alt": "Holzschilder am Eingang zum Nationalpark Wolin",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "polen-lichterkutsche-selfie.jpg",
+      "place": "Polen",
+      "alt": "Mama vor einem Weihnachtsbaum und einer Kutsche aus Lichtern",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "polen-lichterkutsche.jpg",
+      "place": "Polen",
+      "alt": "Thadeo sitzt zwischen einer leuchtenden Kutsche und einem Pferd aus Lichtern",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "polen-lichterkutsche-bus.jpg",
+      "place": "Polen",
+      "alt": "Ein leuchtender Weihnachtsbaum spiegelt sich im Fenster unseres Busses",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "polen-hirsch-streicheln.jpg",
+      "place": "Polen",
+      "alt": "Thadeo krault im Schnee einen kleinen Hirsch",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-mit-dir.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Mama und Thadeo in den Dünen, dahinter die Wellen der Ostsee",
+      "width": 1200,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-stegna.jpg",
+      "place": "Stegna",
+      "alt": "Der Zugang zum Strand von Stegna mit blauem Schild",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-thadeo-zieht.jpg",
+      "place": "",
+      "alt": "Thadeo zieht lachend am Griff des Zerkleinerers",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-gurkenscheiben.jpg",
+      "place": "",
+      "alt": "Gurkenscheiben im Zerkleinerer",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-klein-gehackt.jpg",
+      "place": "",
+      "alt": "Klein gehackte Gurke mit Zwiebeln",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-joghurt-petersilie.jpg",
+      "place": "",
+      "alt": "Joghurt und Petersilie in der Schüssel",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-fertig.jpg",
+      "place": "",
+      "alt": "Gurkenquark mit Crackern, Tomaten und Petersilie",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-fertig-nah.jpg",
+      "place": "",
+      "alt": "Eine Schüssel Gurkenquark mit Crackern, Tomaten und Petersilie",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-wurzel.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Ein angespülter Baum reckt seine Wurzeln in die Luft",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-zwiebeln-knoblauch.jpg",
+      "place": "",
+      "alt": "Zwiebelringe und Knoblauch im Zerkleinerer, davor eine Gurke",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-zutaten.jpg",
+      "place": "",
+      "alt": "Zerkleinerer, griechischer Joghurt und eine Gurke auf einem Tablett",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-duenenweg-mit-dir.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Mama auf einem Sandweg, hinter ihr Thadeo zwischen Birken",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-junger-schwan.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Ein grauer junger Schwan vor einem weißen Segelboot",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-fischlokal.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Thadeo löffelt Suppe, davor ein Teller mit Fisch und bunten Salaten",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "hel-buntes-boot.jpg",
+      "place": "Hel",
+      "alt": "Ein altes Holzboot mit türkisfarbenem Graffiti und dem Schriftzug Hel",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "hel-boot-qualle.jpg",
+      "place": "Hel",
+      "alt": "Thadeo mit Löwenmütze vor einem alten Boot mit einer aufgemalten rosa Qualle",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "hel-greif.jpg",
+      "place": "Hel",
+      "alt": "Ein großer Stein mit einem schwarzen Greif und der Inschrift Hel, Początek Polski",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-kopf-an-kopf.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Thadeo mit Löwenmütze lehnt sich an Mama mit rosa Strickmütze",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-thadeo-winkt.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Thadeo winkt am leeren Winterstrand",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "leba-kreuz.jpg",
+      "place": "Łeba",
+      "alt": "Ein großes Kreuz vor Kiefern, gesehen durch das Fenster des Busses",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-schwaene.jpg",
+      "place": "Polnische Ostsee",
+      "alt": "Schwäne schwimmen an einem steinigen Ufer entlang",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "kolberg-schiff-mit-dir.jpg",
+      "place": "Kolberg",
+      "alt": "Mama und Thadeo auf dem Schiff vor Kolberg",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "kolberg-leuchtturm.jpg",
+      "place": "Kolberg",
+      "alt": "Thadeo schaut durch das Schiffsfenster auf den Leuchtturm von Kolberg",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "chlapowo-bank.jpg",
+      "place": "Chłapowo",
+      "alt": "Eine verschneite Bank hoch oben an der Steilküste über der Ostsee",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "chlapowo-mit-dir.jpg",
+      "place": "Chłapowo",
+      "alt": "Mama und Thadeo im Schnee hoch über der Ostsee",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-wichtelstube.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo sitzt in einer Weihnachtsstube neben Wichteln und einem roten Briefkasten",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-schlitten-mit-dir.jpg",
+      "place": "Breslau",
+      "alt": "Mama und Thadeo mit Rentierschlitten vor dem großen Weihnachtsbaum in Breslau",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-rentier.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo hält die Zügel eines Rentierschlittens auf dem Breslauer Weihnachtsmarkt",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-schlitten.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo im roten Schlitten, dahinter ein riesiger Weihnachtsbaum",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-stiefeltasse.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo schaut aus einer riesigen blauen Tasse in Stiefelform",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-lichterzug.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo mit Löwenmütze vor einer bunt leuchtenden Lokomotive voller Geschenke",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "energylandia-geschenke.jpg",
+      "place": "Energylandia",
+      "alt": "Riesige leuchtende Geschenke vor einer nachgebauten römischen Mauer",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-reifenrutsche.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo saust in einem Gummireifen eine Rutschbahn hinunter",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-salz-klopfen.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo klopft mit Hammer und Meißel auf einen großen Salzstein",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-bergleute.jpg",
+      "place": "Energylandia",
+      "alt": "Mama und Thadeo mit Bergmannshüten am Stand des Salzbergwerks Wieliczka",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-wunschzettel-einwerfen.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo steckt seinen Wunschzettel in einen roten Briefkasten",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-wunschzettel-malen.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo malt an einem Fenstertisch seinen Wunschzettel",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-im-drachen.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo sitzt in einem Drachenwagen, dahinter die große Achterbahn",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-achterbahn.jpg",
+      "place": "Energylandia",
+      "alt": "Blick vom Riesenrad auf die hohe Achterbahn aus Holz und Stahl",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-riesenrad.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo schaut aus der Gondel des Riesenrads über den Park",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-drachenfluegel.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo breitet die Arme vor aufgemalten gelben Drachenflügeln aus",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-maskottchen.jpg",
+      "place": "Energylandia",
+      "alt": "Thadeo vor den großen Maskottchen des Freizeitparks",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-baum-mit-dir.jpg",
+      "place": "Energylandia",
+      "alt": "Mama und Thadeo vor dem großen Weihnachtsbaum",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "energylandia-eingang.jpg",
+      "place": "Energylandia",
+      "alt": "Mama und Thadeo vor dem weihnachtlichen Eingang von Energylandia",
+      "width": 900,
+      "height": 1200
     }
   ]
 }
