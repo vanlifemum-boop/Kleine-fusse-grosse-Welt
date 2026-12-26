@@ -7,7 +7,7 @@ from daten import *
 from embleme import EMBLEM,STEMPEL
 e=html.escape; Z={z['id']:z for z in ZIELE}; B={b['id']:b for b in BUECHER}
 NAV=[('reiseplaner.html','Reiseplaner'),('ziele.html','Reiseziele'),('buecherregal.html','Geschichten'),('weltkarte.html','Weltkarte'),('ausmalbilder.html','Ausmalen')]
-MEHR=[('reisen.html','Traumreisen'),('reisearten.html','Unterwegs mit …'),('ratgeber.html','Ratgeber'),('videos.html','Videos'),('shop.html','Shop'),('ueber-uns.html','Über uns')]
+MEHR=[('krakau.html','Thadeos Krakau'),('reisen.html','Traumreisen'),('reisearten.html','Unterwegs mit …'),('ratgeber.html','Ratgeber'),('videos.html','Videos'),('shop.html','Shop'),('ueber-uns.html','Über uns')]
 LOGO='<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="#ffc83d"/><g fill="none" stroke="#143a57" stroke-width="2" stroke-linecap="round"><circle cx="24" cy="26" r="13"/><path d="M11 26h26M24 13q-11 13 0 26M24 13q11 13 0 26"/></g></svg>'
 def foto(p,alt='',lage='',k='',lazy=True): return f'<img src="assets/{p}" alt="{e(alt)}"{f" class={k!r}" if k else ""}{f" style={chr(34)}object-position:{lage}{chr(34)}" if lage else ""}{" loading=lazy" if lazy else ""}>'
 def zbild(z,alt='',lazy=True): return foto(z['bild'],alt,z['lage'],lazy=lazy)
@@ -46,7 +46,7 @@ def seite(datei,titel,desc,main,aktiv=None,js=(),klasse='',kopf=''):
 <nav aria-label="Seiten"><h2>Entdecken</h2><ul>{li(NAV)}</ul></nav><nav aria-label="Weitere Seiten"><h2>Mehr</h2><ul>{li(MEHR)}</ul></nav>
 <div><h2>Rechtliches</h2><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul><p class="klein">Links mit * sind Werbung. Bucht ihr darüber, bekommen wir eine kleine Provision. Für euch bleibt der Preis gleich.</p></div>
 </div></footer>
-<script src="assets/partner.js"></script><script src="assets/main.js"></script><script src="assets/zaehler.js" defer></script>{''.join(f'<script {"type=module " if j in("film","globus") else ""}src="assets/{j}.js"></script>' for j in js)}
+<script src="assets/partner.js"></script><script src="assets/main.js"></script><script src="assets/zaehler.js" defer></script>{''.join(f'<script {"type=module " if j in("film","globus","krakau") else ""}src="assets/{j}.js"></script>' for j in js)}
 </body>
 </html>
 '''
@@ -79,6 +79,14 @@ seite('buecherregal.html','Geschichten zum Vorlesen','Sechs Vorlesegeschichten m
 <section class="titel-himmel"><div class="container zwei"><div><h1>Geschichten, die euch mitnehmen</h1><p class="lead">Thadeo stellt kluge Fragen, Mama weiß fast alles, und Bobo ist immer dabei. Jede Geschichte spielt an einem Ort, den ihr wirklich besuchen könnt.</p></div>{foto('reisefotos/genua-bustour-bobo-angeschnallt.jpg','Thadeo hat Bobo im Bus angeschnallt','50% 40%',lazy=False)}</div></section>
 <section class="section"><div class="container"><div class="filter-zeile" role="group" aria-label="Wofür interessiert sich dein Kind?"><span>Mein Kind mag</span>{''.join(f'<button class="chip" data-mag="{k}" aria-pressed="false">{t}</button>' for k,t in (('tiere','Tiere'),('schiffe','Schiffe'),('fahrzeuge','Fahrzeuge'),('geschichte','Alte Zeiten'),('meer','Meer')))}</div><div class="regal">{''.join(f'<div data-m="{b["m"]}">{buchkarte(b)}</div>' for b in BUECHER)}</div></div></section>
 <section class="section blau"><div class="container drei-tipps"><div><h2>So macht Vorlesen Spaß</h2></div><div><h3>Abends vor dem Ausflug</h3><p>Erst die Geschichte, dann der Ort. Am nächsten Tag kennt euer Kind den Turm schon.</p></div><div><h3>Kapitel für Kapitel</h3><p>Ein Kapitel dauert meist nur zwei bis vier Minuten. Das passt auch vor den Mittagsschlaf.</p></div><div><h3>Mit Nachtlicht</h3><p>Der dunkle Lesemodus ist sanft für müde Augen, und die Schrift könnt ihr größer stellen.</p></div></div></section>''',js=['leser'])
+# ---------- Krakau: vom Foto in die gezeichnete Welt
+KRK=[('Einmal zwinkern','Mama und Thadeo auf dem großen Marktplatz in Krakau. Hinter ihnen stehen die Tuchhallen.',''),
+('… und die Welt wird gezeichnet','Strich für Strich, erst einmal nur in Schwarz und Weiß.',''),
+('Jetzt kommt die Farbe','Sie läuft hinein, bis alles leuchtet. Und da oben fliegt schon etwas.',''),
+('Willkommen in Thadeos Krakau','Tippt auf den Platz, dann fliegen die Tauben auf.','<details class="frage"><summary><small>Frage für kleine Füße</small>Warum hört der Trompeter mitten im Lied auf?</summary><p>Zu jeder vollen Stunde spielt oben im Turm der Marienkirche eine Trompete. Eine alte Sage erzählt: Ein Wächter warnte die Stadt so vor Feinden, bis ihn ein Pfeil traf. Darum bricht die Melodie bis heute plötzlich ab.</p></details>'),
+('Wohin als Nächstes?','Auf der Weltkarte warten noch mehr Orte.','<div class="knoepfe"><a class="btn" href="weltkarte.html">Zur Weltkarte</a><a class="btn btn--hell" href="buecherregal.html">Geschichten lesen</a></div>')]
+seite('krakau.html','Thadeos Krakau','Ein Foto aus Krakau wird zur Zeichnung, bekommt Farbe und wird zur lebendigen Kinderwelt.','<section class="krk"><div class="krk-buehne"><img class="krk-ersatz" src="assets/krakau/bunt.webp" alt="Mama und Thadeo vor den Tuchhallen in Krakau, als Comic gezeichnet"><canvas aria-hidden="true"></canvas>'+''.join(f'<div class="krk-text"><h{1 if i==0 else 2}>{a}</h{1 if i==0 else 2}><p>{b_}</p>{c}</div>' for i,(a,b_,c) in enumerate(KRK))+'</div></section>',js=['krakau'],klasse='seite-globus')
+
 # ---------- Reiseziele
 def pins():
     try: from PIL import Image,ImageOps
