@@ -6,22 +6,21 @@
 
 /* ---------- Design-Tokens (Farbwelt, Typo, Abstände) ---------- */
 :root {
-  /* Farbwelt „Weltkarte & Geld": Meer-Blau, Land-/Geld-Grün, Münz-Gold.
-     Die Variablennamen bleiben aus Kompatibilität erhalten; --terracotta ist
-     jetzt die grüne Primärfarbe (Land/Geld), --blau das Meer, --sonne das Gold. */
+  /* Farbwelt „Gold & Blau". Die Variablennamen sind historisch:
+     --terracotta ist das Gold (Hauptfarbe), --sonne der hellblaue Akzent. */
   --terracotta:      #f2cf6a;   /* HAUPTFARBE: pastelliges Gold für Flächen/Buttons */
   --terracotta-dark: #9a7b1e;   /* dunkles Gold für Akzent-TEXTE (auf Weiß lesbar) */
-  --sand:            #eef3ec;   /* zartes Papier, leicht warm */
-  --sand-deep:       #e2ebd9;
-  --creme:           #f8fbf5;
+  --sand:            #eaf3f9;   /* zartes, helles Blau */
+  --sand-deep:       #d3e4ef;
+  --creme:           #f6fafd;
   --blau:            #4aa3cb;   /* Meer / Weltkugel (Pastellblau) */
   --blau-hell:       #7cc3e2;
   --blau-tief:       #2f7fa6;
-  --sonne:           #57c79a;   /* AKZENT: Pastellgrün (früher die Hauptfarbe) */
-  --blatt:           #86cfa8;   /* zusätzliches Pastellgrün */
+  --sonne:           #8ccbe8;   /* AKZENT: Hellblau */
+  --blatt:           #a9d8ee;   /* zusätzliches Hellblau */
 
-  --text:            #2b4a43;   /* weiches Dunkelgrün-Petrol, gut lesbar */
-  --text-soft:       #5c736d;
+  --text:            #23405a;   /* weiches Dunkelblau, gut lesbar */
+  --text-soft:       #526a7d;
   --weiss:           #ffffff;
 
   /* Schrift */
@@ -98,6 +97,7 @@ img { max-width: 100%; display: block; }
   margin-bottom: 0.4rem;
 }
 .section--blau .eyebrow { color: var(--sonne); }
+.newsletter .eyebrow { color: #ffe39a; }   /* helles Gold, lesbar auf Blau */
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -278,7 +278,7 @@ img { max-width: 100%; display: block; }
 }
 .tag--jahreszeit { background: #fbe6cf; color: #a5642a; }
 .tag--fahrzeug  { background: #d9ecf6; color: var(--blau-tief); }
-.tag--region    { background: #e4efd8; color: #4f6b34; }
+.tag--region    { background: #d5def5; color: #34498a; }
 .tag--thema     { background: #f2ddea; color: #96417a; }
 
 /* ---------- Illustrations-Platzhalter ----------
@@ -320,7 +320,7 @@ img { max-width: 100%; display: block; }
   background-position: center;
   background-size: 120px 40px;
   /* zwei kleine Fußabdrücke als SVG-Data-URI */
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'><g fill='%232e9e6b' opacity='0.6'><ellipse cx='24' cy='16' rx='7' ry='10'/><circle cx='18' cy='7' r='2.2'/><circle cx='24' cy='5' r='2.4'/><circle cx='30' cy='7' r='2.2'/><ellipse cx='60' cy='24' rx='7' ry='10'/><circle cx='54' cy='15' r='2.2'/><circle cx='60' cy='13' r='2.4'/><circle cx='66' cy='15' r='2.2'/><ellipse cx='96' cy='16' rx='7' ry='10'/><circle cx='90' cy='7' r='2.2'/><circle cx='96' cy='5' r='2.4'/><circle cx='102' cy='7' r='2.2'/></g></svg>");
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'><g fill='%234aa3cb' opacity='0.6'><ellipse cx='24' cy='16' rx='7' ry='10'/><circle cx='18' cy='7' r='2.2'/><circle cx='24' cy='5' r='2.4'/><circle cx='30' cy='7' r='2.2'/><ellipse cx='60' cy='24' rx='7' ry='10'/><circle cx='54' cy='15' r='2.2'/><circle cx='60' cy='13' r='2.4'/><circle cx='66' cy='15' r='2.2'/><ellipse cx='96' cy='16' rx='7' ry='10'/><circle cx='90' cy='7' r='2.2'/><circle cx='96' cy='5' r='2.4'/><circle cx='102' cy='7' r='2.2'/></g></svg>");
 }
 
 /* ---------- Affiliate-Kennzeichnung ---------- */
@@ -670,7 +670,7 @@ img { max-width: 100%; display: block; }
   content: "";
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgba(46,158,107,0.28) 22%, transparent 24%);
+  background-image: radial-gradient(rgba(74,163,203,0.28) 22%, transparent 24%);
   background-size: 14px 14px;
   opacity: 0.5;
   pointer-events: none;
