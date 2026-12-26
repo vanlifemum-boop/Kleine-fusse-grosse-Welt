@@ -67,8 +67,8 @@ dict(id='florenz',name='Florenz',land='Italien',lon=11.26,lat=43.77,bild='reisef
  T('Piazzale Michelangelo','Die ganze Stadt auf einen Blick, am schönsten am Abend.',1,'k',False,'natur')]),
 dict(id='hamburg',name='Hamburg',land='Deutschland',lon=10.0,lat=53.55,bild='bilder/karte-hamburg.webp',lage='50% 50%',claim='Kräne, Container und die kleinste große Welt',
  text='Hamburg ist ein Traum für Kinder, die Schiffe und Züge lieben. Auch bei Regen gibt es genug zu tun.',
- # Das Foto hamburg-am-hafen.jpg zeigt Danzig (Museumsschiff Sołdek). Bis ein echtes Hamburg-Foto da ist, steht hier keins.
- foto=[],erlebt='',
+ # Das Foto hamburg-am-hafen.jpg zeigt Danzig (Museumsschiff Sołdek). Es steht bei Danzig. Hamburg bekommt ein eigenes, sobald eins da ist.
+ foto=[],erlebt='Wir waren zusammen in Hamburg.',
  anreise=dict(auto='Park-and-Ride am Stadtrand und dann mit der Bahn weiter.',camper='In Hafennähe und am Stadtrand gibt es Stellplätze, vorher reservieren.',zug='Vom Hauptbahnhof ist man schnell am Wasser.',flug='Vom Flughafen fährt die S-Bahn in die Stadt.'),
  buecher=['piraten'],tipps=[
  T('Hafen und Landungsbrücken','Schiffe schauen kostet nichts. Mit der Hafenfähre wird daraus eine kleine Rundfahrt.',1,'h',False,'schiffe fahrzeuge meer','https://www.hvv.de/'),
@@ -77,6 +77,16 @@ dict(id='hamburg',name='Hamburg',land='Deutschland',lon=10.0,lat=53.55,bild='bil
  T('Tierpark Hagenbeck','Großer Tierpark mit Tropen-Aquarium für Regentage.',1,'g',False,'tiere','https://www.hagenbeck.de/'),
  T('Planten un Blomen','Park mit Spielplätzen und Wasser mitten in der Stadt.',1,'k',False,'natur','https://plantenunblomen.hamburg.de/'),
  T('KL!CK Kindermuseum','Anfassen und Ausprobieren ausdrücklich erlaubt.',3,'h',True,'museum','https://www.kindermuseum-hamburg.de/',bis=12)]),
+dict(id='danzig',name='Danzig',land='Polen',lon=18.65,lat=54.35,bild='reisefotos/hamburg-am-hafen.jpg',lage='40% 45%',claim='Große Schiffe mitten in der Stadt',
+ text='In Danzig liegt die Altstadt direkt am Wasser. Alte Speicher, Schiffe und ein riesiger Holzkran sind zu Fuß erreichbar, und der Strand ist auch nicht weit.',
+ foto=[('gdansk-am-wasser.jpg','Thadeo am Steuerrad mit Blick auf Danzig'),('hamburg-am-hafen.jpg','Thadeo schaut hinüber zum Museumsschiff Sołdek')],erlebt='Thadeo stand am großen Steuerrad und hat am Ufer den Schiffen zugesehen.',
+ anreise=dict(auto='Außerhalb der Altstadt parken und am Wasser entlang hineinlaufen.',camper='Besser in Strandnähe stehen und mit Straßenbahn oder Zug in die Altstadt fahren.',zug='Der Hauptbahnhof liegt nah an der Altstadt.',flug='Vom Flughafen fahren Bahn und Bus in die Stadt.'),
+ buecher=['piraten'],tipps=[
+ T('Am Wasser der Altstadt','An der Mottlau entlanglaufen und Schiffe schauen. Gegenüber liegt das Museumsschiff Sołdek.',1,'k',False,'schiffe geschichte meer','',True),
+ T('Schifffahrtsmuseum','Alte Speicher voller Schiffsgeschichte. Zum Museum gehört auch die Sołdek.',5,'h',True,'schiffe museum geschichte','https://nmm.pl/'),
+ T('Hevelianum','Mitmach-Ausstellungen in einer alten Festung auf dem Hügel, gleich hinter dem Bahnhof.',4,'h',True,'museum geschichte','https://hevelianum.pl/'),
+ T('Zoo in Oliwa','Großer Zoo im Grünen, viel Platz zum Laufen.',1,'h',False,'tiere natur','https://zoo.gdansk.pl/'),
+ T('Ostseestrand','Sand, Wellen und mit etwas Glück ein kleines Stück Bernstein.',1,'h',False,'meer natur')]),
 dict(id='sylt',name='Sylt',land='Deutschland',lon=8.31,lat=54.90,bild='reisefotos/sylt-mit-dir.jpg',lage='60% 60%',claim='Wind in den Haaren, Sand in den Schuhen',
  text='Auf Sylt braucht es kein großes Programm: Strand, Watt, Dünen und bei Sturm ein warmer Ort. Die Fahrt über den Damm ist schon das erste Abenteuer.',
  foto=[('sylt-mit-dir.jpg','Ein gemeinsamer Inselmoment im Nordseewind'),('sylt-aquarium.jpg','Thadeo entdeckt die Unterwasserwelt im Aquarium')],erlebt='Nordseewind im Gesicht und bunte Fische im Aquarium: So war es bei uns.',

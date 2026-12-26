@@ -7,7 +7,7 @@ async function start(el){
   const r=new THREE.WebGLRenderer({canvas:lw,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.setClearColor('#050d17');
   const sz=new THREE.Scene(),kam=new THREE.PerspectiveCamera(32,1,.05,200),{g,sonne}=await erde(r);sz.add(g);const kugel=g.children[0];
   // Bruecken zwischen den Orten, dazu ein Lichtpunkt, der sie abfaehrt
-  const reihe=['sylt','hamburg','paris','genua','pisa','florenz','rom','venedig','salzburg'].map(i=>ziele.find(z=>z.id===i)).filter(Boolean),B=reihe.map((a,i)=>{const b=reihe[(i+1)%reihe.length],m=bogen([a.lon,a.lat],[b.lon,b.lat]);m.material.opacity=.8;g.add(m);return m});
+  const reihe=['sylt','hamburg','danzig','salzburg','venedig','rom','florenz','pisa','genua','paris'].map(i=>ziele.find(z=>z.id===i)).filter(Boolean),B=reihe.map((a,i)=>{const b=reihe[(i+1)%reihe.length],m=bogen([a.lon,a.lat],[b.lon,b.lat]);m.material.opacity=.8;g.add(m);return m});
   const licht=new THREE.Mesh(new THREE.SphereGeometry(.018,16,12),new THREE.MeshBasicMaterial({color:'#fff3d0'}));g.add(licht);
   let lon=-30,lat=22,zl=10,zb=47,dist=27,zd=9.6,zieht=0,bx,by,wahl=null,sicht=true,vl=0,vb=0;const NAH=6.35;
   const waehle=z=>{wahl=z;zl=z.lon+Math.round((lon-z.lon)/360)*360;zb=z.lat;zd=6.9;vl=vb=0;ziele.forEach(x=>x.k.setAttribute('aria-pressed',x===z));document.querySelectorAll('.ziel-karte').forEach(k=>k.hidden=k.dataset.fuer!==z.id);document.querySelector('.globus-hinweis').hidden=true};
