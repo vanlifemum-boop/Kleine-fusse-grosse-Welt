@@ -1,11 +1,11 @@
 """Baut aus den Modellblaettern eine 3D-Figur mit Skelett und Bewegungen und schreibt assets/figuren/{name}.glb und .blend.
-Aufruf: python3 werkzeug/blender/figur.py thadeo|mama   (braucht: pip install bpy scikit-image scipy opencv-python)"""
+Aufruf: python3 werkzeug/blender/figur.py thadeo|mama (Krakau) oder {stadt}-{person}, zum Beispiel genua-thadeo (siehe personen.py)   (braucht: pip install bpy scikit-image scipy opencv-python)"""
 import bpy,sys,os,math,cv2,numpy as np
 from scipy import ndimage as nd
 from skimage.measure import marching_cubes
 from mathutils import Quaternion,Vector
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);from masse import F
-WURZEL=os.path.dirname(os.path.dirname(H));A=WURZEL+'/assets/animation/avatare/krakau-altersstufe/';AUS=WURZEL+'/assets/figuren/';N=sys.argv[1];M=F[N];TMP=os.environ.get('ZWISCHEN','/tmp')
+WURZEL=os.path.dirname(os.path.dirname(H));A=WURZEL+'/assets/animation/avatare/krakau-altersstufe/';AUS=WURZEL+'/assets/figuren/';N=sys.argv[1];AUTO=N not in F;KIND=N.endswith('thadeo') or N.endswith('bobo');TMP=os.environ.get('ZWISCHEN','/tmp')
 lese=lambda t:(np.array(sorted(t),float),np.array([t[k] for k in sorted(t)],float))
 def tab(t,z,s=5):
     k,v=lese(t);r=lambda q:nd.gaussian_filter1d(np.interp(np.arange(-20,900),k,q),s)[np.clip(np.round(z).astype(int)+20,0,919)];return r(v) if v.ndim==1 else (r(v[:,0]),r(v[:,1]))
@@ -21,16 +21,19 @@ def maske(b,tol=15):
 def fuell(b,m,e=2):
     i=nd.distance_transform_edt(~nd.binary_erosion(m,iterations=e),return_distances=False,return_indices=True);return b[i[0],i[1]].astype(np.float32)
 # ---------- Vorlagen
-B=cv2.imread(A+N+'-modellblatt.webp');mB=maske(B);mund=cv2.imread(A+'mundformen.webp');g=M['gesicht'];K=2
+if AUTO:
+    from messen import messen
+    B,mB,M=messen(*N.split('-'),WURZEL);mund=None;K=2
+else: M=F[N];B=cv2.imread(A+N+'-modellblatt.webp');mB=maske(B);mund=cv2.imread(A+'mundformen.webp');g=M['gesicht'];K=2
 mF=mB.copy()
 if 'haar' in M:
     # graublaue Reste zwischen den Straehnen durch Haarfarbe ersetzen
     q=B[:300].astype(int);w=(q[...,0]>q[...,2]-14)&(q.sum(-1)>210);yy,xx=np.mgrid[:300,:B.shape[1]];w&=(np.hypot((xx-M['cx'])/44,(yy-100)/62)>1)&((yy<190)|(np.abs(xx-M['cx'])>62))&(xx<900);mF[:300]&=~nd.binary_dilation(w,iterations=3)
-bild=fuell(B,mF,3);gross=cv2.resize(bild,None,fx=K,fy=K,interpolation=cv2.INTER_CUBIC)
+bild=fuell(B,mF,6 if AUTO else 3);gross=cv2.resize(bild,None,fx=K,fy=K,interpolation=cv2.INTER_CUBIC)
 def holm(x,z,sp=0):
     """Farbe aus dem Mundform-Blatt an Koerperstelle x, Zeile z"""
     mm=holm.b;u=(g['mx']+(x-g['x'])/g['s']+sp*mund.shape[1]/8).astype(np.float32);v=(g['mz']+(z-g['z'])/g['s']).astype(np.float32);return cv2.remap(mm,u,v,cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).reshape(*x.shape,3)
-holm.b=(fuell(mund,maske(mund,14),6) if N=='thadeo' else mund.astype(np.float32))
+holm.b=None if AUTO else (fuell(mund,maske(mund,14),6) if N=='thadeo' else mund.astype(np.float32))
 nimm=lambda im,u,v:cv2.remap(im,(np.asarray(u)*K).astype(np.float32),(np.asarray(v)*K).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).reshape(-1,3)
 glatt=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
 HL=np.zeros(300);HR=np.zeros(300)
@@ -42,14 +45,19 @@ for q in range(300):
     s=np.flatnonzero(mB[q,1330:1680])
     if len(s): HB[q]=min(M['cb']-1330-s[0],s[-1]+1330-M['cb'])
 HL,HR=[nd.gaussian_filter1d(nd.minimum_filter1d(np.minimum(v,82),7),3) for v in(HL,HR)]
+def mundbild(xx,zz,s):
+    # Gezeichneter Mund: Kinn faehrt herunter, dazwischen Mundhoehle, Zaehne und Zunge
+    mx,mz,mw=M['mund'];mx-=M['cx'];G=[0,9,4,2,12,6,3,7][s]*mw/18;d=np.clip(1-((xx-mx)/(mw*(.62 if s==4 else .8)))**2,0,1)**.5*G;un=zz-mz;fall=1-glatt(mw*.9,mw*1.9,un-d);q=np.where(un>d,zz-d*fall,np.where(un>0,mz,zz));c=nimm(gross,xx.ravel()+M['cx'],q.ravel()).reshape(*xx.shape,3);i=glatt(-.6,.6,un)*glatt(-.6,.6,d-un)*(d>.8);f=np.zeros_like(c)+np.array([34,24,92.]);za=(un<np.minimum(d*.42,4.2))&(s!=4);f[za]=(248,250,252);zu=(un>d*.62);f[zu]=(104,98,214);ra=np.minimum(np.abs(un),np.abs(d-un))<1.1;f[ra]=(30,24,48);return c*(1-i[...,None])+f*i[...,None]
 def vorn(x,z):
-    c=nimm(gross,x+M['cx'],z);
+    c=nimm(gross,x+M['cx'],z)
+    if AUTO: return c
     if N=='thadeo': h=holm(x.reshape(-1,1),z.reshape(-1,1)).reshape(-1,3);w=1-glatt(M['kopf_neu']-6,M['kopf_neu']+6,z)
     else: h=holm(x.reshape(-1,1),z.reshape(-1,1)).reshape(-1,3);w=1-glatt(.72,1.,np.hypot(x/38,(z-102)/50))
     return c*(1-w[:,None])+h*w[:,None]
 # ---------- Koerper als Feld (positiv = innen)
-S=2.5;xs=np.arange(-250,251,S);ys=np.arange(-120,121,S);zs=np.arange(-12,870,S);X,Y,Z=[q.astype(np.float32) for q in np.meshgrid(xs,ys,zs,indexing='ij')];row=M['sohle']-Z
+GX,GY=M.get('weit',(250,120));S=2.5 if GX*GY<45000 else 3.;xs=np.arange(-GX,GX+1,S);ys=np.arange(-GY,GY+1,S);zs=np.arange(-12,870,S);X,Y,Z=[q.astype(np.float32) for q in np.meshgrid(xs,ys,zs,indexing='ij')];row=M['sohle']-Z
 def scheiben(d,xc=0.,rowz=None):
+    if 'xc' in d: xc=tab(d['xc'],M['sohle']-zs,2.5)
     k=np.array(sorted(d['hw']));r=M['sohle']-zs;hw=np.maximum(tab(d['hw'],r,2.5),.5);y0,y1=tab(d['y'],r,2.5);yc=(y0+y1)/2-M['cy'];b=np.maximum((y1-y0)/2,.5);p=d.get('p',2.3)
     q=(np.abs((X-xc)/hw)**p+np.abs((Y-yc)/b)**p)**(1/p);f=(1-q)*np.minimum(hw,b);e=np.minimum(r-k[0],k[-1]-r);return np.minimum(f,e[None,None,:]+1).astype(np.float32)
 def kette(L,sp=1):
@@ -58,34 +66,67 @@ def kette(L,sp=1):
         dx,dz=b[0]-a[0],b[1]-a[1];l=math.hypot(dx,dz);tt=((X-a[0])*dx+(Z-a[1])*dz)/l**2;t=np.clip(tt,0,1);qx=X-(a[0]+t*dx);qz=Z-(a[1]+t*dz);rx=a[3]+t*(b[3]-a[3]);ry=a[4]+t*(b[4]-a[4]);qy=Y-(a[2]+t*(b[2]-a[2]));v=(1-np.sqrt((qx**2+qz**2)/rx**2+qy**2/ry**2))*np.minimum(rx,ry);n=v>f;f=np.where(n,v,f);T=np.where(n,i+t,T)
     return f,T
 def ei(x,z,y,rx,rz,ry): return ((1-np.sqrt(((X-x)/rx)**2+((Z-(M['sohle']-z))/rz)**2+((Y-(y-M['cy']))/ry)**2))*min(rx,rz,ry)).astype(np.float32)
-P={};P['kopf']=scheiben(M['kopf']);P['kopf']=np.maximum(P['kopf'],ei(*M['nase'][:3],*M['nase'][3:]))
+P={};P['kopf']=scheiben(M['kopf']);P['kopf']=np.maximum(P['kopf'],ei(*M['nase'][:3],*M['nase'][3:])) if M['nase'] else P['kopf']
 for x,z,y,rx,rz,ry in M['ohren']: P['kopf']=np.maximum(P['kopf'],np.maximum(ei(x,z,y,rx,rz,ry),ei(-x,z,y,rx,rz,ry)))
 if 'haar' in M:
     P['haar']=scheiben(M['haar'])
     for sp in(1,-1): P['haar']=np.maximum(P['haar'],kette(M['straehne'],sp)[0])
-P['hals']=scheiben(M['hals']);P['rumpf']=np.maximum(scheiben(M['rumpf']),scheiben(M['becken']))
+P['hals']=scheiben(M['hals']);P['rumpf']=scheiben(M['rumpf']) if AUTO else np.maximum(scheiben(M['rumpf']),scheiben(M['becken']))
+if 'maehne' in M: P['maehne']=scheiben(M['maehne'])
+if 'rueck' in M: P['ruecken']=scheiben(M['rueck'])
 b=M['beine'];r=M['sohle']-zs
 for i,n in enumerate(('beinR','beinL')):
-    a0,a1=b['spalten'][i];li=np.zeros(len(r));re=np.zeros(len(r))
-    for j,q in enumerate(r):
+    li=np.zeros(len(r));re=np.zeros(len(r))
+    if AUTO: li,re=[b['lr'][np.clip(np.round(r).astype(int),0,859),2*i+k] for k in(0,1)]
+    else: a0,a1=b['spalten'][i]
+    for j,q in enumerate(r if not AUTO else []):
         s=np.where(mB[int(np.clip(q,b['z'][0]+30,b['z'][1])),a0:a1])[0];li[j],re[j]=a0+s[0],a0+s[-1]
-    li,re=[nd.gaussian_filter1d(v,1.6) for v in(li,re)];xc=(li+re)/2-M['cx'];hw=(re-li)/2;yc=tab(b['mitte'],r)-M['cy'];d=tab(b['tiefe'],r);q=(np.abs((X-xc)/hw)**2.2+np.abs((Y-yc)/d)**2.2)**(1/2.2);P[n]=np.minimum((1-q)*np.minimum(hw,d),np.minimum(r-b['z'][0],b['z'][1]-r)+1).astype(np.float32);P[n]=np.maximum(P[n],scheiben(M['schuhe'],M['schuhe']['x'][i]-M['cx']))
+    li,re=[nd.gaussian_filter1d(v,1.6) for v in(li,re)];xc=(li+re)/2-M['cx'];hw=(re-li)/2;yc=tab(b['mitte'],r)-M['cy'];d=tab(b['tiefe'],r)
+    if AUTO and M['wer']=='bobo': kf=np.sqrt(np.clip(1-(np.clip(b['z'][0]+95-r,0,94)/95)**2,.02,1));hw=hw*(.6+.4*kf);d=d*(.55+.45*kf)
+    q=(np.abs((X-xc)/hw)**2.2+np.abs((Y-yc)/d)**2.2)**(1/2.2);P[n]=np.minimum((1-q)*np.minimum(hw,d),np.minimum(r-b['z'][0],b['z'][1]-r)+1).astype(np.float32);P[n]=P[n] if AUTO else np.maximum(P[n],scheiben(M['schuhe'],M['schuhe']['x'][i]-M['cx']))
 P['armR'],TR=kette(M['arm']);P['armL'],TL=kette(M['arm'],-1)
 fe=np.full(X.shape,-99,np.float32)
 for n,f in P.items():
     # weich verschmelzen
-    k=7. if n not in('beinR','beinL') else 3.;h=np.clip(.5+.5*(f-fe)/k,0,1);fe=fe*(1-h)+f*h+k*h*(1-h)
+    k=2.5 if AUTO and n[:3]=='arm' else 7. if n not in('beinR','beinL') or AUTO and n=='beinR' else 3.;h=np.clip(.5+.5*(f-fe)/k,0,1);fe=fe*(1-h)+f*h+k*h*(1-h)
+if AUTO: # unter der Achsel Arm und Rumpf trennen, damit der Stoff beim Winken nicht mitzieht
+    fa=np.maximum(P['armR'],P['armL']);fr=np.max([P[q] for q in P if q[:3]!='arm'],0);fe=np.where(row>M['achsel']-28,np.minimum(fe,-(np.minimum(fa,fr)+4.)),fe)
 fe=nd.gaussian_filter(fe,.75);v,t,_,_=marching_cubes(fe,0);v=v*S+np.array([xs[0],ys[0],zs[0]])
 # ---------- Blender: Netz vereinfachen und glaetten
 bpy.ops.wm.read_factory_settings(use_empty=True);u=M['hoehe']/(M['sohle']-M['oben']);sc=bpy.context.scene;sc.render.fps=24
 def netz(n,v,t): m=bpy.data.meshes.new(n);m.from_pydata((np.c_[v[:,0],-v[:,1],v[:,2]]*u).tolist(),[],t.tolist());m.update();o=bpy.data.objects.new(n,m);sc.collection.objects.link(o);return o
 o=netz(N,v,t[:,::-1]);bpy.context.view_layer.objects.active=o;o.select_set(True);bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');bpy.ops.mesh.normals_make_consistent(inside=False);bpy.ops.object.mode_set(mode='OBJECT')
-md=o.modifiers.new('g','SMOOTH');md.factor=.5;md.iterations=3;bpy.ops.object.modifier_apply(modifier='g');md=o.modifiers.new('d','DECIMATE');md.ratio=min(1,11000/len(t));bpy.ops.object.modifier_apply(modifier='d');bpy.ops.object.shade_smooth()
+md=o.modifiers.new('g','SMOOTH');md.factor=.5;md.iterations=3;bpy.ops.object.modifier_apply(modifier='g');md=o.modifiers.new('d','DECIMATE');md.ratio=min(1,(11000 if not AUTO else 7600)/len(t));bpy.ops.object.modifier_apply(modifier='d');bpy.ops.object.shade_smooth()
 bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');bpy.ops.uv.smart_project(angle_limit=math.radians(62),island_margin=.006,area_weight=.3);bpy.ops.object.mode_set(mode='OBJECT')
 m=o.data;V=np.array([q.co[:] for q in m.vertices]);NO=np.array([q.normal[:] for q in m.vertices]);V=np.c_[V[:,0],-V[:,1],V[:,2]]/u;NO=np.c_[NO[:,0],-NO[:,1],NO[:,2]];m.calc_loop_triangles();LT=np.array([q.loops[:] for q in m.loop_triangles]);LV=np.array([l.vertex_index for l in m.loops]);UV=np.array([q.uv[:] for q in m.uv_layers[0].data])
 wert=lambda f,p:nd.map_coordinates(f,((p-np.array([xs[0],ys[0],zs[0]]))/S).T,order=1,mode='nearest')
 TEIL=list(P);WT=np.stack([wert(P[n],V) for n in TEIL],1)
 # ---------- Farbe backen
+kachel=lambda q,u,v:nimm(gross,q[0]+np.abs((u%(2*(q[1]-q[0])))-(q[1]-q[0])),q[2]+np.abs((v%(2*(q[3]-q[2])))-(q[3]-q[2])))
+if AUTO:
+    cxi=int(M['cx']);wi=int(M['ws']*.8);ZM=np.median(bild[:,cxi-wi:cxi+wi],1).astype(np.float32);ZR=ZM;ZM=nd.median_filter(ZM,(111,1));kante=nd.maximum_filter1d((np.abs(np.diff(ZM,axis=0,prepend=ZM[:1])).sum(1)>40).astype(float),3);ZM=ZM*(1-.6*nd.gaussian_filter1d(kante,.7))[:,None];AZ=np.array([a[1] for a in M['arm']]);AX=np.array([M['cx']-a[0] for a in M['arm']]);hx,hz_=M['gelenk']['hand'];HT=bild[int(hz_)+4:int(hz_)+30,int(hx)-9:int(hx)+9].reshape(-1,3);HT=np.median(HT[HT.sum(1)>=np.quantile(HT.sum(1),.6)],0)
+def farbe_auto(x,z,Yb,n,te,cv,cs):
+    # Vorn aus der Vorderansicht, Seiten aus der Seitenansicht. Rueckseite: Kopf und Rucksack aus dem hinteren Streifen der Seitenansicht, Kleidung im Stoff der Vorderseite
+    zi=np.clip(z.round().astype(int),0,859);h0,h1=M['y0'][zi],M['y1'][zi];bein=np.isin(te,['beinR','beinL']);arm=np.isin(te,['armR','armL']);kopf=(np.isin(te,['kopf','hals'])&(z<M['hals_z']))|(te=='maehne');rk=te=='ruecken';bobo=M['wer']=='bobo'
+    ny,nx=n[:,1],np.abs(n[:,0]);cs=nimm(gross,np.clip(Yb,h0+7,h1-7),z);haar=(te=='maehne')|(kopf&(z>M['kinn']-20))|((te=='rumpf')&(z<M['haar_bis']+4*np.sin(x*.35)+3*np.sin(x*.9)))
+    weit=np.where(rk,(M['vor'] or 0)-h0-8,np.minimum((h1-h0)*.34,46));st=nimm(gross,h0+8+np.clip((x+64)/128,0,1)*np.maximum(weit-8,2),z)
+    glattst=kachel(M['muster'],x+500,z) if M['muster'] else ZM[zi]
+    if M['muster'] and M['hemd']: glattst=np.repeat(np.percentile(glattst,90,0)[None],len(x),0)
+    if M['muster']: mt=np.median(bild[M['muster'][2]:M['muster'][3],M['muster'][0]:M['muster'][1]].reshape(-1,3),0);kn=(np.abs(ZM[zi]-mt).sum(1)>95)&(z>(M['hemd'] or M['muster'][3]));glattst=np.where(kn[:,None],ZM[zi] if not M['hemd'] else np.median(ZR[M['hemd']+15:M['hemd']+95],0),glattst)
+    if not bobo:
+        ax=np.interp(z,AZ,AX)*np.sign(x);bx=np.where(x<0,M['lr'][zi,0]+M['lr'][zi,1],M['lr'][zi,2]+M['lr'][zi,3])/2-M['cx'];cv=np.where(arm[:,None],nimm(gross,ax+(x-ax)*.8+M['cx'],z),np.where((bein&(z>M['saum']+10))[:,None],nimm(gross,bx+(x-bx)*.9+M['cx'],z),cv))
+    schuh=bein&(z>768);cb=np.where((rk|(kopf&~haar)|haar|schuh)[:,None],np.where(schuh[:,None],nimm(gross,h0+8+np.abs(x*0)+10+(x%17)*.4,z),st),np.where(bein[:,None],cv,glattst))
+    hand=bein&(z<M['arm'][-1][1]+26);cs=np.where(hand[:,None],cv,cs)
+    if bobo:
+        fell=kachel((M['cx']+30,M['cx']+92,455,560),x+Yb*.8+900,z);fell=fell*.55+np.median(fell,0)*.45;cb=cs=fell;du=(1-glatt(330,470,cv.sum(1)))*((z>440)|arm|(np.abs(x)>125));cv=cv*(1-du[:,None])+fell*du[:,None]
+    else:
+        hell=cv.sum(1)/HT.sum();fern=glatt(.05,.09,np.abs(cv/np.maximum(cv.sum(1),1)[:,None]-HT/HT.sum()).sum(1));k=((arm&(z>hz_+6))*np.maximum(fern,1-glatt(.55,.85,hell)))[:,None];cv=cv*(1-k)+HT*.88*k
+    wv=glatt(.1,.5,ny);wb=glatt(.1,.6,-ny);ws=np.clip(1-wv-wb,0,1)
+    a=glatt(*M['koerper_y'],Yb);wv=np.where(kopf,a*glatt(-.1,.25,ny),wv);wv=np.where(te=='maehne',glatt(.05,.45,ny),wv);ws=np.where(kopf,np.clip(1-wv-wb,0,1),ws)
+    innen=bein&(np.sign(x)*n[:,0]<.1);oben=np.isin(te,['rumpf','hals'])&~kopf
+    q=oben|innen;wv=np.where(q,glatt(-.3,.0,ny),wv);wb=np.where(q,1-wv,wb);ws=np.where(q,0,ws)
+    wv=np.where(arm,1 if not bobo else glatt(.1,.5,ny),wv);wb=np.where(arm,0 if not bobo else 1-wv,wb);ws=np.where(arm,0,ws);wv=np.where(rk,0,wv)
+    s=np.maximum(wv+wb+ws,1e-4);return (cv*wv[:,None]+cb*wb[:,None]+cs*ws[:,None])/s[:,None]
 def farbe(p,n):
     x,y,z=p[:,0],p[:,1],M['sohle']-p[:,2];W=np.stack([wert(P[k],p) for k in TEIL],1);te=np.array(TEIL)[W.argmax(1)];Yb=y+M['cy']
     ha=te=='haar';xk=np.interp(z,[30,50,70,125,150,175],[0,40,50,48,40,0]);xv=np.where(ha,np.sign(x)*np.maximum(np.abs(x),xk),x);cv=vorn(xv,z);cs=nimm(gross,Yb,z);cb=nimm(gross,M['cb']-np.where(ha,x*.82,x),z);wv=np.clip(n[:,1],0,1)**3;wb=np.clip(-n[:,1],0,1)**3;ws=np.clip(np.abs(n[:,0]),0,1)**3
@@ -93,8 +134,9 @@ def farbe(p,n):
     haar=te=='haar';gr=np.where(x<0,HL[np.clip(z.astype(int),0,299)],HR[np.clip(z.astype(int),0,299)]);wh=glatt(.0,.45,n[:,1])*glatt(1070,1092,Yb)*(1-glatt(gr-16,gr-5,np.abs(x)));zh=np.maximum(z*.93+8,46);hs=nimm(gross,M['cb']-np.sign(x)*np.minimum(HB[np.clip(zh.astype(int),0,299)]*.8,np.clip(6+(Yb-990)*.3+(80-np.abs(x))*.75,6,64)),zh);wr=glatt(.15,.6,-n[:,1])
     cs=np.where(ha[:,None],hs,cs);wv=np.where(haar,wh,wv);wb=np.where(haar,(1-wh)*wr,wb);ws=np.where(haar,(1-wh)*(1-wr),ws)
     if M['ohren']: wv=np.where(kopf&(np.abs(x)>49)&(z>122)&(z<174),np.maximum(wv,3*glatt(.05,.45,n[:,1])),wv)
-    rumpf=np.isin(te,['rumpf'])|((te=='hals')&~kopf);ws=np.where(rumpf,0,ws);arm=np.isin(te,['armR','armL','beinR','beinL']);aus=(np.sign(x)*n[:,0]>.1)&np.isin(te,['beinR','beinL'])&(z>M['gelenk']['huefte'][1]+48);ws=np.where(arm&~aus,0,ws)
+    rk=te=='ruecken';ws=np.where(rk,1,ws);wv=np.where(rk,0,wv);wb=np.where(rk,0,wb);rumpf=np.isin(te,['rumpf'])|((te=='hals')&~kopf);ws=np.where(rumpf,0,ws);arm=np.isin(te,['armR','armL','beinR','beinL']);aus=(np.sign(x)*n[:,0]>.1)&np.isin(te,['beinR','beinL'])&(z>M['gelenk']['huefte'][1]+48);ws=np.where(arm&~aus,0,ws)
     q=rumpf|(arm&~aus);wv=np.where(q,glatt(-.35,.15,n[:,1]),wv);wb=np.where(q,1-glatt(-.35,.15,n[:,1]),wb);s=np.maximum(wv+wb+ws,1e-4);c=(cv*wv[:,None]+cb*wb[:,None]+cs*ws[:,None])/s[:,None]
+    if AUTO: return farbe_auto(x,z,Yb,n,te,cv,cs)
     if 'haar' in M:
         grau=1-glatt(26,52,c[:,2]-c[:,0]);ort=np.where(haar|(z<34),1,np.where(te=='kopf',glatt(36,42,np.abs(x))*(z<80),0));k=(grau*ort)[:,None];c=c*(1-k)+hs*k
     return c
@@ -111,16 +153,20 @@ def stoff(n,datei,alpha=False):
     if alpha: nt.links.new(im.outputs['Alpha'],bs.inputs['Alpha']);mt.surface_render_method='BLENDED'
     return mt
 m.materials.append(stoff('Haut',f'{TMP}/{N}-haut.png'))
+MUND=not AUTO or bool(M['mund'])
+if AUTO and MUND: g=dict(mund=(M['mund'][2]*1.75,M['mund'][2]*1.5),mund_z=M['mund'][1]+M['mund'][2]*.45);MX=M['mund'][0]-M['cx']
+else: MX=0
+if not MUND: g=dict(mund=(10,8),mund_z=M['hals_z']-20)
 # ---------- Mund: kleines Netz vor dem Gesicht, acht Mundformen nebeneinander
 mw,mh=g['mund'];mz=g['mund_z'];nx,nz=12,8;gx=np.linspace(-mw,mw,nx+1);gz=np.linspace(mz-mh,mz+mh,nz+1);MV=[];MU=[]
 for q in gz:
     for p in gx:
-        yy=np.arange(110,0,-.5);f=wert(fe,np.c_[np.full(len(yy),p),yy,np.full(len(yy),M['sohle']-q)]);k=np.argmax(f>0);MV.append((p,(yy[k] if f[k]>0 else -999)+.9,M['sohle']-q));MU.append(((p+mw)/(2*mw)/8,1-(q-mz+mh)/(2*mh)))
+        yy=np.arange(ys[-1]-3,-20,-.5);f=wert(fe,np.c_[np.full(len(yy),p+MX),yy,np.full(len(yy),M['sohle']-q)]);k=np.argmax(f>0);MV.append((p+MX,(yy[k] if f[k]>0 else -999)+.9,M['sohle']-q));MU.append(((p+mw)/(2*mw)/8,1-(q-mz+mh)/(2*mh)))
 MV=np.array(MV);yg=MV[:,1].reshape(nz+1,nx+1);mitte=np.median(yg[nz//2]);yg=np.maximum(yg,yg.max(1,keepdims=True)-24);yg=np.maximum(yg,np.minimum(mitte,yg.max())-26);MV[:,1]=yg.ravel()
 MT=[];w1=nx+1
 for a in range(nz):
     for b_ in range(nx): i=a*w1+b_;MT+=[(i,i+1,i+w1+1),(i,i+w1+1,i+w1)]
-fw,fh=128,int(128*mh/mw);xx,yy=np.meshgrid(np.linspace(-mw,mw,fw),np.linspace(mz-mh,mz+mh,fh));al=1-glatt(.62,.97,np.maximum(np.abs(xx)/mw,np.abs(yy-mz)/mh)**1.) ;al=np.minimum(al,1-glatt(.7,1.,np.hypot(xx/mw,(yy-mz)/mh)));strip=np.concatenate([np.dstack([holm(xx,yy,s),al*255]) for s in range(8)],1).clip(0,255).astype(np.uint8);cv2.imwrite(f'{TMP}/{N}-mund.png',strip)
+fw,fh=128,int(128*mh/mw);xx,yy=np.meshgrid(np.linspace(-mw,mw,fw),np.linspace(mz-mh,mz+mh,fh));al=1-glatt(.62,.97,np.maximum(np.abs(xx)/mw,np.abs(yy-mz)/mh)**1.) ;al=np.minimum(al,1-glatt(.7,1.,np.hypot(xx/mw,(yy-mz)/mh)));strip=np.concatenate([np.dstack([mundbild(xx+MX,yy,s) if AUTO and MUND else holm(xx,yy,s) if not AUTO else np.zeros((fh,fw,3)),al*255]) for s in range(8)],1).clip(0,255).astype(np.uint8);cv2.imwrite(f'{TMP}/{N}-mund.png',strip)
 mo=netz('Mund',np.array(MV),np.array(MT));ul=mo.data.uv_layers.new(name='UVMap')
 for l in mo.data.loops: ul.data[l.index].uv=MU[l.vertex_index]
 mo.data.materials.append(stoff('Mund',f'{TMP}/{N}-mund.png',True));[setattr(q,'use_smooth',True) for q in mo.data.polygons]
@@ -140,10 +186,14 @@ def gewichte(V,WT):
     for i,n in enumerate(TEIL):
         w=E[:,i]
         if n=='kopf': G['Kopf']+=w
-        elif n in('hals','haar'): k=1-glatt(M['hals_z']-(25 if n=='hals' else 45),M['hals_z']+(18 if n=='hals' else 65),z);G['Kopf']+=w*k;G['Brust']+=w*(1-k)
-        elif n=='rumpf': rumpf(w)
+        elif n in('hals','haar','maehne'): k=1-glatt(M['hals_z']-(25 if n=='hals' else 45),M['hals_z']+(18 if n=='hals' else 65),z);G['Kopf']+=w*k;G['Brust']+=w*(1-k)
+        elif n=='ruecken': G['Brust']+=w
+        elif n=='rumpf':
+            if AUTO: # Rock und kurze Hose gehen unten mit den Beinen mit
+                k=glatt(hz+6,max(M['saum']+16,hz+50),z)*.62;l=glatt(-26,26,V[:,0]);G['BeinR']+=w*k*(1-l);G['BeinL']+=w*k*l;w=w*(1-k)
+            rumpf(w)
         elif n[:3]=='arm':
-            s=n[3];sp=1 if s=='R' else -1;pr=lambda a,b:(((V[:,0]-sp*(j[a][0]-M['cx']))*sp*(j[b][0]-j[a][0])+(M['sohle']-V[:,2]-j[a][1])*(j[b][1]-j[a][1]))/math.hypot(j[b][0]-j[a][0],j[b][1]-j[a][1]));d1=pr('schulter','ellbogen');d2=pr('ellbogen','hand');l1=math.dist(j['schulter'],j['ellbogen']);l2=math.dist(j['ellbogen'],j['hand']);a=glatt(-22,26,d1);el=glatt(-16,16,d2);ha=glatt(-9,9,d2-l2);G['Brust']+=w*(1-a);G['Arm'+s]+=w*a*(1-el);G['Unterarm'+s]+=w*a*el*(1-ha);G['Hand'+s]+=w*a*el*ha
+            s=n[3];sp=1 if s=='R' else -1;pr=lambda a,b:(((V[:,0]-sp*(j[a][0]-M['cx']))*sp*(j[b][0]-j[a][0])+(M['sohle']-V[:,2]-j[a][1])*(j[b][1]-j[a][1]))/math.hypot(j[b][0]-j[a][0],j[b][1]-j[a][1]));d1=pr('schulter','ellbogen');d2=pr('ellbogen','hand');l1=math.dist(j['schulter'],j['ellbogen']);l2=math.dist(j['ellbogen'],j['hand']);a=glatt(-22,26,d1);a=a*np.maximum(glatt(M['ws']*.82,M['ws']*1.12,np.abs(V[:,0])),glatt(M['achsel']-22,M['achsel']+8,z)) if AUTO else a;el=glatt(-16,16,d2);ha=glatt(-9,9,d2-l2);G['Brust']+=w*(1-a);G['Arm'+s]+=w*a*(1-el);G['Unterarm'+s]+=w*a*el*(1-ha);G['Hand'+s]+=w*a*el*ha
         else:
             s=n[4];h=glatt(hz-30,hz+38,z);k=glatt(j['knie'][1]-22,j['knie'][1]+22,z);f=glatt(j['knoechel'][1]-14,j['knoechel'][1]+8,z);G['Huefte']+=w*(1-h);G['Bein'+s]+=w*h*(1-k);G['Unterschenkel'+s]+=w*h*k*(1-f);G['Fuss'+s]+=w*h*k*f
     # im Schritt sanft zwischen Becken und Beinen
@@ -151,7 +201,8 @@ def gewichte(V,WT):
 for n,w in gewichte(V,WT).items():
     vg=o.vertex_groups.new(name=n);[vg.add([int(i)],float(w[i]),'REPLACE') for i in np.flatnonzero(w>.01)]
 mo.vertex_groups.new(name='Kopf').add(list(range(len(MV))),1,'REPLACE')
-for q in(o,mo): q.parent=ar;md=q.modifiers.new('Skelett','ARMATURE');md.object=ar
+if not MUND: bpy.data.objects.remove(mo);mo=None
+for q in(o,mo) if mo else(o,): q.parent=ar;md=q.modifiers.new('Skelett','ARMATURE');md.object=ar
 # ---------- Bewegungen. Drehungen in Koerperachsen: x = nicken (minus = nach vorn), y = seitlich, z = drehen
 ar.animation_data_create();RQ={b.name:b.matrix_local.to_quaternion() for b in am.bones};rad=math.radians
 def dreh(x=0,y=0,z=0): return Quaternion((0,0,1),rad(z))@Quaternion((0,1,0),rad(y))@Quaternion((1,0,0),rad(x))
@@ -163,7 +214,7 @@ def bewegung(name,n,f,schritt=2):
             b.rotation_mode='QUATERNION';q=RQ[b.name];b.rotation_quaternion=q.inverted()@dreh(*p.get(b.name,(0,0,0)))@q;b.keyframe_insert('rotation_quaternion',frame=fr)
         b=ar.pose.bones['Huefte'];b.location=am.bones['Huefte'].matrix_local.to_3x3().inverted()@Vector(ort);b.keyframe_insert('location',frame=fr)
     tr=ar.animation_data.nla_tracks.new();tr.name=name;tr.strips.new(name,0,ac);ar.animation_data.action=None
-s,c=math.sin,math.cos;kind=N=='thadeo';h1=M['hoehe'];arm=22 if kind else 21
+s,c=math.sin,math.cos;kind=KIND;h1=M['hoehe'];arm=22 if kind else 21
 def seiten(R,L): return R
 def gehen(t):
     a=30 if kind else 26;P={}

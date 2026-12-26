@@ -161,9 +161,14 @@ seite('reiseplaner.html','Reiseplaner für Familien','Plant eure Familienreise: 
 <fieldset><legend>Wie seid ihr unterwegs?</legend><div class="mag-wahl">{''.join(f'<label><input type="radio" name="wie" value="{k}"{" checked" if k=="auto" else ""}><span>{t}</span></label>' for k,t in (('auto','Auto'),('camper','Camper'),('zug','Zug'),('flug','Flugzeug')))}</div></fieldset>
 <fieldset><legend>Wohin?</legend><select name="ziel" aria-label="Reiseziel"><option value="">Schlagt uns etwas vor</option>{''.join(f'<option value="{z["id"]}">{z["name"]}</option>' for z in ZIELE)}</select></fieldset><p class="klein">Alles bleibt auf deinem Gerät. Wir speichern und senden nichts davon.</p></form><div id="ergebnis" aria-live="polite"><noscript>Der Reiseplaner braucht JavaScript. Unsere <a href="ziele.html">Reiseziele</a> könnt ihr auch so ansehen.</noscript></div></div>''',js=['reisedaten','planer'],klasse='seite-planer')
 KW=['sylt','hamburg','danzig','krakau','salzburg','venedig','florenz','rom','pisa','genua','paris']
+def kw_figuren(i):
+    # Figuren der Stadt: assets/figuren/{stadt}-{person}.glb, gebaut aus ihrem Avatar-Blatt. Fehlt jemand auf dem Blatt, kommt Bobo mit
+    da=lambda n:os.path.exists(f'assets/figuren/{n}.glb')
+    L=[f'{i}-{w}' for w in('thadeo','mama') if da(f'{i}-{w}')] or (['thadeo','mama'] if i=='krakau' else [])
+    return L if len(L)>1 else L+['venedig-bobo']
 def kw_ort(i):
     n='Krakau' if i=='krakau' else Z[i]['name'];satz='Das ist Krakau. Oben im Turm der Marienkirche spielt jede Stunde eine Trompete.' if i=='krakau' else f"Das ist {n}: {Z[i]['claim']}."
-    return dict(id=i,name=n,frage=FRAGEN[i][0],antwort=FRAGEN[i][1],satz=satz,link='ziel-hamburg.html' if i=='hamburg' else WD(i))
+    return dict(id=i,name=n,frage=FRAGEN[i][0],antwort=FRAGEN[i][1],satz=satz,figuren=kw_figuren(i),link='ziel-hamburg.html' if i=='hamburg' else WD(i))
 KW_=[kw_ort(i) for i in KW]
 KINDERWELT=f'''<section class="kinderwelt" id="kinderwelt" aria-label="Thadeos Welt für Kinder"><span id="kinderwelt-da"></span><div class="kw-buehne"><canvas aria-hidden="true"></canvas><div class="kw-nebel" aria-hidden="true"></div><div class="kw-titel"><h2>Und jetzt kommen die Kinder!</h2><p>Scrollt weiter, dann landen wir in Thadeos Welt.</p></div><p class="kw-hinweis">Tippt Thadeo oder Mama an</p>
 <div class="kw-blase" role="status" hidden><small></small><p></p><div><button class="weiter" type="button">Weiter</button><a></a></div><button class="zu" type="button" aria-label="Sprechblase schließen">×</button></div>

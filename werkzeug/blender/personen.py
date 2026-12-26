@@ -1,0 +1,17 @@
+"""Welche Person steht wo auf dem Blatt assets/animation/orte/{ort}/avatar-modellblatt.webp (Reihenfolge von links).
+mund = Spalte, Zeile, halbe Breite im Messgitter (python3 werkzeug/blender/blatt.py ZIELORDNER BLATT zeichnet es), kinn = Zeile.
+links = Seitenansicht schaut nach links. rueck = Rucksack oder Kapuze: Zeile von, bis, Spalte der Trennung in der Seitenansicht.
+achsel, breite = nur noetig, wenn die Aermel am Koerper anliegen (Zeile der Achsel, halbe Breite des Rumpfs).
+hemd = Saum des Oberteils, falls das Stoffstueck nur fuer das Oberteil gilt.
+haar_bis = Zeile, bis zu der hinten lange Haare haengen. muster = Stueck Stoff aus der Vorderansicht (Spalte von, bis, Zeile von, bis) fuer den Ruecken, sonst wird er einfarbig wie vorn."""
+PERSONEN={
+ 'genua':[dict(wer='mama',mund=(210,118,17),kinn=140,rueck=(245,375,92),haar_bis=236),dict(wer='thadeo',mund=(231,171,20),kinn=205,muster=(156,166,300,312),hemd=455)],
+ 'pisa':[dict(wer='mama',mund=(218,121,16),kinn=145,rueck=(235,370,100),haar_bis=232),dict(wer='thadeo',mund=(249,173,17),kinn=199)],
+ 'paris':[dict(wer='mama',mund=(235,121,16),kinn=145,haar_bis=285),dict(wer='thadeo',mund=(234,150,19),kinn=177,links=1,rueck=(205,425,204))],
+ 'salzburg':[dict(wer='mama',mund=(236,132,17),kinn=155,haar_bis=172,achsel=300,breite=72,muster=(130,190,370,440)),dict(wer='thadeo',mund=(226,206,20),kinn=222,links=1,achsel=370,breite=74,rueck=(200,440,232),muster=(175,220,380,450))],
+ 'rom':[dict(wer='thadeo',mund=(200,156,26),kinn=190),dict(wer='mama',mund=(200,133,19),kinn=156,haar_bis=165,muster=(140,215,265,370))],
+ 'sylt':[dict(wer='mama',mund=(191,133,18),kinn=160,haar_bis=300),dict(wer='thadeo',mund=(208,175,20),kinn=196,achsel=335,breite=66)],
+ 'danzig':[dict(wer='thadeo',mund=(272,156,21),kinn=184,rueck=(165,305,82))],
+ 'venedig':[dict(wer='thadeo',mund=(222,176,15),kinn=203,muster=(155,200,330,470)),dict(wer='bobo',mund=None,kinn=288,hoehe=.46)],
+}
+ORDNER={'danzig':'gdansk'} # Ordnername, wenn er anders heisst als die Stadt auf der Seite
