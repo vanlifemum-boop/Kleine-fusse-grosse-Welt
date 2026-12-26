@@ -67,7 +67,7 @@ async function start(el){
   const wj=new THREE.Vector2(),wjz=new THREE.Vector2(),warm=[new THREE.Color('#fff0d2'),new THREE.Color('#eaf1ff'),new THREE.Color('#ffdca6')],nebelF=[new THREE.Color('#d4ecf8'),new THREE.Color('#e3edf4'),new THREE.Color('#f3e6cf')];
   // Flugzeug und Moewen
   const flug=new THREE.Group();flug.add(new THREE.Mesh(G.flugzeug,mt),new THREE.Mesh(G.fluegel,mt));flug.scale.setScalar(.62);sz.add(flug);
-  const VG=voegel(G,mt,sz,setz,ruhig);
+  const VG=voegel((await gl.loadAsync(F+'voegel.glb'+VS)).scene,sz,setz,ruhig);
   const camper=new THREE.Group();camper.add(new THREE.Mesh(G.camper,mt));const rad=[[-.72,.5],[.72,.5],[-.72,-.5],[.72,-.5]].map(([x,z])=>{const m=new THREE.Mesh(G.rad,mt);m.position.set(x,.27,z);camper.add(m);return m});camper.traverse(o=>o.castShadow=true);camper.scale.setScalar(0);camper.position.set(0,0,.3);sz.add(camper);
   // ---------- Figuren, je Stadt ein eigener Satz
   const WER={thadeo:['Thadeo',-.62,.5,1.15],mama:['Mama',.62,.1,1.26],bobo:['Bobo',.04,.95,.62]},satz=new Map(),AUS={name:'Mama antwortet',o:{position:new THREE.Vector3(.95,0,.1)},h:1.35,spiel(){}},AUS2={...AUS,name:'Thadeo fragt'};

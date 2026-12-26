@@ -1,15 +1,23 @@
 // Moewen, Stadttauben und Kraehen: kreisen, landen neben der Familie, laufen, nicken, picken und fliegen auf, wenn man sie antippt.
-// Die Voegel sind in Blender gebaut (werkzeug/blender/orte.py): Rumpf, je Fluegel Arm und Hand, stehender Koerper, Kopf und Bein einzeln
+// Die Voegel sind in Blender gebaut (werkzeug/blender/voegel.py): Rumpf, Fluegel, stehender Koerper, Kopf und Bein einzeln, jede Feder gemalt
 import * as THREE from 'three';
-const PI=Math.PI,ART={moewe:{gr:.92,s:.34,takt:2.1,amp:.5,gleit:.75,kopf:[.1737,.263],h:.17,sch:[.06,.028,.072],tempo:.3},taube:{gr:.68,s:.2,takt:4.6,amp:.78,gleit:.25,kopf:[.1046,.1592],h:.125,sch:[.055,.024,.066],tempo:.24},kraehe:{gr:.86,s:.23,takt:2.9,amp:.62,gleit:.4,kopf:[.1144,.2159],h:.17,sch:[.06,.024,.064],tempo:.3}};
+const PI=Math.PI,ART={moewe:{gr:.92,s:.82,takt:2.1,amp:.5,gleit:.75,kopf:[.1737,.263],h:.17,sch:[.045,.036,.045],tempo:.3},taube:{gr:.70,s:.52,takt:4.6,amp:.78,gleit:.25,kopf:[.1046,.1592],h:.125,sch:[.04,.028,.045],tempo:.24},kraehe:{gr:.86,s:.58,takt:2.9,amp:.62,gleit:.4,kopf:[.1144,.2159],h:.17,sch:[.045,.03,.045],tempo:.3}};
 // je Stadt: [am Himmel, am Boden]
 const WO={sylt:['mmm','mmm'],hamburg:['mm','mmtt'],danzig:['mm','mtt'],krakau:['tt','tttttk'],salzburg:['kk','kkt'],venedig:['mm','tttttm'],florenz:['tt','tttt'],rom:['mt','ttttt'],pisa:['tt','ttt'],genua:['mm','mttt'],paris:['tk','ttttk']},KURZ={m:'moewe',t:'taube',k:'kraehe'};
-export function voegel(G,mt,sz,setz,ruhig){
-  const rnd=(a,b)=>a+Math.random()*(b-a),v=new THREE.Vector3(),d=new THREE.Vector3(),pool=[];
-  function neu(art,i){const A=ART[art],aus=new THREE.Group(),g=new THREE.Group(),flug=new THREE.Group(),st=new THREE.Group(),m=(k,o,s)=>{const q=new THREE.Mesh(G[k],mt);q.castShadow=!!s;o.add(q);return q};aus.add(g);g.rotation.order='YZX';g.add(flug,st);g.scale.setScalar(A.gr);aus.visible=false;sz.add(aus);
-    m(art,flug,1);const W=[['l',-1],['r',1]].map(([s,z])=>{const a=new THREE.Group(),b=new THREE.Group();a.position.set(A.sch[0],A.sch[1],z*A.sch[2]);b.position.set(0,0,z*A.s);a.add(b);m(`${art}-${s}1`,a,1);m(`${art}-${s}2`,b,1);flug.add(a);return[a,b,-z]});
-    const rumpf=new THREE.Group(),kopf=new THREE.Group();rumpf.position.y=A.h;const inn=m(art+'-steht',rumpf,1);inn.position.y=-A.h;kopf.position.set(A.kopf[0],A.kopf[1]-A.h,0);m(art+'-kopf',kopf,1);rumpf.add(kopf);st.add(rumpf);const bein=[-1,1].map(z=>{const b=m(art+'-bein',st,1);b.position.set(0,A.h-.045,z*.032);return b});
-    const o={art,A,aus,g,flug,st,W,rumpf,kopf,bein,modus:'weg',t:0,ph:i*1.7,p:new THREE.Vector3(),yaw:0,x:0,z:0,tat:'steh',tz:0,i,schlag:1};pool.push(o);return o}
+// Fluegel biegen sich weich: Winkel nimmt vom Koerper zur Spitze zu. fl = (Schulter, Hand, Spitze, Spannweite), pf = Pfeilung der Hand
+const BIEGE=`uniform vec4 fl;uniform float pf;float wk(float q){return fl.x+fl.y*smoothstep(.16,.62,q)+fl.z*q*q;}`;
+function fluegelstoff(map){const u={fl:{value:new THREE.Vector4(.1,0,0,1)},pf:{value:0}},m=stoff(map);m.onBeforeCompile=s=>{Object.assign(s.uniforms,u);s.vertexShader=BIEGE+'\n'+s.vertexShader.replace('#include <beginnormal_vertex>',`#include <beginnormal_vertex>
+float q_=clamp(-position.z/fl.w,0.,1.),a_=wk(q_);{float c=cos(a_),t=sin(a_);objectNormal=vec3(objectNormal.x,objectNormal.y*c-objectNormal.z*t,objectNormal.y*t+objectNormal.z*c);}`).replace('#include <begin_vertex>',`vec3 transformed=vec3(position.x-pf*fl.w*max(0.,q_-.3)*q_,0.,0.);{float h=q_/10.,y=0.,o=0.;for(int i=0;i<10;i++){float w=wk((float(i)+.5)*h);y+=sin(w);o+=cos(w);}transformed.y=y*h*fl.w+position.y*cos(a_);transformed.z=-o*h*fl.w+position.y*sin(a_);}`)};m.customProgramCacheKey=()=>'fluegel';m.u=u;return m}
+// weiche Federkanten ohne hellen Saum: Deckung der Leinwand bleibt erhalten
+const stoff=map=>new THREE.MeshLambertMaterial({map,alphaTest:.42,alphaToCoverage:true,side:THREE.DoubleSide,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.ZeroFactor,blendSrcAlpha:THREE.OneFactor,blendDstAlpha:THREE.OneFactor});
+// gepackte Zahlen in echte Masse zurueckrechnen (der Fluegelstoff rechnet in Metern)
+function echt(o){o.updateMatrix();const g=o.geometry.clone(),p=g.attributes.position,q=new Float32Array(p.count*3),v=new THREE.Vector3();for(let i=0;i<p.count;i++)v.fromBufferAttribute(p,i).applyMatrix4(o.matrix).toArray(q,i*3);g.setAttribute('position',new THREE.BufferAttribute(q,3));o.geometry=g;o.position.set(0,0,0);o.quaternion.identity();o.scale.set(1,1,1)}
+export function voegel(M,sz,setz,ruhig){
+  const rnd=(a,b)=>a+Math.random()*(b-a),v=new THREE.Vector3(),d=new THREE.Vector3(),pool=[],N={},ST={};M.traverse(o=>{if(o.isMesh)N[o.name]=o});Object.keys(ART).forEach(a=>{const t=N[a+'-rumpf'].material.map;t.anisotropy=8;echt(N[a+'-fluegel']);ST[a]=stoff(t)});
+  function neu(art,i){const A=ART[art],aus=new THREE.Group(),g=new THREE.Group(),flug=new THREE.Group(),st=new THREE.Group(),m=(k,o,s,mt=ST[art])=>{const n=N[k],q=new THREE.Mesh(n.geometry,mt);q.position.copy(n.position);q.quaternion.copy(n.quaternion);q.scale.copy(n.scale);q.castShadow=!!s;o.add(q);return q};aus.add(g);g.rotation.order='YZX';g.add(flug,st);g.scale.setScalar(A.gr);aus.visible=false;sz.add(aus);
+    m(art+'-rumpf',flug,1);const fm=fluegelstoff(ST[art].map);fm.u.fl.value.w=A.s;const W=[-1,1].map(z=>{const a=new THREE.Group();a.position.set(A.sch[0],A.sch[1],z*A.sch[2]);a.scale.z=-z;const q=m(art+'-fluegel',a,0,fm);q.frustumCulled=false;flug.add(a);return a});
+    const rumpf=new THREE.Group(),kopf=new THREE.Group();rumpf.position.y=A.h;const inn=new THREE.Group();m(art+'-steht',inn,1);inn.position.y=-A.h;rumpf.add(inn);kopf.position.set(A.kopf[0],A.kopf[1]-A.h,0);m(art+'-kopf',kopf,1);rumpf.add(kopf);st.add(rumpf);const bein=[-1,1].map(z=>{const b=new THREE.Group();m(art+'-bein',b,1);b.position.set(0,A.h-.045,z*.032);st.add(b);return b});
+    const o={art,A,aus,g,flug,st,W,fm,rumpf,kopf,bein,modus:'weg',t:0,ph:i*1.7,p:new THREE.Vector3(),yaw:0,x:0,z:0,tat:'steh',tz:0,i,schlag:1};pool.push(o);return o}
   Object.keys(ART).forEach(a=>{for(let i=0;i<(a==='taube'?7:4);i++)neu(a,i)});
   let breit=3,ort='';
   // Freier Platz am Boden: seitlich neben oder vor der Familie, nicht mitten in den Fuessen
@@ -24,7 +32,7 @@ export function voegel(G,mt,sz,setz,ruhig){
   function boden(o){o.modus='boden';o.x=o.nx;o.z=o.nz;o.tat='steh';o.tz=rnd(.4,1.4);o.t=0}
   // Beim Losgehen fliegen alle am Boden auf
   const los=()=>pool.forEach(o=>auf(o));
-  function schwingen(o,dt,kraft,glt){const A=o.A;o.schlag+=(glt-o.schlag)*Math.min(1,dt*3);o.ph+=dt*A.takt*2*PI*(.55+.45*o.schlag)*kraft;const a=A.amp*o.schlag*kraft,s=Math.sin(o.ph),hh=.13*(1-o.schlag)+.06;o.W.forEach(([w,h,z])=>{w.rotation.x=z*(hh+a*s);h.rotation.x=z*(-.12-.1*(1-o.schlag)+a*.85*Math.sin(o.ph-.95));w.rotation.y=z*(-.05+.12*o.schlag*Math.cos(o.ph));h.rotation.y=z*(.1+.3*o.schlag*Math.max(0,Math.cos(o.ph)))});return -s*.02*a}
+  function schwingen(o,dt,kraft,glt){const A=o.A;o.schlag+=(glt-o.schlag)*Math.min(1,dt*3);o.ph+=dt*A.takt*2*PI*(.55+.45*o.schlag)*kraft;const a=A.amp*o.schlag*kraft,s=Math.sin(o.ph),c=Math.cos(o.ph),f=o.fm.u.fl.value;f.x=.10+.10*(1-o.schlag)+a*s;f.y=-.16-.12*(1-o.schlag)+a*.55*Math.sin(o.ph-.8);f.z=.10-a*.62*c;o.fm.u.pf.value=.10+.10*(1-o.schlag)+.30*o.schlag*Math.max(0,c);return -s*.02*a}
   function richten(o,r,roll,kipp=0){o.yaw=Math.atan2(-r.z,r.x);o.g.rotation.set(roll,o.yaw,Math.atan2(r.y,Math.hypot(r.x,r.z))*.7+kipp)}
   function fliegt(o,ja){o.flug.visible=ja;o.st.visible=!ja}
   const bez=(o,u,z,ab)=>{const[a,b,c,e]=o.bz,w=1-u;return ab?z.set(0,0,0).addScaledVector(a,-3*w*w).addScaledVector(b,3*w*w-6*w*u).addScaledVector(c,6*w*u-3*u*u).addScaledVector(e,3*u*u):z.set(0,0,0).addScaledVector(a,w*w*w).addScaledVector(b,3*w*w*u).addScaledVector(c,3*w*u*u).addScaledVector(e,u*u*u)};

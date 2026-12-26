@@ -115,12 +115,17 @@ if AUTO and not BOBO:
     q=bild[int(L_[3][1])-14:int(L_[3][1])+14,int(ARM0[3][0])-6:int(ARM0[3][0])+6].reshape(-1,3);q=np.median(q,0);AN=int(q[2]>q[0]+45 and q[2]>150)
     if AN: # blosse Arme: vom Ellbogen zum Handgelenk schmaler werdend
         ra=(L_[2][3]+L_[3][3])/2
-        for i_,f_ in((2,1.),(3,.95),(4,.80),(5,.72)): L_[i_][3]=ra*f_;L_[i_][4]=ra*f_*(1.08 if i_<4 else 1.)
+        for i_,f_ in((2,.95),(3,1.0),(4,.84),(5,.66)): L_[i_][3]=ra*f_;L_[i_][4]=ra*f_*(1.08 if i_<4 else 1.)
     M['arm']=[tuple(q) for q in L_]+M['arm'][6:]
     for k_,i_ in(('ellbogen',2),('hand',5)): M['gelenk'][k_]=M['arm'][i_][:2]
+    if AN: # dicke schwarze Schattenflecken der Zeichnung unter der Achsel und am Aermelsaum durch den Stoff oder die Haut daneben ersetzen
+        y0_,y1_=int(M['achsel'])-45,int(M['achsel'])+175;st_=bild[y0_:y1_].copy();dk=(st_.max(2)<88).astype(np.uint8);dk[:,int(M['cx']-M['ws']*.95):int(M['cx']+M['ws']*.95)]=0;dk[110:]=0;bl=cv2.morphologyEx(dk,cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(7,7)));l_,k_=nd.label(cv2.dilate(bl,np.ones((5,5)))&dk)
+        if bl.mean()<.09 and k_:
+            q=cv2.dilate((l_>0).astype(np.uint8),np.ones((5,5)))>0;i_=nd.distance_transform_edt(q,return_distances=False,return_indices=True);n_=cv2.GaussianBlur(st_[i_[0],i_[1]],(0,0),3);w_=cv2.GaussianBlur(q.astype(np.float32),(0,0),1.)[...,None];cv2.imwrite(f'{TMP}/{N}-fleck.png',np.hstack([st_,st_*(1-w_)+n_*w_]));bild[y0_:y1_]=st_*(1-w_)+n_*w_;gross=cv2.resize(bild,None,fx=K,fy=K,interpolation=cv2.INTER_CUBIC)
+        print('Schattenflecken',k_,round(float(bl.mean()),3))
     print('blosser Arm' if AN else 'Aermel')
 ARM=M['arm'] if BOBO else M['arm'][:6];HW=ARM[-1]
-if not BOBO: ARM=ARM[:-1]+[(HW[0],HW[1],HW[2],HW[3]*(1 if AN else .9),HW[4]*(1 if AN else .86))];HW=ARM[-1];ARM=ARM+[(HW[0]+(HW[0]-ARM[-2][0])*.18,HW[1]+(HW[1]-ARM[-2][1])*.18,HW[2],HW[3]*.8,HW[4]*.8)]
+if not BOBO: ARM=ARM[:-1]+[(HW[0],HW[1],HW[2],HW[3]*(1 if AN else .9),HW[4]*(1 if AN else .86))];HW=ARM[-1];fe_=.02 if AN else .18;ARM=ARM+[(HW[0]+(HW[0]-ARM[-2][0])*fe_,HW[1]+(HW[1]-ARM[-2][1])*fe_,HW[2],HW[3]*(.62 if AN else .8),HW[4]*(.62 if AN else .8))]
 P['armR'],TR=kette(ARM);P['armL'],TL=kette(ARM,-1)
 fe=np.full(X.shape,-99,np.float32)
 for n,f in P.items():
@@ -142,9 +147,17 @@ if not BOBO:
     a_,b_=np.array(M['arm'][3][:3],float),np.array(M['arm'][5][:3],float);LH=(M['sohle']-M['oben'])*(.108 if KIND else .1);RI={}
     for sp in(1,-1):
         w0=np.array([sp*(HW[0]-M['cx']),HW[2]-M['cy'],M['sohle']-HW[1]]);d=np.array([sp*(b_[0]-a_[0]),0,-(b_[1]-a_[1])]);d=d/np.linalg.norm(d)*.75+np.array([0,.06,-1])*.35;d/=np.linalg.norm(d);f_=np.array([0,1.,0]);f_-=d*(f_@d);f_/=np.linalg.norm(f_);i_=np.cross(d,f_);i_*=np.sign(-sp*i_[0]);RI[sp]=(w0,np.stack([d,f_,i_]))
-        hv,ht,HTEILE=hand(LH,(HW[3]+HW[4])/2);wv_=w0+hv@RI[sp][1];hn=netz('Hand',wv_,ht if np.linalg.det(RI[sp][1])>0 else ht[:,::-1]);bpy.context.view_layer.objects.active=hn;hn.select_set(True);o.select_set(False)
+        ar_=np.array([sp*(b_[0]-a_[0]),b_[2]-a_[2],-(b_[1]-a_[1])]);ar_/=np.linalg.norm(ar_);hv,ht,HTEILE=hand(LH,RI[sp][1]@ar_,HW[3],HW[4],AN,KIND);wv_=w0+hv@RI[sp][1];hn=netz('Hand',wv_,ht if np.linalg.det(RI[sp][1])>0 else ht[:,::-1]);bpy.context.view_layer.objects.active=hn;hn.select_set(True);o.select_set(False)
         bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');bpy.ops.mesh.normals_make_consistent(inside=False);bpy.ops.object.mode_set(mode='OBJECT')
-        q=hn.modifiers.new('g','SMOOTH');q.factor=.4;q.iterations=2;bpy.ops.object.modifier_apply(modifier='g');q=hn.modifiers.new('d','DECIMATE');q.ratio=min(1,1300/len(hn.data.polygons));bpy.ops.object.modifier_apply(modifier='d')
+        q=hn.modifiers.new('g','SMOOTH');q.factor=.5;q.iterations=2;bpy.ops.object.modifier_apply(modifier='g');q=hn.modifiers.new('d','DECIMATE');q.ratio=min(1,3000/len(hn.data.polygons));bpy.ops.object.modifier_apply(modifier='d')
+        if AN: # blosser Arm: das Handgelenk liegt genau auf dem Unterarm auf, so gibt es keine Stufe
+            from mathutils.bvhtree import BVHTree
+            if sp==1: BV_=BVHTree.FromPolygons([q.co[:] for q in o.data.vertices],[tuple(q.vertices) for q in o.data.polygons])
+            pq_=np.array([q.co[:] for q in hn.data.vertices]);p_=np.c_[pq_[:,0],-pq_[:,1],pq_[:,2]]/u;D_=((p_-w0)@RI[sp][1][0])/LH;w_=1-glatt(-.10,.10,D_)
+            for i_ in np.flatnonzero(w_>.001):
+                c_,n_,_,_=BV_.find_nearest(Vector(pq_[i_]))
+                if c_ is not None: z_=c_+n_*float(u*np.interp(D_[i_],[-.45,-.28,-.12,.1],[-2.,-.5,.45,.7]));hn.data.vertices[i_].co=Vector(pq_[i_]).lerp(z_,float(w_[i_]))
+            hn.data.update()
         o.select_set(True);bpy.context.view_layer.objects.active=o;bpy.ops.object.join()
 bpy.ops.object.shade_smooth()
 bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');bpy.ops.uv.smart_project(angle_limit=math.radians(62),island_margin=.006,area_weight=.3);bpy.ops.object.mode_set(mode='OBJECT')
@@ -201,7 +214,7 @@ def farbe_auto(x,z,Yb,n,te,cv,cs):
             w=np.maximum(hw-7,8);v=x-(xm-M['cx']);yt=.55*tief;arc=np.maximum(0,ym+yt-Yb)*(np.abs(v)>.3*w);u=np.minimum(np.abs(v),.86*w);b=M['umlauf']*w;t_=((.86*w-u)+arc)%(2*b);t_=np.where(arc>0,np.where(t_>b,2*b-t_,t_),.86*w-u);return nimm(gross,xm+np.sign(v)*(.86*w-t_),z)
         ru=(te=='rumpf')&(z>=M['achsel']-20)&(z<M['saum']+6);tm=(h1-h0)/2;ymi=(h1+h0)/2
         if M['rk'] is not None: q_=(z>M['rk'][0])&(z<M['rk'][1]);tm=np.where(q_,(h1-M['vor'])/2,tm);ymi=np.where(q_,(h1+M['vor'])/2,ymi)
-        hr=np.where(z<M['achsel']+22,np.minimum((M['rand'][zi,1]-M['rand'][zi,0])/2,M['ws']*.97),(M['rand'][zi,1]-M['rand'][zi,0])/2);cr=rund((M['rand'][zi,0]+M['rand'][zi,1])/2,hr,tm,ymi);li_=np.where(x<0,M['lr'][zi,0],M['lr'][zi,2]);re_=np.where(x<0,M['lr'][zi,1],M['lr'][zi,3]);cl=rund((li_+re_)/2,(re_-li_)/2,tm*.8,ymi);lb=bein&(z<M['arm'][-1][1]+30)&(z>M['saum']+6)
+        hr_v=(M['rand'][zi,1]-M['rand'][zi,0])/2;hr=np.minimum(hr_v,M['ws']*.97);hr=hr+(hr_v-hr)*glatt(M['achsel']+8,M['achsel']+75,z);cr=rund((M['rand'][zi,0]+M['rand'][zi,1])/2,hr,tm,ymi);li_=np.where(x<0,M['lr'][zi,0],M['lr'][zi,2]);re_=np.where(x<0,M['lr'][zi,1],M['lr'][zi,3]);cl=rund((li_+re_)/2,(re_-li_)/2,tm*.8,ymi);lb=bein&(z<M['arm'][-1][1]+30)&(z>M['saum']+6)
         cs=np.where(ru[:,None],cr,np.where(lb[:,None],cl,cs));RU=ru|lb;zs_=np.median(cl[lb],0) if lb.any() else 0;cl=cl*.35+zs_*.65;ruv=np.where(ru[:,None],cr,cl)
         bx=np.where(x<0,M['lr'][zi,0]+M['lr'][zi,1],M['lr'][zi,2]+M['lr'][zi,3])/2-M['cx'];cv=np.where(arm[:,None],nimm(gross,ax+falt((x-axn)*.72+np.sign(x)*(M['arm'][2][2]-Yb)*.45,np.interp(z,AZ,np.array([a[3] for a in ARM0]))*.74)+M['cx'],z),np.where((bein&(z>M['saum']+10))[:,None],nimm(gross,bx+(x-bx)*.9+M['cx'],z),cv));cv=np.where(RU[:,None],ruv,cv)
     schuh=bein&(z>768);cb=np.where((rk|(kopf&~haar)|haar|schuh)[:,None],np.where(schuh[:,None],nimm(gross,h0+8+np.abs(x*0)+10+(x%17)*.4,z),st),np.where(bein[:,None],cv,glattst))
@@ -223,7 +236,11 @@ def farbe_auto(x,z,Yb,n,te,cv,cs):
     innen=bein&(np.sign(x)*n[:,0]<.1);oben=np.isin(te,['rumpf','hals'])&~kopf
     q=oben|innen;wv=np.where(q,glatt(-.3,.0,ny),wv);wb=np.where(q,1-wv,wb);ws=np.where(q,0,ws)
     wv=np.where(arm,1 if not bobo else glatt(.1,.5,ny),wv);wb=np.where(arm,0 if not bobo else 1-wv,wb);ws=np.where(arm,0,ws);wv=np.where(rk,0,wv)
-    s=np.maximum(wv+wb+ws,1e-4);return (cv*wv[:,None]+cb*wb[:,None]+cs*ws[:,None])/s[:,None]
+    s=np.maximum(wv+wb+ws,1e-4);fa_=(cv*wv[:,None]+cb*wb[:,None]+cs*ws[:,None])/s[:,None]
+    if AN: # unter dem blossen Arm nie die Aussenlinie der Zeichnung als schwarze Flaeche
+        zc_=np.arange(int(M['achsel']),int(M['achsel'])+90);p_=np.concatenate([nimm(gross,M['cx']+q_*M['ws']+zc_*0.,zc_) for q_ in(-.5,-.3,-.1,.1,.3,.5)]);hl_=np.percentile(p_,62,0)
+        k=(te=='rumpf')*glatt(M['achsel']-60,M['achsel']-40,z)*(1-glatt(M['achsel']+40,M['achsel']+70,z))*glatt(.62,.80,np.abs(x)/M['ws'])*(1-glatt(85,165,fa_.max(1)));fa_=fa_*(1-k[:,None])+hl_*.95*k[:,None] if hl_.sum()>330 else fa_
+    return fa_
 def farbe(p,n):
     x,y,z=p[:,0],p[:,1],M['sohle']-p[:,2];W=np.stack([wert(P[k],p) for k in TEIL],1);te=np.array(TEIL)[W.argmax(1)];Yb=y+M['cy']
     ha=te=='haar';xk=np.interp(z,[30,50,70,125,150,175],[0,40,50,48,40,0]);xv=np.where(ha,np.sign(x)*np.maximum(np.abs(x),xk),x);cv=vorn(xv,z);cs=nimm(gross,Yb,z);cb=nimm(gross,M['cb']-np.where(ha,x*.82,x),z);wv=np.clip(n[:,1],0,1)**3;wb=np.clip(-n[:,1],0,1)**3;ws=np.clip(np.abs(n[:,0]),0,1)**3
@@ -257,7 +274,17 @@ if IH.any():
     HAUT_=np.concatenate(HAUT_);HAUT_=HAUT_[(HAUT_[:,2]>HAUT_[:,0]+30)&(HAUT_[:,2]>120)];HAUT_=np.median(HAUT_[HAUT_.sum(1)>=np.quantile(HAUT_.sum(1),.5)],0) if len(HAUT_)>40 else np.array([140,178,228.])
     print('Haut',HAUT_.round())
     for sp in(1,-1):
-        w0,BA=RI[sp];q=np.flatnonzero(HF&(np.sign(PP[:,0])==np.sign(w0[0])));C[q]=tuschen((PP[q]-w0)@BA.T,NN[q]@BA.T,HTEILE,LH,HAUT_,.55 if AUTO else .42)
+        w0,BA=RI[sp];q=np.flatnonzero(HF&(np.sign(PP[:,0])==np.sign(w0[0])));C[q]=tuschen((PP[q]-w0)@BA.T,NN[q]@BA.T,HTEILE,LH,HAUT_,.45 if AUTO else .36)
+        # Unterarm: Hautton laeuft in die Hand ueber; beim Aermel reicht der Bund bis ans Ende
+        ar_=np.array([sp*(M['arm'][5][0]-M['arm'][3][0]),M['arm'][5][2]-M['arm'][3][2],-(M['arm'][5][1]-M['arm'][3][1])],float);ar_*=np.sign(ar_[0]*w0[0])if ar_[0]*w0[0]<0 and 0 else 1;ar_/=np.linalg.norm(ar_);r_=PP-w0;t_=r_@ar_;ab_=np.linalg.norm(r_-t_[:,None]*ar_,axis=1);AT_=~HF&(ab_<max(HW[3],HW[4])*1.7)&(np.sign(PP[:,0])==np.sign(w0[0]))&(t_<LH*.4)
+        if AN: k=np.flatnonzero(AT_&(t_>-1.5*LH));g_=glatt(-1.5*LH,-.45*LH,t_[k])[:,None];fh_=np.abs(C[k]/np.maximum(C[k].sum(1,keepdims=True),1)-HAUT_/HAUT_.sum()).sum(1);g_=g_*np.maximum(1-glatt(.10,.20,fh_),glatt(-.45*LH,-.2*LH,t_[k]))[:,None];C[k]=C[k]*(1-g_)+HAUT_*g_
+        else:
+            nm=lambda c:c/np.maximum(c.sum(-1,keepdims=True),1);k=np.flatnonzero(AT_&(t_>-.62*LH));hs=(np.abs(nm(C[k])-nm(HAUT_)).sum(1)<.13)&(C[k].sum(1)>HAUT_.sum()*.42);b_c=k[~hs];gr_=float(t_[k].max()) if len(k) else 0;ob_=gr_
+            while len(k) and gr_>-.6*LH: # vom Ende her, solange dort ringsum Haut zu sehen ist
+                q_=(t_[k]<=gr_)&(t_[k]>gr_-2.)
+                if q_.sum()>20 and hs[q_].mean()<.5: break
+                gr_-=2.
+            if hs.any() and len(b_c)>50 and ob_-gr_>4: gr_-=3.;b2=b_c[t_[b_c]<gr_+4];b2=b2 if len(b2)>50 else b_c;k2=k[t_[k]>gr_-1.5];C[k2]=np.median(C[b2[t_[b2]>np.quantile(t_[b2],.6)]],0)*(.93+.07*np.sin(t_[k2]*2.2))[:,None];print('Bund verlaengert',len(k2),round(float(gr_/LH),2))
 tex[IJ[:,0],IJ[:,1]]=C;da[IJ[:,0],IJ[:,1]]=1;i=nd.distance_transform_edt(~da,return_distances=False,return_indices=True);tex=tex[i[0],i[1]].clip(0,255).astype(np.uint8);cv2.imwrite(f'{TMP}/{N}-haut.png',tex)
 def stoff(n,datei,alpha=False):
     mt=bpy.data.materials.new(n);mt.use_nodes=True;nt=mt.node_tree;bs=nt.nodes['Principled BSDF'];im=nt.nodes.new('ShaderNodeTexImage');im.image=bpy.data.images.load(datei);im.image.pack();nt.links.new(im.outputs['Color'],bs.inputs['Base Color']);bs.inputs['Roughness'].default_value=.85;bs.inputs['Metallic'].default_value=0
@@ -328,7 +355,7 @@ def gewichte(V,WT):
                 k=glatt(hz+6,max(M['saum']+16,hz+50),z)*.62;l=glatt(-26,26,V[:,0]);G['BeinR']+=w*k*(1-l);G['BeinL']+=w*k*l;w=w*(1-k)
             rumpf(w)
         elif n[:3]=='arm':
-            s=n[3];sp=1 if s=='R' else -1;pr=lambda a,b:(((V[:,0]-sp*(j[a][0]-M['cx']))*sp*(j[b][0]-j[a][0])+(M['sohle']-V[:,2]-j[a][1])*(j[b][1]-j[a][1]))/math.hypot(j[b][0]-j[a][0],j[b][1]-j[a][1]));d1=pr('schulter','ellbogen');d2=pr('ellbogen','hand');l1=math.dist(j['schulter'],j['ellbogen']);l2=math.dist(j['ellbogen'],j['hand']);a=glatt(-22,26,d1);a=a*np.maximum(glatt(M['ws']*.82,M['ws']*1.12,np.abs(V[:,0])),glatt(M['achsel']-22,M['achsel']+8,z)) if AUTO else a;el=glatt(-16,16,d2);ha=glatt(-9,9,d2-l2);G['Brust']+=w*(1-a);G['Arm'+s]+=w*a*(1-el);G['Unterarm'+s]+=w*a*el*(1-ha);G['Hand'+s]+=w*a*el*ha
+            s=n[3];sp=1 if s=='R' else -1;pr=lambda a,b:(((V[:,0]-sp*(j[a][0]-M['cx']))*sp*(j[b][0]-j[a][0])+(M['sohle']-V[:,2]-j[a][1])*(j[b][1]-j[a][1]))/math.hypot(j[b][0]-j[a][0],j[b][1]-j[a][1]));d1=pr('schulter','ellbogen');d2=pr('ellbogen','hand');l1=math.dist(j['schulter'],j['ellbogen']);l2=math.dist(j['ellbogen'],j['hand']);a=glatt(-22,26,d1);a=a*np.maximum(glatt(M['ws']*.82,M['ws']*1.12,np.abs(V[:,0])),glatt(M['achsel']-22,M['achsel']+8,z)) if AUTO else a;el=glatt(-26,24,d2);ha=glatt(-9,9,d2-l2);G['Brust']+=w*(1-a);G['Arm'+s]+=w*a*(1-el);G['Unterarm'+s]+=w*a*el*(1-ha);G['Hand'+s]+=w*a*el*ha
         else:
             s=n[4];h=glatt(hz-30,hz+38,z);k=glatt(j['knie'][1]-22,j['knie'][1]+22,z);f=glatt(j['knoechel'][1]-14,j['knoechel'][1]+8,z);G['Huefte']+=w*(1-h);G['Bein'+s]+=w*h*(1-k);G['Unterschenkel'+s]+=w*h*k*(1-f);G['Fuss'+s]+=w*h*k*f
     # im Schritt sanft zwischen Becken und Beinen
@@ -360,17 +387,18 @@ def bewegung(name,n,f,schritt=2):
     tr=ar.animation_data.nla_tracks.new();tr.name=name;tr.strips.new(name,0,ac);ar.animation_data.action=None
 s,c=math.sin,math.cos;kind=KIND;h1=M['hoehe'];arm=22 if kind else 21
 def seiten(R,L): return R
+DICK=.6 if N=='sylt-thadeo' else 0. # dicke Winterjacke: Arme etwas weiter aussen, sonst steckt die Hand im Stoff
 def gehen(t):
     a=30 if kind else 26;P={}
     for k,ph,vz in(('R',0,1),('L',math.pi,-1)):
-        q=t+ph;sw=s(q);P['Bein'+k]=(-a*sw-4,0,0);P['Unterschenkel'+k]=(8+46*max(0,c(q))**1.5,0,0);P['Fuss'+k]=(-6+10*s(q+2.4),0,0);P['Arm'+k]=(24*sw+3,-vz*arm*.58,0);P['Unterarm'+k]=(-36-22*max(0,-sw),-vz*7,0);P['Hand'+k]=(-6+6*s(q-.7),-vz*7,0)
+        q=t+ph;sw=s(q);P['Bein'+k]=(-a*sw-4,0,0);P['Unterschenkel'+k]=(8+46*max(0,c(q))**1.5,0,0);P['Fuss'+k]=(-6+10*s(q+2.4),0,0);P['Arm'+k]=(24*sw+3,-vz*arm*.58*(1-DICK),0);P['Unterarm'+k]=(-36-22*max(0,-sw),-vz*7*(1-1.6*DICK),0);P['Hand'+k]=(-6+6*s(q-.7),-vz*7,0)
     P['Huefte']=(3,2.5*s(t),5*s(t));P['Bauch']=(1,-2*s(t),-4*s(t));P['Brust']=(1,-1.5*s(t),-6*s(t));P['Kopf']=(-3+1.5*c(2*t),0,5*s(t));P['ort']=(0,0,h1*(.012*c(2*t+.4)-.016));return P
 def ruhe(t,ar_=1):
     P={'Huefte':(0,1.2*s(t),1.5*s(t)),'Bauch':(.8*s(2*t),-1*s(t),0),'Brust':(-1.2*s(2*t),0,1.5*s(t+.5)),'Kopf':(1.5*s(2*t+.6),2.5*s(t),9*s(t+.3)),'ort':(0,0,-h1*.002*(1+s(2*t)))}
-    for k,vz in(('R',1),('L',-1)): P['Arm'+k]=((5 if k=='R' else 1)+3*s(t+(0 if k=='R' else 2)),-vz*(arm*(.46 if k=='R' else .52)+1.6*s(2*t)),0);P['Unterarm'+k]=((-30 if k=='R' else -23)+5*s(t+(.6 if k=='R' else 2.8)),-vz*9,0);P['Hand'+k]=(-7+5*s(2*t+(0 if k=='R' else 1.4)),-vz*11,0);P['Bein'+k]=(0,-1.2*s(t),0)
+    for k,vz in(('R',1),('L',-1)): P['Arm'+k]=((5 if k=='R' else 1)+3*s(t+(0 if k=='R' else 2)),-vz*(arm*(.46 if k=='R' else .52)*(1-DICK)+1.6*s(2*t)),0);P['Unterarm'+k]=((-30 if k=='R' else -23)+5*s(t+(.6 if k=='R' else 2.8)),-vz*9*(1-1.6*DICK),0);P['Hand'+k]=(-7+5*s(2*t+(0 if k=='R' else 1.4)),-vz*11,0);P['Bein'+k]=(0,-1.2*s(t),0)
     return P
 def winken(t):
-    P=ruhe(t);P['ArmR']=(-14,112+4*s(3*t),0);P['UnterarmR']=(0,34+24*s(3*t),0);P['HandR']=(0,14*s(3*t-.6),0);P['Kopf']=(-3+2*s(2*t),-6+2*s(t),0);P['Brust']=(0,-3,0);return P
+    P=ruhe(t);P['ArmR']=(-14,(66 if BOBO else 112)+4*s(3*t),0);P['UnterarmR']=(0,34+(16 if BOBO else 24)*s(3*t),0);P['HandR']=(0,14*s(3*t-.6),0);P['Kopf']=(-3+2*s(2*t),-6+2*s(t),0);P['Brust']=(0,-3,0);return P
 def erzaehlen(t):
     P=ruhe(t);w=.5+.5*s(t);P['ArmR']=(-20-9*s(2*t),-arm*.55+13*w,0);P['UnterarmR']=(-88-15*s(2*t+.5),10,-14*s(t));P['HandR']=(-10+14*s(2*t+1),-12+16*s(2*t),0);P['ArmL']=(-14+8*s(2*t+1.4),arm*.6-10*(1-w),0);P['UnterarmL']=(-80+17*s(2*t+2),-10,12*s(t));P['HandL']=(-8+13*s(2*t+2.6),10,0);P['Kopf']=(3*s(2*t+.4),5*s(t),8*s(t+1));P['Brust']=(0,0,5*s(t));return P
 def huepfen(t):
