@@ -31,6 +31,8 @@ BESUCHT=[
 ('Łeba','Polen',17.55,54.76,'Kiefern, Strand und Wanderdünen'),
 ('Chłapowo','Polen',18.37,54.81,'Eine Bank hoch über dem Meer'),
 ('Wolin','Polen',14.45,53.93,'Insel mit Seeadlern und Wisenten'),
+('Gdynia','Polen',18.53,54.50,'Ein weißer Steg ins Meer'),
+('Malbork','Polen',19.03,54.04,'Die Marienburg aus roten Ziegeln'),
 ('Stegna','Polen',19.11,54.33,'Strand und Bernstein'),
 ('Kolberg','Polen',15.58,54.18,'Hafen, Schiffe und ein runder Leuchtturm'),
 ('Sopot','Polen',18.57,54.44,'Ostseebad neben Danzig'),

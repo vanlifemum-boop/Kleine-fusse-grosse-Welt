@@ -875,6 +875,132 @@
       "alt": "Mama und Thadeo vor dem weihnachtlichen Eingang von Energylandia",
       "width": 900,
       "height": 1200
+    },
+    {
+      "file": "camper-herbst-am-see.jpg",
+      "place": "Unterwegs",
+      "alt": "Der dunkelrote Bus im Herbstlaub am See, darüber ein Vogelschwarm",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "hel-neptun-mit-dir.jpg",
+      "place": "Hel",
+      "alt": "Mama und Thadeo vor der Neptunfigur mit Dreizack in Hel",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "hel-hafenstrand-mit-dir.jpg",
+      "place": "Hel",
+      "alt": "Mama und Thadeo mit Mammutmütze am Strand beim Hafen von Hel",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "malbork-marienburg.jpg",
+      "place": "Malbork",
+      "alt": "Türme der Marienburg, davor eine Tafel mit einem Foto der zerstörten Burg von 1945",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "danzig-im-zug.jpg",
+      "place": "Danzig",
+      "alt": "Thadeo sitzt im Zug und schaut aus dem Fenster",
+      "width": 772,
+      "height": 1200
+    },
+    {
+      "file": "danzig-bahnsteig-wrzeszcz.jpg",
+      "place": "Danzig",
+      "alt": "Thadeo mit grünem Rucksack auf dem Bahnsteig Gdańsk Wrzeszcz",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "camper-fruehstueck-auf-dem-teppich.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo sitzt auf einem blauen Teppich vor dem Camper und beißt in ein Brötchen",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "camper-motor-schlaeft.jpg",
+      "place": "Unterwegs",
+      "alt": "Offene Motorhaube, darauf ein rotes Starthilfegerät",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "kaschubei-kajak-mit-dir.jpg",
+      "place": "Kaschubei",
+      "alt": "Mama und Thadeo mit Schwimmweste in einem blauen Kajak",
+      "width": 1200,
+      "height": 898
+    },
+    {
+      "file": "salzburg-kleine-geige.jpg",
+      "place": "Salzburg",
+      "alt": "Thadeo in Lederhose spielt im Hotelzimmer auf einer kleinen Geige",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "riesen-pusteblume.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo mit Strohhut pustet eine riesige Pusteblume an",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "koeln-von-oben-mit-dir.jpg",
+      "place": "Köln",
+      "alt": "Mama und Thadeo hoch über dem Rhein, dahinter der Kölner Dom",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "gdynia-orlowo-seebruecke-mit-dir.jpg",
+      "place": "Gdynia",
+      "alt": "Mama und Thadeo auf der weißen Seebrücke von Orłowo, dahinter Herbstwald und Steilküste",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "camper-kochen.jpg",
+      "place": "Unterwegs",
+      "alt": "Gasherd in der offenen Schiebetür des Campers, daneben die Gasflasche in einer Holzkiste",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "kaschubei-see-mit-schaukel.jpg",
+      "place": "Kaschubei",
+      "alt": "Sandige Bucht mit einer Schaukelbank am ruhigen Wasser",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "warschau-ausmalbild.jpg",
+      "place": "Warschau",
+      "alt": "Thadeo sitzt auf einem riesigen Ausmalbild der Warschauer Altstadt und malt",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "warschau-gurkenbus.jpg",
+      "place": "Warschau",
+      "alt": "Thadeo mit Tüte vor einem alten blau-weißen Bus in Warschau",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "warschau-von-oben.jpg",
+      "place": "Warschau",
+      "alt": "Blick durch das Gitter vom Kulturpalast über Warschau",
+      "width": 900,
+      "height": 1200
     }
   ]
 }
