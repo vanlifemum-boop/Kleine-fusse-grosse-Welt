@@ -278,3 +278,6 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Schriftzug (assets/schriftzug*.svg): gezeichnet mit Shrikhand, Copyright (c) 2015 Jonathan Pinhorn, SIL Open Font License 1.1.
+Karten (assets/erde): Natural Earth (gemeinfrei). Relief aus Terrain Tiles auf AWS (Mapzen/Tilezen; Quellen u. a. SRTM, GMTED2010 und ETOPO1 von USGS/NOAA, EU-DEM: Produced using Copernicus data and information funded by the European Union).
