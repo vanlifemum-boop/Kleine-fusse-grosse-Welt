@@ -44,6 +44,10 @@ def aquarium(b):
     for i,(x,y,c) in enumerate(((-2,.0,'#e0566a'),(-1.5,1,'#f08a4b'),(1.9,.8,'#c95f9d'),(2.1,-.1,'#e0566a'))):
         for k in range(7): a=k*.9; b.rohr((x,y,0),(x+.28*math.cos(a),y+.28*math.sin(a),.5+.1*(k%3)),.06,c,8,.045); b.ball(x+.28*math.cos(a),y+.28*math.sin(a),.5+.1*(k%3),.06,.06,.06,c,sub=2)
     th(b,-.75,-1.25,24,1.05,True); [b.ball(-.3+.13*i,-1.2,1.75+.28*i,.05+.012*i,.05+.012*i,.05+.012*i,'#e6f6fb',sub=2) for i in range(4)]
+def boccadasse(b):
+    insel(b,'#f2dfb2',2.75,'#c9a36a'); b.ball(.9,-1.35,-.05,1.75,1.0,.1,'#46a9cf',sub=4)
+    for i,(x,y,c) in enumerate(((-1.85,.75,'#f2c76a'),(-.62,1.1,'#d9705a'),(.62,1.1,'#fff3dc'),(1.85,.75,'#e9a07c'))): palazzo(A(b,x,y,0,-6*(i-1.5),.92),c)
+    bus(A(b,-1.55,-.75,0,8,.95)); boot(A(b,.7,-1.35,.03,14,1.0),'#c8393c'); boot(A(b,1.75,-1.1,.03,-16,.85),'#f2b632'); th(b,-.45,-1.35,14,1.0,True); wolke(A(b,1.9,.6,3.1),.7)
 def ueberfahrt(b):
     b.ball(0,0,-.17,3.0,2.3,.2,'#3f93bb',sub=4); q=A(b,.1,.35,-.02,8,1.05); n=16
     for i in range(n): t=(i+.5)/n; w=.46*(1-max(0,(t-.7)/.32)**2)*(1-max(0,(.12-t)/.2)); q.box(-1.7+3.4*t,0,0,3.4/n+.01,max(.1,w*2),.62+.16*max(0,(t-.75)/.25),'#26303c',.02); q.box(-1.7+3.4*t,0,0,3.4/n+.012,max(.1,w*2)+.012,.16,'#c8393c',.01)
@@ -53,7 +57,7 @@ def ueberfahrt(b):
     for x in(-1.35,1.25): q.cyl(x,0,.62,.03,.02,1.4,'#8a5a3c',8)
     k=A(b,1.2,-1.55,-.02,-14); 
     for i,(w,h,c) in enumerate(((.62,.38,'#a4673c'),(.5,.32,'#7b4a3a'))): k.box(-.3+.62*i,0,.02,w,.26,h,c,.04); k.box(-.3+.62*i,0,.02+h,.16,.05,.05,'#e2a92f',.01)
-D={k.strip('_'):v for k,v in dict(genua=genua,hafen=hafen,pisa_=pisa_,paris=paris,rom=rom,venedig=venedig,hamburg=hamburg,sylt=sylt,salzburg=salzburg,camping=camping,toskana=toskana,nuernberg=nuernberg,kreta=kreta,allgaeu=allgaeu,bali=bali,amsterdam=amsterdam,zug_=zug_,camper_=camper_,flug_=flug_,auto_=auto_,duo=duo,buecher=buecher,aquarium=aquarium,ueberfahrt=ueberfahrt).items()}
+D={k.strip('_'):v for k,v in dict(genua=genua,hafen=hafen,pisa_=pisa_,paris=paris,rom=rom,venedig=venedig,hamburg=hamburg,sylt=sylt,salzburg=salzburg,camping=camping,toskana=toskana,nuernberg=nuernberg,kreta=kreta,allgaeu=allgaeu,bali=bali,amsterdam=amsterdam,zug_=zug_,camper_=camper_,flug_=flug_,auto_=auto_,duo=duo,buecher=buecher,aquarium=aquarium,boccadasse=boccadasse,ueberfahrt=ueberfahrt).items()}
 def malbild(n,out):
     bpy.ops.wm.read_factory_settings(use_empty=True); MATS.clear(); b=Bau(); D[n](b); o=b.fertig(n); sc=bpy.context.scene
     m=bpy.data.materials.new('w'); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear(); e=nt.nodes.new('ShaderNodeEmission'); u=nt.nodes.new('ShaderNodeOutputMaterial'); nt.links.new(e.outputs[0],u.inputs[0])

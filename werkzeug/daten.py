@@ -26,7 +26,7 @@ dict(id='pisa',name='Pisa',land='Italien',lon=10.40,lat=43.72,bild='pisa',claim=
  T('Strand von Marina di Pisa','Baden, Steine sammeln und den Tag ausklingen lassen.',1,'h',False,'meer natur','',False,'sommer')]),
 dict(id='paris',name='Paris',land='Frankreich',lon=2.35,lat=48.86,bild='paris',claim='Eine große Stadt in kleinen Portionen',
  text='Mit Kindern wird Paris schön, wenn man sich pro Tag eine große Sache vornimmt und danach in einen Park geht. Davon gibt es zum Glück viele.',
- foto=[('paris-eiffelturm.jpg','Thadeo vor dem Eiffelturm'),('paris-louvre.jpg','Vor der Pyramide des Louvre'),('paris-montmartre.jpg','Unterwegs in Montmartre')],erlebt='Eiffelturm, Louvre, Montmartre und ein Spaziergang durch Versailles: Da waren wir zusammen.',
+ foto=[('paris-eiffelturm.jpg','Thadeo vor dem Eiffelturm'),('paris-louvre.jpg','Vor der Pyramide des Louvre'),('paris-montmartre.jpg','Unterwegs in Montmartre')],erlebt='Eiffelturm, Louvre, Montmartre und Versailles: Da waren wir zusammen.',
  anreise=dict(auto='Mit dem Auto lieber am Stadtrand parken und Metro fahren. In Paris gilt eine Umweltzone.',camper='Ein Campingplatz am Stadtrand mit Bahnanschluss spart viele Nerven.',zug='Aus Deutschland fahren direkte Schnellzüge bis in die Stadt.',flug='Von beiden Flughäfen fahren Züge und Busse in die Stadt.'),
  buecher=[],tipps=[
  T('Eiffelturm','Erst von der Wiese aus ansehen, dann entscheiden, wie hoch es heute sein soll.',3,'h',False,'geschichte','https://www.toureiffel.paris/',True),
@@ -51,14 +51,14 @@ dict(id='venedig',name='Venedig',land='Italien',lon=12.33,lat=45.44,bild='venedi
  foto=[('venedig-gondeln.jpg','Gondeln in einem Kanal'),('venedig-canal-grande.jpg','Häuser und Wasser am Canal Grande')],erlebt='Diese Bilder sind von unserer Zeit am Wasser: Gondeln in den Kanälen und der Canal Grande.',
  anreise=dict(auto='Das Auto bleibt am Stadtrand oder in Mestre. In die Altstadt geht es mit Zug, Bus oder Boot.',camper='Auf dem Festland und in Punta Sabbioni gibt es Plätze mit Bootsanschluss.',zug='Der Bahnhof Santa Lucia liegt direkt am Canal Grande.',flug='Vom Flughafen fahren Busse und Boote.'),
  buecher=[],tipps=[
- T('Mit dem Vaporetto über den Canal Grande','Das Linienboot ist die schönste Stadtrundfahrt. Vorne sitzen!',1,'k',False,'schiffe fahrzeuge','https://actv.avmspa.it/',True),
+ T('Canal Grande','Boote zählen am großen Kanal. Mit dem Linienboot, dem Vaporetto, wird daraus eine Rundfahrt.',1,'k',False,'schiffe fahrzeuge','https://actv.avmspa.it/',True),
  T('Naturkundemuseum im Fontego dei Turchi','Hier steht ein echtes Dinosaurierskelett, und das mitten am Canal Grande.',3,'h',True,'tiere museum','https://msn.visitmuve.it/'),
  T('Burano','Insel mit knallbunten Häusern. Jedes Kind sucht sich eine Lieblingsfarbe aus.',2,'h',False,'schiffe meer'),
  T('Glasbläser auf Murano','Zusehen, wie aus einem glühenden Klumpen ein Tier wird.',4,'h',True,'museum'),
  T('Strand am Lido','Mit dem Boot zum Sandstrand, wenn die Füße genug gelaufen sind.',1,'h',False,'meer natur','',False,'sommer')]),
 dict(id='florenz',name='Florenz',land='Italien',lon=11.26,lat=43.77,bild='toskana',claim='Kunst zum Anfassen und Hügel zum Staunen',
  text='Florenz ist kompakt und lässt sich gut zu Fuß entdecken. Rundherum warten die Hügel der Toskana.',
- foto=[('florenz-schmucktisch.jpg','Kleine Schmuckstücke an einem Tisch in Florenz')],erlebt='Wir haben an einem Tisch voller kleiner Schmuckstücke gestöbert.',
+ foto=[('florenz-schmucktisch.jpg','Kleine Schmuckstücke an einem Tisch in Florenz')],erlebt='An einem Tisch voller kleiner Schmuckstücke sind wir hängen geblieben.',
  anreise=dict(auto='Die Altstadt ist für Autos beschränkt. Park-and-Ride mit der Straßenbahn klappt gut.',camper='Mit dem Camper am Stadtrand oder in den Hügeln stehen.',zug='Der Bahnhof Santa Maria Novella liegt nah am Zentrum.',flug='Kleiner Flughafen in Stadtnähe, sonst über Pisa.'),
  buecher=['pisa'],tipps=[
  T('Schmuck und Handwerk ansehen','Durch die Gassen schlendern und zusehen, was hier alles von Hand entsteht.',3,'k',False,'geschichte','',True),
@@ -78,7 +78,7 @@ dict(id='hamburg',name='Hamburg',land='Deutschland',lon=10.0,lat=53.55,bild='ham
  T('KL!CK Kindermuseum','Anfassen und Ausprobieren ausdrücklich erlaubt.',3,'h',True,'museum','https://www.kindermuseum-hamburg.de/',bis=12)]),
 dict(id='sylt',name='Sylt',land='Deutschland',lon=8.31,lat=54.90,bild='sylt',claim='Wind in den Haaren, Sand in den Schuhen',
  text='Auf Sylt braucht es kein großes Programm: Strand, Watt, Dünen und bei Sturm ein warmer Ort. Die Fahrt über den Damm ist schon das erste Abenteuer.',
- foto=[('sylt-mit-dir.jpg','Ein gemeinsamer Inselmoment im Nordseewind'),('sylt-aquarium.jpg','Thadeo entdeckt die Unterwasserwelt im Aquarium')],erlebt='Nordseewind im Gesicht und danach ins Aquarium: So war es bei uns.',
+ foto=[('sylt-mit-dir.jpg','Ein gemeinsamer Inselmoment im Nordseewind'),('sylt-aquarium.jpg','Thadeo entdeckt die Unterwasserwelt im Aquarium')],erlebt='Nordseewind im Gesicht und bunte Fische im Aquarium: So war es bei uns.',
  anreise=dict(auto='Das Auto fährt mit dem Autozug über den Hindenburgdamm oder mit der Fähre ab Rømø.',camper='Auch Camper fahren mit Autozug oder Fähre. Den Platz unbedingt vorher buchen.',zug='Der Zug fährt direkt auf die Insel, links und rechts nur Watt.',flug='Im Sommer gibt es Flüge, mit dem Zug ist es aber das schönere Erlebnis.'),
  buecher=['blaue'],tipps=[
  T('Sylt Aquarium in Westerland','Nordsee und Tropen hinter Glas, gut für Wind und Regen.',1,'h',True,'tiere meer','https://www.syltaquarium.de/',True),
@@ -101,7 +101,7 @@ dict(id='salzburg',name='Salzburg',land='Österreich',lon=13.04,lat=47.80,bild='
 WEGE=[('genua','pisa',2),('pisa','florenz',1.25),('florenz','rom',3.25),('pisa','rom',4),('florenz','venedig',3),('genua','venedig',4),('venedig','salzburg',4.5),('hamburg','sylt',3.5)]
 BUECHER=[
 dict(id='rote',datei='buch-genua-rote-route.html',md='Buch-3-Rote-Route-Genua.md',titel='Die Rote Route',unter='Mit dem roten Bus durch das alte Genua',ort='genua',bild='genua',farbe='#e2573f',m='fahrzeuge geschichte',nr=3),
-dict(id='blaue',datei='buch-genua-blaue-route.html',md='Buch-4-Blaue-Route-Genua.md',titel='Die Blaue Route',unter='Am Meer entlang durch Genua',ort='genua',bild='kreta',farbe='#1d7fae',m='meer fahrzeuge',nr=4),
+dict(id='blaue',datei='buch-genua-blaue-route.html',md='Buch-4-Blaue-Route-Genua.md',titel='Die Blaue Route',unter='Am Meer entlang durch Genua',ort='genua',bild='boccadasse',farbe='#1d7fae',m='meer fahrzeuge',nr=4),
 dict(id='piraten',datei='buch-genua-piratenschiff.html',md='Buch-5-Piratenschiff-Hafen-Genua.md',titel='Das Piratenschiff im Hafen',unter='Ein Schiff mit einem Geheimnis',ort='genua',bild='hafen',farbe='#16324a',m='schiffe geschichte',nr=5),
 dict(id='aquarium',datei='buch-genua-aquarium.html',md='Buch-6-Aquarium-Genua.md',titel='Das Aquarium von Genua',unter='Haie, Seekühe und eine gläserne Kugel',ort='genua',bild='aquarium',farbe='#2aa3b8',m='tiere meer',nr=6),
 dict(id='museum',datei='buch-genua-auswanderermuseum.html',md='Buch-7-Auswanderermuseum-Genua.md',titel='Das Auswanderermuseum',unter='Warum Menschen über das Meer gingen',ort='genua',bild='ueberfahrt',farbe='#8a5a3c',m='schiffe geschichte museum',nr=7),

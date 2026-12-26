@@ -35,12 +35,17 @@ def boden():
         fern=max(0,min(1,(abs(b)-26)/20)); h+=fern*noise.noise(v.co*2.3+Vector((5,1,2)))*.55
         v.co*=RAD+h
     me=bpy.data.meshes.new('boden'); bm.to_mesh(me); at=me.color_attributes.new('Col','FLOAT_COLOR','CORNER')
-    for p in me.polygons:
-        c=p.center.normalized(); a,b=ang(c); n=noise.noise(c*3.1)*.6; col,_=zone(a,b,n)
-        for l in p.loop_indices: at.data[l].color=(*col,1)
+    farben=[]
+    for v in me.vertices:
+        c=v.co.normalized(); a,b=ang(c); farben.append(zone(a,b,noise.noise(c*3.1)*.6)[0])
+    for l in me.loops: at.data[l.index].color=(*farben[l.vertex_index],1)
     me.polygons.foreach_set('use_smooth',[True]*len(me.polygons)); me.materials.append(mats()['matt'])
     o=bpy.data.objects.new('boden',me); bpy.context.scene.collection.objects.link(o)
 def P(b,k,da,lat,h=0,dreh=0,s=1): return b.at(frame(k*SCHRITT+da,lat,h,dreh,s))
+def huelle(name,fn):
+    # Leeres Elternobjekt haelt Drehpunkt und Groesse fest (die Komprimierung veraendert Mesh-Knoten)
+    q=Bau(); fn(q); k=q.fertig(name+'_m'); o=bpy.data.objects.new(name,None); bpy.context.scene.collection.objects.link(o); k.parent=o
+    return o
 def welt():
     boden(); r=random.Random(7); b=Bau()
     # 0 Zuhause
@@ -87,7 +92,7 @@ def welt():
         else: stein(m,.14,i)
     b.fertig('land')
     def einzeln(name,fn,m=None):
-        q=Bau(); fn(q); o=q.fertig(name)
+        o=huelle(name,fn)
         if m is not None: o.matrix_world=m
         return o
     einzeln('schiff',schiff,frame(4*SCHRITT+1,10,-.3,10,1.18)); einzeln('boot1',boot,frame(4*SCHRITT-15,2,-.2,-12,1.15)); einzeln('boot2',lambda q:boot(q,'#c8593c'),frame(4*SCHRITT+15,3,-.2,16,1.15))
@@ -105,5 +110,5 @@ if __name__=='__main__':
     out=sys.argv[1]; neu(); welt(); raus(out+'/welt.glb')
     neu()
     for n,f in dict(genua=lambda q:schiff(q.at(S(.62))),pisa=pisa,paris=lambda q:eiffel(q,3.2),rom=lambda q:kolosseum(q.at(S(.72))),venedig=lambda q:(gondel(q.at(S(1.1)))),hamburg=lambda q:welle(q),sylt=lambda q:leuchtturm(q,2.3),salzburg=lambda q:festung(q.at(S(.72))),florenz=lambda q:haus(q,1.2,1.0,1.0,'#f0cf9a'),flieger=flugzeug).items():
-        q=Bau(); f(q); q.fertig(n)
+        huelle(n,f)
     raus(out+'/symbole.glb')

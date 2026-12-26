@@ -21,7 +21,7 @@ export async function start(el){
   const etappen=[...el.querySelectorAll('.etappe')], punkte=[...el.querySelectorAll('.welt-punkte a')], titel=el.querySelector('.welt-titel');
   const r=new THREE.WebGLRenderer({canvas:leinwand,antialias:true,alpha:true,powerPreference:'high-performance'});
   const klein=()=>innerWidth<820;
-  r.setPixelRatio(Math.min(devicePixelRatio,klein()?1.75:2)); r.shadowMap.enabled=true; r.shadowMap.type=THREE.PCFSoftShadowMap;
+  r.setPixelRatio(Math.min(devicePixelRatio,klein()?1.75:2)); r.shadowMap.enabled=true; r.shadowMap.type=THREE.PCFShadowMap;
   r.toneMapping=THREE.NoToneMapping;
   const sz=new THREE.Scene(), kam=new THREE.PerspectiveCamera(34,1,.5,80);
   const hemi=new THREE.HemisphereLight('#ffffff','#d9c39a',1.3), sonne=new THREE.DirectionalLight('#fff',3);
@@ -64,7 +64,7 @@ export async function start(el){
   const q=new THREE.Quaternion(),e=new THREE.Euler(),v=new THREE.Vector3(),fa=C('#fff'),fb=C('#fff');
   function bild(t){
     if(!sicht)return; requestAnimationFrame(bild);
-    const dt=Math.min(.05,(t-letzte)/1000); letzte=t; const T=t/1000, alt=s, z=ziel();
+    const dt=Math.max(0,Math.min(.05,(t-letzte)/1000)); letzte=t; const T=t/1000, alt=s, z=ziel();
     s+=(z-s)*(ruhig?1:1-Math.exp(-dt*5.5)); if(Math.abs(z-s)<1e-4)s=z;
     const v0=(s-alt)/Math.max(dt,.001); tempo+=(v0-tempo)*Math.min(1,dt*9);
     planet.rotation.z=s*SCHRITT; luft.rotation.z=s*SCHRITT*.55+(ruhig?0:T*.008);
@@ -89,10 +89,10 @@ export async function start(el){
     moewen.forEach((m,k)=>{const nah=Math.max(0,1-Math.min(Math.abs(s-1),Math.abs(s-4))*1.7);m.visible=nah>.02;const a=T*.35+k*1.3;m.position.set(Math.cos(a)*(4+k*.5),13.3+k*.35+Math.sin(T+k)*.2,-2+Math.sin(a)*2.4);m.rotation.set(0,-a,0);m.scale.set(.6*nah,.6*nah*(1+Math.sin(T*7+k)*1.6),.6*nah)});
     // Kamera
     mx+=(zx-mx)*Math.min(1,dt*3);my+=(zy-my)*Math.min(1,dt*3); const hk=breite/hoehe<.85, start=Math.max(0,1-s*3), ende=Math.max(0,1-(N-s)*3);
-    const weit=(hk?21.5:13.6)+unterwegs*3.2+(hk?0:start*1.2); 
+    const weit=(hk?21.5:13.6)+unterwegs*3.2+(hk?0:start*2.6); 
     kam.position.set(mx*(ruhig?0:2.2),RAD+(hk?3.6:3.1)+unterwegs*1.4-my*(ruhig?0:1),weit);
     kam.lookAt(0,RAD+(hk?-1.0:.95)-unterwegs*.4,0);
-    const schub=hk?0:-.17*(1-start)*(1-ende*.0); kam.setViewOffset(breite,hoehe,schub*breite,(hk?0:-start*.09*hoehe),breite,hoehe);
+    const schub=hk?0:-.17*(1-start)*(1-ende*.0); kam.setViewOffset(breite,hoehe,schub*breite,(hk?0:-start*.075*hoehe),breite,hoehe);
     // Texte
     const n=Math.round(s); if(n!==akt){akt=n;etappen.forEach((x,k)=>{const an=k===n;x.classList.toggle('an',an);x.inert=!an});punkte.forEach((x,k)=>x.setAttribute('aria-current',k===n%N?'true':'false'));buehne.dataset.nacht=Z[n].n>.5?'1':'0'}
     titel.style.opacity=Math.max(0,1-s*3.4); titel.style.transform=`translateY(${-s*160}px)`;

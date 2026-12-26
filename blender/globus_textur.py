@@ -24,4 +24,4 @@ def karte(daten,box,W,H,ss=2):
 if __name__=='__main__':
     q,out=sys.argv[1:3]
     a,_=karte(json.load(open(q+'/w50.json')),(-180,-90,180,90),4096,2048,2); a.save(out+'/globus-welt.webp',quality=82,method=6)
-    b,_=karte(json.load(open(q+'/w10.json')),(-14,33,30,61),2464,1568,2); b.save(out+'/globus-europa.webp',quality=84,method=6)
+    b,_=karte(json.load(open(q+'/w10.json')),(-14,33,30,61),2464,1568,2); m=Image.new('L',b.size,0); ImageDraw.Draw(m).rectangle((70,70,b.width-70,b.height-70),fill=255); b.putalpha(m.filter(ImageFilter.GaussianBlur(28))); b.save(out+'/globus-europa.webp',quality=84,method=6)
