@@ -87,11 +87,12 @@ async function start(el){
     const b=lw.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;let best=null,bd=1;FI.forEach(f=>{const u=schirm(f.o.position.x,-.1,f.o.position.z),o=schirm(f.o.position.x,f.h+.1,f.o.position.z),h=u[1]-o[1],k=Math.max(Math.abs(x-u[0])/Math.max(26,h*.3),Math.abs(y-(u[1]+o[1])/2)/(h*.55));if(k<bd){bd=k;best=f}});if(best)tippe(best);else if(p>.97&&!lauf){const o=schirm(0,5.5,-3.5),u=schirm(0,.3,-3.5);if(y>o[1]&&y<u[1]&&Math.abs(x-u[0])<W*.4){huepf=1;tippe(MA||FI[0])}}});
   let huepf=0,fahrt=1,W=0,H=0,quer=true;const v3=new THREE.Vector3(),schirm=(x,y,z)=>{v3.set(x,y,z).project(kam);return[(v3.x+1)/2*W,(1-v3.y)/2*H]};
   const mass=()=>{W=lw.clientWidth;H=lw.clientHeight;r.setSize(W,H,false);quer=W/H>.95;kam.aspect=kE.aspect=W/H;kam.fov=quer?32:38;kE.fov=32;kam.updateProjectionMatrix();kE.updateProjectionMatrix();rollen()};
-  const rollen=()=>{const b=el.getBoundingClientRect(),q=(el.offsetHeight-innerHeight)*.86;p=Math.min(1,Math.max(0,-b.top/q));el.classList.toggle('da',p>.95);el.style.setProperty('--nebel',Math.max(0,1-Math.abs(p-.56)/.1));el.style.setProperty('--titel1',glatt(.0,.03,p)*(1-glatt(.4,.48,p)));if(p<.9&&sprecher)still()};
-  addEventListener('scroll',rollen,{passive:true});addEventListener('resize',mass);mass();
+  // Die Landung laeuft von allein, sobald man da ist. Niemand muss dafuer scrollen
+  const rollen=()=>{el.classList.toggle('da',p>.95);el.style.setProperty('--nebel',Math.max(0,1-Math.abs(p-.56)/.1));el.style.setProperty('--titel1',glatt(.0,.03,p)*(1-glatt(.4,.48,p)));};
+  let gesehen=false;new IntersectionObserver((e,o)=>{if(e.some(q=>q.intersectionRatio>.35)){gesehen=true;o.disconnect()}},{threshold:[.36,.5]}).observe(el);lw.addEventListener('pointerup',()=>{if(gesehen&&p<.56)p=.56});if(ruhig)p=1;addEventListener('resize',mass);mass();
   let sicht=false,l0=0;new IntersectionObserver(e=>{const s=e.at(-1).isIntersecting;if(s&&!sicht){sicht=true;l0=performance.now();requestAnimationFrame(bild)}sicht=s}).observe(el);
   const REDE=[1,3,4,0,1,5,2,4,1,0,3,1];
-  function bild(t){if(!sicht)return;requestAnimationFrame(bild);const dt=Math.min(.05,Math.max(0,(t-l0)/1000));l0=t;T+=dt;zeit.value=ruhig?0:T;
+  function bild(t){if(!sicht)return;requestAnimationFrame(bild);const dt=Math.min(.05,Math.max(0,(t-l0)/1000));l0=t;T+=dt;zeit.value=ruhig?0:T;if(gesehen&&p<1){p=Math.min(1,p+dt*(p<.56?.24:.2));rollen()}
     if(p<.56){const a=glatt(0,.3,p),z=glatt(.3,.56,p),lon=-24+a*36+(ruhig?0:Math.sin(T*.12)*2*(1-z)),lat=26+z*20,d0=quer?25:Math.max(27,21/(W/H)),d=d0-z*(d0-5.9);E.comic.value=glatt(.08,.36,p);kE.position.copy(pos(lon,lat,d));kE.lookAt(0,0,0);kE.setViewOffset(W,H,0,-H*(quer?.13:.06)*(1-z),W,H);E.sonne.copy(pos(lon-40,34,1)).normalize();r.render(szE,kE);return}
     seit+=dt;
     if(lauf){lauf.t+=dt/lauf.dauer;const u=Math.min(1,lauf.t),k=lauf.auto?u*u*(3-2*u):u<.12?u*u/.24/.88:u>.88?1-(1-u)**2/.24/.88:(u-.06)/.88,alt=phi;phi=von+(nach-von)*k;const v=Math.abs(phi-alt)*R/Math.max(dt,.001);
@@ -109,7 +110,7 @@ async function start(el){
     {const u=(T*.055)%1,x=-19+38*u;flug.visible=u<.98;flug.position.set(x,5.9+Math.sin(u*PI)*1.1-x*x*.004,-7.5);flug.rotation.set(Math.sin(T*.8)*.08,0,-x*.02+.03)}
     vogel.forEach((g,i)=>{const w=T*.32+i*.75,f=Math.sin(T*7+i*2)*.5;g.position.set(Math.cos(w)*5.2,4.3+Math.sin(T*.6+i)*.5+i*.3,-3+Math.sin(w)*2.4);g.rotation.y=-w-PI/2;g.userData[0].rotation.x=-f;g.userData[1].rotation.x=f});
     const an=glatt(.56,.95,p),q=1-(1-an)**2,sch=quer?0:1,y1=quer?2.05:2.2,d1=quer?9.9:10.4,d0=quer?66:96;kam.position.set(Math.sin((1-q)*.7)*18,y1+(1-q)*13,d1+(d0-d1)*(1-q)**1.6);v3.set(0,(quer?1.72:1.95)-(1-q)*(R*.82),0);kam.lookAt(v3);kam.rotation.z+=(1-q)*.12;for(const f of FI||[])f.k?.schau(kam,dt);for(const f of alt)f.k?.schau(kam,dt);sz.fog.near=16+(1-q)*200;sz.fog.far=60+(1-q)*400;r.render(sz,kam);
-    if(sprecher){const[x,y]=schirm(sprecher.o.position.x,sprecher.h+.12,sprecher.o.position.z),b=bl.offsetWidth,l=Math.min(W-b-12,Math.max(12,x-b/2)),o=Math.max(74,y-bl.offsetHeight-16);bl.style.transform=`translate(${l}px,${o}px)`;bl.style.setProperty('--zeiger',Math.min(b-34,Math.max(18,x-l-10))+'px')}
+    if(sprecher){const[x,y]=schirm(sprecher.o.position.x,sprecher.h+.12,sprecher.o.position.z),b=bl.offsetWidth,l=Math.min(W-b-12,Math.max(12,x-b/2)),o=Math.max(12,y-bl.offsetHeight-16);bl.style.transform=`translate(${l}px,${o}px)`;bl.style.setProperty('--zeiger',Math.min(b-34,Math.max(18,x-l-10))+'px')}
   }
   el.classList.add('bereit');chips[0].setAttribute('aria-current',true);[1,-1].forEach(lade);el.welt={geh,tippe,get TH(){return TH||BO},get MA(){return MA||FI[1]||FI[0]},get FI(){return FI},satz,r,spring:k=>{i0=k;phi=k*W1;ruhe=0;lade(k)}};
 }
