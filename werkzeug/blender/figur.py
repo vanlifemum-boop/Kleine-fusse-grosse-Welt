@@ -163,6 +163,25 @@ m.materials.clear()
 kachel=lambda q,u,v:nimm(gross,q[0]+np.abs((u%(2*(q[1]-q[0])))-(q[1]-q[0])),q[2]+np.abs((v%(2*(q[3]-q[2])))-(q[3]-q[2])))
 if AUTO:
     cxi=int(M['cx']);wi=int(M['ws']*.8);ZM=np.median(bild[:,cxi-wi:cxi+wi],1).astype(np.float32);ZR=ZM;ZM=nd.median_filter(ZM,(111,1));kante=nd.maximum_filter1d((np.abs(np.diff(ZM,axis=0,prepend=ZM[:1])).sum(1)>40).astype(float),3);ZM=ZM*(1-.6*nd.gaussian_filter1d(kante,.7))[:,None];AZ=np.array([a[1] for a in M['arm']]);AX=np.array([M['cx']-a[0] for a in ARM0]);AXN=np.array([M['cx']-a[0] for a in(M['arm'][:6]+ARM0[6:])]);hx,hz_=M['gelenk']['hand'];HT=bild[int(hz_)+4:int(hz_)+30,int(hx)-9:int(hx)+9].reshape(-1,3);HT=np.median(HT[HT.sum(1)>=np.quantile(HT.sum(1),.6)],0)
+FELL=cv2.imread(WURZEL+'/downloads/sticker-venedig.webp')[1200:1400,1278:1388].astype(np.float32) if N.endswith('bobo') else None # Lockenfell aus Bobos eigener Zeichnung
+def teddy(x,z,Yb,n,te):
+    """Bobo: helles Lockenfell rundum, gelbe Schnauze und Sohlen, keine Schleife"""
+    y=Yb-M['cy'];h,w=FELL.shape[:2];ndr=lambda v,l:l-1-np.abs((v%(2*l))-l+.5)
+    def hol(u,v,f):
+        u=u+7*np.sin(v*.031+f);v=v+7*np.sin(u*.037+2*f);return cv2.remap(FELL,np.clip(ndr(u*.62+f*37,w),0,w-1).astype(np.float32),np.clip(ndr(v*.62+f*61,h),0,h-1).astype(np.float32),cv2.INTER_LINEAR).reshape(-1,3)
+    def lage(u,v):
+        k=glatt(-.25,.25,np.sin(u*.043+1.7*np.sin(v*.029))+np.sin(v*.051+u*.017))[:,None];return hol(u,v,1.)*(1-k)+hol(-u,v,2.6)*k
+    g_=np.abs(n)**4;g_/=g_.sum(1,keepdims=True);c=lage(x,z)*g_[:,1:2]+lage(y+300,z)*g_[:,0:1]+lage(x+600,y)*g_[:,2:3];mi=np.median(FELL.reshape(-1,3),0);c=mi+(c-mi)*.62
+    c=c*np.clip(.97+.07*n[:,2]+.03*n[:,1],.84,1.05)[:,None]*(1-.16*np.exp(-((z-300)/16.)**2)*(~np.isin(te,['armR','armL'])))[:,None]
+    def male(c,w_,f): w_=w_[:,None];return c*(1-w_)+np.array(f,float)*w_
+    ko=np.isin(te,['kopf','hals'])&(z<306);vo=n[:,1]>.02;GE=(92,176,226);DU=(30,42,66)
+    ell=lambda cx_,cz_,a_,b_:np.hypot((x-cx_)/a_,(z-cz_)/b_)
+    ohr=(z<150)&(n[:,1]>.35)&(np.abs(x)>118);c=male(c,ohr*.75*(1-glatt(.8,1.05,ell(np.sign(x)*152,86,30,31))),(122,178,214))
+    e=ell(0,217,64,55);sn=ko&vo;f_=sn*(1-glatt(.97,1.0,e));ton=np.clip(1.02-.10*np.maximum(0,(z-225)/50),.86,1.04);c=c*(1-f_[:,None])+np.array(GE)*ton[:,None]*f_[:,None];c=male(c,sn*(1-glatt(.012,.034,np.abs(e-1.))),DU)
+    for sg in(-1,1): q=ell(sg*66,162,13.5,16);c=male(c,sn*(1-glatt(.92,1.06,q)),(24,28,38));c=male(c,sn*(1-glatt(.8,1.1,ell(sg*66-4,156,4.,5.))),(250,250,250))
+    q=ell(0,192,23,16);c=male(c,sn*(1-glatt(.93,1.05,q)),(38,46,78));c=male(c,sn*.55*(1-glatt(.6,1.1,ell(-6,186,8,3.5))),(200,205,225))
+    c=male(c,sn*(np.abs(x)<1.7)*(z>206)*(z<228),DU);m_=228+11*(1-(np.abs(x)/30)**2)-1;c=male(c,sn*(np.abs(x)<30)*(1-glatt(1.4,2.8,np.abs(z-m_))),DU)
+    fu=np.isin(te,['beinR','beinL'])&(n[:,1]>.2)&(z>730);bx=(np.where(x<0,M['lr'][800,0]+M['lr'][800,1],M['lr'][800,2]+M['lr'][800,3]))/2-M['cx'];e=ell(bx,793,42,33);c=male(c,fu*(1-glatt(.95,1.,e)),GE);c=male(c,fu*.8*(1-glatt(.02,.05,np.abs(e-1.))),(60,90,130));return c
 def farbe_auto(x,z,Yb,n,te,cv,cs):
     # Vorn aus der Vorderansicht, Seiten aus der Seitenansicht. Rueckseite: Kopf und Rucksack aus dem hinteren Streifen der Seitenansicht, Kleidung im Stoff der Vorderseite
     zi=np.clip(z.round().astype(int),0,859);h0,h1=M['y0'][zi],M['y1'][zi];bein=np.isin(te,['beinR','beinL']);arm=np.isin(te,['armR','armL']);kopf=(np.isin(te,['kopf','hals'])&(z<M['hals_z']))|(te=='maehne');rk=te=='ruecken';bobo=M['wer']=='bobo'
@@ -188,7 +207,7 @@ def farbe_auto(x,z,Yb,n,te,cv,cs):
     schuh=bein&(z>768);cb=np.where((rk|(kopf&~haar)|haar|schuh)[:,None],np.where(schuh[:,None],nimm(gross,h0+8+np.abs(x*0)+10+(x%17)*.4,z),st),np.where(bein[:,None],cv,glattst))
     hand=bein&(z<M['arm'][-1][1]+26);cs=np.where((hand if bobo else hand&~RU)[:,None],cv,cs)
     if bobo:
-        fell=kachel((M['cx']+30,M['cx']+92,455,560),x+Yb*.8+900,z);fell=fell*.55+np.median(fell,0)*.45;cb=cs=fell;bl_=(cv[:,0]>cv[:,2]-8)&(cv.sum(1)>330);cv=np.where(bl_[:,None],fell,cv);du=(1-glatt(330,470,cv.sum(1)))*((z>440)|arm|(np.abs(x)>125));cv=cv*(1-du[:,None])+fell*du[:,None]
+        return teddy(x,z,Yb,n,te)
     else:
         hell=cv.sum(1)/HT.sum();fern=glatt(.05,.09,np.abs(cv/np.maximum(cv.sum(1),1)[:,None]-HT/HT.sum()).sum(1));k=((arm&(z>hz_+6))*np.maximum(fern,1-glatt(.55,.85,hell)))[:,None];cv=cv*(1-k)+HT*.88*k
         if AN:
