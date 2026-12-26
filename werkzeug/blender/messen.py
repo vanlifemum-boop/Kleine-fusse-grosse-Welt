@@ -99,6 +99,6 @@ def messen(ort,wer,wurzel):
         kz=np.arange(22,300,6);kr=np.sqrt(np.clip(1-((kz-160)/141)**2,.004,1));km=(ky[160][0]+ky[160][1])/2+wv-14
         M.update(kopf=dict(hw=dict(zip(kz,160*kr)),y=dict(zip(kz,[(km-132*k,km+132*k) for k in kr])),p=2.1),nase=(0,215,km+112,62,50,56),ohren=[(148,88,km-14,56,58,34)])
         M['arm']=[(cx-88,352,cyl+wv+6,46,50),(cx-128,388,cyl+wv+8,50,54),(cx-165,432,cyl+wv+12,53,56),(cx-196,478,cyl+wv+16,55,56),(cx-216,508,cyl+wv+18,54,56),(cx-222,520,cyl+wv+18,53,55),(cx-226,528,cyl+wv+18,50,52),(cx-228,534,cyl+wv+18,46,48)]
-        for z in M['rumpf']['hw']: M['rumpf']['hw'][z]=float(np.interp(z,[280,330,420,520,600,660],[98,112,140,160,168,160]));M['rumpf']['xc'][z]=0;a,b=M['rumpf']['y'][z];M['rumpf']['y'][z]=(cyl+wv-np.interp(z,[280,330,560,660],[80,92,118,100]),cyl+wv+np.interp(z,[280,330,560,660],[80,96,126,96]))
+        for z in M['rumpf']['hw']: M['rumpf']['hw'][z]=float(np.interp(z,[272,280,288,298,312,330,420,520,600,660],[46,64,78,90,101,112,140,160,168,160]));M['rumpf']['xc'][z]=0;a,b=M['rumpf']['y'][z];M['rumpf']['y'][z]=(cyl+wv-np.interp(z,[272,280,288,298,312,330,560,660],[40,54,65,75,84,92,118,100]),cyl+wv+np.interp(z,[272,280,288,298,312,330,560,660],[40,55,67,78,88,96,126,96]))
         M['gelenk'].update(schulter=M['arm'][0][:2],ellbogen=M['arm'][2][:2],hand=M['arm'][5][:2])
     print(ort,wer,'Achsel',za,'Hand',zh,'Beine',zb,'Breite',round(ws),'Schulter',zs,'Hoehe',round(M['hoehe'],2));return bl,mm,M

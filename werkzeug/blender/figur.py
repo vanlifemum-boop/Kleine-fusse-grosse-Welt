@@ -1,6 +1,6 @@
 """Baut aus den Modellblaettern eine 3D-Figur mit Skelett und Bewegungen und schreibt assets/figuren/{name}.glb und .blend.
 Aufruf: python3 werkzeug/blender/figur.py thadeo|mama (Krakau) oder {stadt}-{person}, zum Beispiel genua-thadeo (siehe personen.py)   (braucht: pip install bpy scikit-image scipy opencv-python)"""
-import bpy,sys,os,math,cv2,numpy as np
+import bpy,bmesh,sys,os,math,cv2,numpy as np
 from scipy import ndimage as nd
 from skimage.measure import marching_cubes
 from mathutils import Quaternion,Vector
@@ -174,7 +174,7 @@ def teddy(x,z,Yb,n,te):
     g_=np.abs(n)**4;g_/=g_.sum(1,keepdims=True);c=lage(x,z)*g_[:,1:2]+lage(y+300,z)*g_[:,0:1]+lage(x+600,y)*g_[:,2:3];mi=np.median(FELL.reshape(-1,3),0);c=mi+(c-mi)*.62
     c=c*np.clip(.97+.07*n[:,2]+.03*n[:,1],.84,1.05)[:,None]*(1-.16*np.exp(-((z-300)/16.)**2)*(~np.isin(te,['armR','armL'])))[:,None]
     def male(c,w_,f): w_=w_[:,None];return c*(1-w_)+np.array(f,float)*w_
-    ko=np.isin(te,['kopf','hals'])&(z<306);vo=n[:,1]>.02;GE=(92,176,226);DU=(30,42,66)
+    kn=(z<150)&(n[:,1]>.1)&(x>90);c=male(c,kn*.8*(1-glatt(13.5,19.,np.hypot(x-158,z-82))),(52,84,128));ko=np.isin(te,['kopf','hals'])&(z<306);vo=n[:,1]>.02;GE=(92,176,226);DU=(30,42,66)
     ell=lambda cx_,cz_,a_,b_:np.hypot((x-cx_)/a_,(z-cz_)/b_)
     ohr=(z<150)&(n[:,1]>.35)&(np.abs(x)>118);c=male(c,ohr*.75*(1-glatt(.8,1.05,ell(np.sign(x)*152,86,30,31))),(122,178,214))
     e=ell(0,217,64,55);sn=ko&vo;f_=sn*(1-glatt(.97,1.0,e));ton=np.clip(1.02-.10*np.maximum(0,(z-225)/50),.86,1.04);c=c*(1-f_[:,None])+np.array(GE)*ton[:,None]*f_[:,None];c=male(c,sn*(1-glatt(.012,.034,np.abs(e-1.))),DU)
@@ -294,8 +294,19 @@ fw,fh=128,int(128*mh/mw);xx,yy=np.meshgrid(np.linspace(-mw,mw,fw),np.linspace(mz
 mo=netz('Mund',np.array(MV),np.array(MT));ul=mo.data.uv_layers.new(name='UVMap')
 for l in mo.data.loops: ul.data[l.index].uv=MU[l.vertex_index]
 mo.data.materials.append(stoff('Mund',f'{TMP}/{N}-mund.png',True));[setattr(q,'use_smooth',True) for q in mo.data.polygons]
+# ---------- Figur schlanker stellen (Breite und Tiefe je Hoehe), Kopf, Haende und Schuhe behalten ihre Form
+SCHLANK={'mama':dict(z=[150,215,270,340,400,450,520,640,760,800,860],b=[1,.86,.83,.80,.78,.77,.78,.80,.84,.88,.90],t=[1,.88,.82,.78,.76,.76,.78,.82,.9,1,1])}.get(N)
+def schlank(x,y,z): return (x,y) if not SCHLANK else (x*np.interp(z,SCHLANK['z'],SCHLANK['b']),y*np.interp(z,SCHLANK['z'],SCHLANK['t']))
+if SCHLANK:
+    zv_=M['sohle']-V[:,2];nx_,ny_=schlank(V[:,0],V[:,1],zv_);kz_=glatt(-6,6,WT[:,TEIL.index('kopf')]-np.max(np.delete(WT,TEIL.index('kopf'),1),1));nx_=nx_*(1-kz_)+V[:,0]*kz_;ny_=ny_*(1-kz_)+V[:,1]*kz_
+    hx_,hz1_=M['gelenk']['hand'];hy1_=M['arm'][5][2]-M['cy']
+    for sp in(1,-1):
+        w_=sp*(hx_-M['cx']);q_=IH&(np.sign(V[:,0])==np.sign(w_));ax_,ay_=schlank(w_,hy1_,hz1_);nx_[q_]=V[q_,0]+ax_-w_;ny_[q_]=V[q_,1]+ay_-hy1_
+    co_=np.zeros(len(V)*3);m.vertices.foreach_get('co',co_);co_=co_.reshape(-1,3);co_[:,0]+=(nx_-V[:,0])*np.sign((co_[:,0]*V[:,0]).sum())*np.abs(co_[:,0]).max()/np.abs(V[:,0]).max();co_[:,1]+=(ny_-V[:,1])*np.sign((co_[:,1]*V[:,1]).sum())*np.abs(co_[:,1]).max()/np.abs(V[:,1]).max();m.vertices.foreach_set('co',co_.ravel());m.update()
 # ---------- Skelett
-j=M['gelenk'];pt=lambda x,z,y=0:Vector(((x)*u,-(y)*u,(M['sohle']-z)*u));am=bpy.data.armatures.new('Skelett');ar=bpy.data.objects.new('Skelett',am);sc.collection.objects.link(ar);bpy.context.view_layer.objects.active=ar;bpy.ops.object.mode_set(mode='EDIT');BO={}
+j=M['gelenk']
+def pt(x,z,y=0): x,y=schlank(x,y,z);return Vector((float(x)*u,-float(y)*u,(M['sohle']-z)*u))
+am=bpy.data.armatures.new('Skelett');ar=bpy.data.objects.new('Skelett',am);sc.collection.objects.link(ar);bpy.context.view_layer.objects.active=ar;bpy.ops.object.mode_set(mode='EDIT');BO={}
 def kn(n,a,b,e=None): q=am.edit_bones.new(n);q.head=a;q.tail=b;q.parent=BO.get(e);BO[n]=q
 hz=j['huefte'][1];kn('Huefte',pt(0,hz-10),pt(0,M['taille_z']-20));kn('Bauch',pt(0,M['taille_z']-20),pt(0,M['brust_z']+20),'Huefte');kn('Brust',pt(0,M['brust_z']+20),pt(0,M['hals_z']+4),'Bauch');kn('Kopf',pt(0,M['hals_z']-4),pt(0,M['oben']),'Brust')
 ay=M['arm'];sy=ay[0][2]-M['cy'];ey=ay[2][2]-M['cy'];hy=ay[5][2]-M['cy'];by=lambda z:tab(b['mitte'],np.array([z]))[0]-M['cy']
@@ -326,7 +337,16 @@ for n,w in gewichte(V,WT).items():
     vg=o.vertex_groups.new(name=n);[vg.add([int(i)],float(w[i]),'REPLACE') for i in np.flatnonzero(w>.01)]
 mo.vertex_groups.new(name='Kopf').add(list(range(len(MV))),1,'REPLACE')
 if not MUND: bpy.data.objects.remove(mo);mo=None
-for q in(o,mo) if mo else(o,): q.parent=ar;md=q.modifiers.new('Skelett','ARMATURE');md.object=ar
+kn_=None
+if N.endswith('bobo'):
+    # Knopf im linken Ohr: kleine Messingkuppel mit Rand, ohne Schrift, sitzt auf dem Fell und geht mit dem Kopf mit
+    kx,kz=158.,82.;zv=M['sohle']-V[:,2];from mathutils.bvhtree import BVHTree;ky=BVHTree.FromPolygons(V.tolist(),[tuple(q.vertices) for q in m.polygons]).ray_cast(Vector((kx,400,M['sohle']-kz)),Vector((0,-1,0)))[0][1];KV=[];KT=[];nk=24;RK=[(0,7.2),(5,6.6),(9,4.6),(11.2,3.4),(13,4.4),(14.2,3.2),(14.4,-4)]
+    for r_,h_ in RK: KV+=[(kx+r_*s_,ky+h_,M['sohle']-(kz-r_*c_)) for s_,c_ in((math.sin(w*2*math.pi/nk),math.cos(w*2*math.pi/nk)) for w in range(nk))]
+    for a in range(len(RK)-1):
+        for w in range(nk): i,j_=a*nk+w,a*nk+(w+1)%nk;KT+=[(i,i+nk,j_+nk),(i,j_+nk,j_)]
+    kn_=netz('Knopf',np.array(KV),np.array(KT));bm_=bmesh.new();bm_.from_mesh(kn_.data);bmesh.ops.remove_doubles(bm_,verts=bm_.verts,dist=1e-5);bmesh.ops.recalc_face_normals(bm_,faces=bm_.faces);bm_.to_mesh(kn_.data);bm_.free();mt_=bpy.data.materials.new('Knopf');mt_.use_nodes=True;bs_=mt_.node_tree.nodes['Principled BSDF'];bs_.inputs['Base Color'].default_value=(.68,.36,.045,1);bs_.inputs['Metallic'].default_value=0;bs_.inputs['Roughness'].default_value=.3;kn_.data.materials.append(mt_);[setattr(q_,'use_smooth',True) for q_ in kn_.data.polygons]
+    kn_.vertex_groups.new(name='Kopf').add(list(range(len(kn_.data.vertices))),1,'REPLACE');print('Knopf',kx,round(float(ky),1),kz)
+for q in [q for q in(o,mo,kn_) if q]: q.parent=ar;md=q.modifiers.new('Skelett','ARMATURE');md.object=ar
 # ---------- Bewegungen. Drehungen in Koerperachsen: x = nicken (minus = nach vorn), y = seitlich, z = drehen
 ar.animation_data_create();RQ={b.name:b.matrix_local.to_quaternion() for b in am.bones};rad=math.radians
 def dreh(x=0,y=0,z=0): return Quaternion((0,0,1),rad(z))@Quaternion((0,1,0),rad(y))@Quaternion((1,0,0),rad(x))
@@ -343,16 +363,16 @@ def seiten(R,L): return R
 def gehen(t):
     a=30 if kind else 26;P={}
     for k,ph,vz in(('R',0,1),('L',math.pi,-1)):
-        q=t+ph;sw=s(q);P['Bein'+k]=(-a*sw-4,0,0);P['Unterschenkel'+k]=(8+46*max(0,c(q))**1.5,0,0);P['Fuss'+k]=(-6+10*s(q+2.4),0,0);P['Arm'+k]=(26*sw,-vz*arm*.9,0);P['Unterarm'+k]=(-24-14*max(0,-sw),0,0)
+        q=t+ph;sw=s(q);P['Bein'+k]=(-a*sw-4,0,0);P['Unterschenkel'+k]=(8+46*max(0,c(q))**1.5,0,0);P['Fuss'+k]=(-6+10*s(q+2.4),0,0);P['Arm'+k]=(24*sw+3,-vz*arm*.58,0);P['Unterarm'+k]=(-36-22*max(0,-sw),-vz*7,0);P['Hand'+k]=(-6+6*s(q-.7),-vz*7,0)
     P['Huefte']=(3,2.5*s(t),5*s(t));P['Bauch']=(1,-2*s(t),-4*s(t));P['Brust']=(1,-1.5*s(t),-6*s(t));P['Kopf']=(-3+1.5*c(2*t),0,5*s(t));P['ort']=(0,0,h1*(.012*c(2*t+.4)-.016));return P
 def ruhe(t,ar_=1):
     P={'Huefte':(0,1.2*s(t),1.5*s(t)),'Bauch':(.8*s(2*t),-1*s(t),0),'Brust':(-1.2*s(2*t),0,1.5*s(t+.5)),'Kopf':(1.5*s(2*t+.6),2.5*s(t),9*s(t+.3)),'ort':(0,0,-h1*.002*(1+s(2*t)))}
-    for k,vz in(('R',1),('L',-1)): P['Arm'+k]=(1.5*s(2*t),-vz*(arm*.85+1.5*s(2*t)),0);P['Unterarm'+k]=(-12+2*s(2*t+1),0,0);P['Bein'+k]=(0,-1.2*s(t),0)
+    for k,vz in(('R',1),('L',-1)): P['Arm'+k]=((5 if k=='R' else 1)+3*s(t+(0 if k=='R' else 2)),-vz*(arm*(.46 if k=='R' else .52)+1.6*s(2*t)),0);P['Unterarm'+k]=((-30 if k=='R' else -23)+5*s(t+(.6 if k=='R' else 2.8)),-vz*9,0);P['Hand'+k]=(-7+5*s(2*t+(0 if k=='R' else 1.4)),-vz*11,0);P['Bein'+k]=(0,-1.2*s(t),0)
     return P
 def winken(t):
     P=ruhe(t);P['ArmR']=(-14,112+4*s(3*t),0);P['UnterarmR']=(0,34+24*s(3*t),0);P['HandR']=(0,14*s(3*t-.6),0);P['Kopf']=(-3+2*s(2*t),-6+2*s(t),0);P['Brust']=(0,-3,0);return P
 def erzaehlen(t):
-    P=ruhe(t);w=.5+.5*s(t);P['ArmR']=(-26-10*s(2*t),-arm*.5+16*w,0);P['UnterarmR']=(-66-14*s(2*t+.5),0,-18*s(t));P['HandR']=(0,-16+18*s(2*t),0);P['ArmL']=(-22+9*s(2*t+1.4),arm*.55-14*(1-w),0);P['UnterarmL']=(-58+16*s(2*t+2),0,14*s(t));P['Kopf']=(3*s(2*t+.4),5*s(t),8*s(t+1));P['Brust']=(0,0,5*s(t));return P
+    P=ruhe(t);w=.5+.5*s(t);P['ArmR']=(-20-9*s(2*t),-arm*.55+13*w,0);P['UnterarmR']=(-88-15*s(2*t+.5),10,-14*s(t));P['HandR']=(-10+14*s(2*t+1),-12+16*s(2*t),0);P['ArmL']=(-14+8*s(2*t+1.4),arm*.6-10*(1-w),0);P['UnterarmL']=(-80+17*s(2*t+2),-10,12*s(t));P['HandL']=(-8+13*s(2*t+2.6),10,0);P['Kopf']=(3*s(2*t+.4),5*s(t),8*s(t+1));P['Brust']=(0,0,5*s(t));return P
 def huepfen(t):
     f=max(0,s(t));d=max(0,-s(t))**1.5;P=ruhe(0);P['ort']=(0,0,h1*(.2*f-.09*d))
     for k,vz in(('R',1),('L',-1)): P['Bein'+k]=(-34*d+8*f,0,0);P['Unterschenkel'+k]=(68*d+16*f,0,0);P['Fuss'+k]=(-34*d+26*f,0,0);P['Arm'+k]=(20*d-10*f,-vz*arm+vz*(105*f),0);P['Unterarm'+k]=(-34*d-12*f,0,0)

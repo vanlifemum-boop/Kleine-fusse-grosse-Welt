@@ -60,11 +60,11 @@ def bau(f,ziel,blau='#143a57',rot='#c9301f',kompakt=False,f2=None):
         if ch=='o':
             cx,cy=(b[0]+b[2])/2,(b[1]+b[3])/2;X=t[0]*cx+t[2]*cy+t[4];Y=t[1]*cx+t[3]*cy+t[5];r=(b[3]-b[1])/2*abs(math.hypot(t[0],t[1]))*1.12;kug=kugel(X,Y,r,-14)
         else: o.append(p)
-    g2=''.join(o);g1=''.join(p for _,p,_,_ in L1)
+    n1=len([1 for q in L1 if q[1]]);g1=''.join(f'<path class="b" style="--n:{i}" d="{q}"/>' for i,q in enumerate(q for _,q,_,_ in L1 if q));o=[q for q in o if q];g2=''.join(f'<path class="b" style="--n:{n1+i+(1 if i>1 else 0)}" d="{q}"/>' for i,q in enumerate(o));kug=f'<g class="kugel" style="--n:{n1+2}">{kug}</g>'
     a=(x1+v0-B/2)/(R+gr*.86);fx=B/2+(R+gr*1.2)*math.sin(a+.026);fy=y1+R+gr*.86-(R+gr*1.17)*math.cos(a+.026)
     sp=''.join(fuss(fx+i*30,fy+(-15 if i%2 else 13)+i*9,1.55,72+i*5,i%2) for i in range(4))
     ys=-gr*1.62;h=gr*2.32
-    svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-14:.0f} {ys:.0f} {B+34:.0f} {h:.0f}" role="img" aria-label="Kleine Füße, große Welt"><path fill="{blau}" d="{g1}"/><path fill="{rot}" d="{g2}"/>{kug}<g fill="{blau}">{sp}</g></svg>'
+    svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-14:.0f} {ys:.0f} {B+34:.0f} {h:.0f}" role="img" aria-label="Kleine Füße, große Welt"><g fill="{blau}">{g1}</g><g fill="{rot}">{g2}</g>{kug}<g class="spur" fill="{blau}">{sp}</g></svg>'
     open(ziel,'w',encoding='utf-8').write(re.sub(r'(\d)\.00\b',r'\1',svg))
 def lang(f,ziel,blau='#143a57',rot='#c9301f'):
     # eine Zeile fuer die Kopfleiste
