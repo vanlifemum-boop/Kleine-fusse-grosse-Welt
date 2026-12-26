@@ -6,6 +6,7 @@ SCHNITT={'leba-kreuz.jpg':('1/1','50% 12%')}
 MOMENTE=dict(
 danzig=[
 ('danzig-gdansk-buchstaben.jpg','Eine Stadt aus Buchstaben','GDAŃSK steht hier so groß am Wasser, dass man sich in den ersten Buchstaben stellen kann. So heißt Danzig auf Polnisch. Der kleine Strich über dem N macht es weich, wie das gn in Champignon.'),
+('danzig-rieseneis.jpg','Ein Eis wie ein Turm','Hinten steht der Turm vom Rathaus, vorn das Eis von Thadeo. Auf dem Bild sind beide fast gleich hoch! In Wirklichkeit misst der Turm über 80 Meter, und ganz oben steht ein goldener König. Und was hat Thadeo wohl lieb? Schaut auf sein T-Shirt!'),
 ('danzig-auster.jpg','Die Auster','Außen sieht sie aus wie ein alter Stein. Dabei ist die Auster ein Tier und putzt das Meer: Sie saugt Wasser ein, holt sich ihr Futter heraus, und sauberes Wasser fließt wieder hinaus. Thadeo schaut sie sich erst einmal ganz genau an.'),
 ('gdansk-am-wasser.jpg','Käpt’n Thadeo','Ein großes Steuerrad, ein Fluss voller Schiffe und dahinter die Altstadt. Der Fluss heißt Mottlau und fließt von hier aus weiter Richtung Ostsee.'),
 ('hamburg-am-hafen.jpg','Das Schiff gegenüber','Drüben liegt die Sołdek. Sie war das erste Seeschiff, das nach dem Krieg in Polen gebaut wurde. Heute ist sie ein Museum, und man darf hineinklettern.'),
@@ -68,7 +69,13 @@ kaschubei=[
 ('kaschubei-lapalice-schloss.jpg','Das Schloss, das nie fertig wurde','Es sieht uralt aus, ist aber jünger als viele Omas und Opas. Vor gut vierzig Jahren wollte sich ein Künstler hier ein riesiges Schloss bauen. Dann war das Geld alle. Jetzt wachsen Bäume davor, und in den Fenstern fehlt das Glas. Hinein darf man nicht, aber staunen geht auch von draußen.')],
 drachenfels=[
 ('drachenfels-mit-dir.jpg','Der Löwe auf dem Felsen','Thadeo sitzt oben an der alten Burgmauer, mit Löwenmütze. Die Burg ist mehr als 850 Jahre alt. Von ihr steht nur noch ein Rest, aber der ist ziemlich dick.'),
-('drachenfels-rheinblick.jpg','Der Rhein von oben','Unten liegt der Rhein, und mitten im Fluss schwimmt eine Insel. Von hier aus sehen die Schiffe aus wie Spielzeug in der Badewanne.')],
+('drachenfels-rheinblick.jpg','Der Rhein von oben','Unten liegt der Rhein, und mitten im Fluss schwimmt eine Insel. Von hier aus sehen die Schiffe aus wie Spielzeug in der Badewanne.'),
+('drachenfels-drachenburg.jpg','Ein Schloss zwischen den Zweigen','Das ist Schloss Drachenburg. Es sieht aus wie aus der Ritterzeit, ist aber erst ungefähr 140 Jahre alt. In nur zwei Jahren war es fertig. Der Mann, der es bauen ließ, hat nie darin gewohnt! Wie viele Türmchen zählt ihr?')],
+metz=[
+('metz-graoully.jpg','Ein Drache über der Straße','Er heißt Graoully und hängt in Metz zwischen den Häusern. Die Sage erzählt, dass er mit lauter Schlangen in der alten Arena gewohnt hat. Dann kam der heilige Clemens und brachte ihn zum Fluss. Unten läuft ein Streifen aus bunten Steinen. Welche Farbe ist eure liebste?'),
+('metz-deutsches-tor.jpg','Burg, Tor und Brücke','Das Deutsche Tor ist alles auf einmal, und es ist fast 800 Jahre alt. Wer von hier in die Stadt wollte, musste mitten hindurch. Unten fließt die Seille. Seht ihr den dicken Turm noch einmal im Wasser?'),
+('metz-bummelzug.jpg','Ein Zug ohne Schienen','Vorn steht METZ, hinten sind rote Sitze, und Schienen braucht er keine. So rollt der kleine Zug durch die Stadt. Über der Straße hängen unzählige blaue Blättchen. Sehen sie für euch aus wie Regen oder wie das Meer?'),
+('metz-konditorei.jpg','Welches nehmt ihr?','Himbeertörtchen, Schokoladenkuchen und ein langes Éclair mit grünem Guss. In Frankreich heißt so ein Laden Pâtisserie. Auf manchen Törtchen sitzt noch ein kleiner runder Macaron. Der ist aus Mandeln, außen knusprig und innen weich.')],
 leipzig=[
 ('leipzig-weihnachtsmarkt-mit-dir.jpg','Schnee auf der Nase','Auf den Tannen liegt Schnee, und hinter uns leuchtet ein Baum, der nur aus Lichtern besteht. Das schmale Hochhaus daneben sieht aus wie ein aufgeschlagenes Buch.'),
 ('leipzig-maerchenland.jpg','Hier geht es ins Märchen','Ein Tor mit Sternen und Zinnen wie bei einer Burg. Wer hindurchgeht, trifft im Schnee lauter Märchenfiguren.'),
@@ -111,6 +118,9 @@ camper=[
 ('camper-motor-schlaeft.jpg','Der Motor schläft','Klappe auf! Ohne Strom springt kein Motor an. Der rote Kasten ist eine starke Batterie zum Mitnehmen und weckt ihn wieder auf. Das nennt man Starthilfe. Zum Glück ist hier viel Platz zum Warten.'),
 ('riesen-pusteblume.jpg','Die Riesen-Pusteblume','Das ist gar kein Löwenzahn, sondern ein Bocksbart. Seine Pusteblume wird fast so groß wie ein Tennisball. Jeder Samen hängt an einem eigenen kleinen Schirm. Einmal kräftig pusten, und die Reise geht los.'),
 ('polen-lichterkutsche-bus.jpg','Weihnachten im Fenster','Ein geschmückter Baum passt nicht in den Bus. Aber er kann sich darin spiegeln. Seht ihr auch die Kutsche aus Licht?'),
+'## abend|Abends am Feuer',
+('camper-lagerfeuer.jpg','Das Feuer tanzt','Die Flammen sehen in jeder Sekunde anders aus. Die großen Steine rundherum passen auf, dass das Feuer bleibt, wo es ist. Schaut eine Weile hinein. Welches Tier entdeckt ihr?'),
+('camper-abendrot.jpg','Ein Streifen Rosa','Geht die Sonne hier auf oder unter? Beides sieht fast gleich aus. Wenn sie ganz tief steht, hat ihr Licht einen langen Weg durch die Luft. Das Blau geht unterwegs verloren, und Rosa und Rot bleiben übrig.'),
 '## winter|Winter am See',
 ('camper-thuerkies-schild.jpg','Noch 200 Meter','Am Alperstedter See in Thüringen zeigt ein Schild mit Bus, Zelt und Sonne den Weg zum Platz. Rundherum liegt Schnee. Seht ihr die Fußspuren?'),
 ('camper-steg-im-eis.jpg','Der See macht Pause','Im Sommer steigt man hier ins Kanu. Jetzt liegt auf dem Wasser eine Haut aus Eis. Sie sieht fest aus, ist aber oft viel zu dünn. Darum bleiben wir auf dem Steg und schauen nur.'),
@@ -132,6 +142,7 @@ camper=[
 ('unterwegs-rotes-w.jpg','Das große rote W','Mitten auf dem Platz steht ein Buchstabe, der höher ist als alle Menschen. Welche Wörter mit W fallen euch ein? Wasser, Wolke, Wohnmobil …')],
 krakau=[
 ('krakau-wawel-drache.jpg','Der Drache spuckt Feuer!','Das ist der Wawel-Drache. Er steht unter der Burg am Fluss, und alle paar Minuten kommt eine echte Flamme aus seinem Maul. Schaut genau hin: Vor seinen Zähnen schwebt noch ein orangefarbenes Wölkchen.'),
+('krakau-kutsche.jpg','Ein Pferd mit Punkten','Wie viele dunkle Flecken hat dieses Pferd? Beim Zählen kommt man ganz durcheinander. Beide Pferde tragen rote Fransen und silberne Knöpfe und warten vor einer weißen Kutsche. So eine Kutsche heißt auf Polnisch Dorożka und fährt mit euch durch die Altstadt.'),
 ('krakau-wawel-mit-dir.jpg','Unter der goldenen Kuppel','Hinter uns steht die Kathedrale auf dem Wawel, dem Burgberg von Krakau. Hier wurden früher die polnischen Könige gekrönt. Eine der Kuppeln glänzt golden. Findet ihr sie?'),
 '## salzmine|Unter der Erde in Wieliczka',
 ('krakau-wieliczka-salzleuchter.jpg','Ein Kronleuchter aus Salz','Er funkelt wie Glas, aber er ist aus Salz. In Wieliczka haben Bergleute ganze Säle in das Salz gehauen, tief unter der Erde. Sogar die Wände schmecken salzig. Und wie kommt der Löwe hier herunter? Zu Fuß, über ganz viele Stufen.')],
@@ -178,7 +189,9 @@ ostsee=[
 ('ostsee-stegna.jpg','Das Tor zum Meer','Kąpielisko morskie heißt Badestelle am Meer. Im Sommer laufen hier Kinder mit Eimern und Schaufeln hindurch. Im Winter gehört das Tor den Wellen und dem Wind.'),
 ('stegna-wellen.jpg','Hört ihr es rauschen?','Hinter dem Tor rollen die Wellen eine nach der anderen an den Strand. Zählt mit: Wie viele kommen, bis ihr einmal ein- und ausgeatmet habt?'),
 '## unterwegs|Zwischen den Orten',
+('ostsee-weg-durch-kiefern.jpg','Nur noch ein paar Schritte','Der Weg ist weich von Sand und Kiefernnadeln. Links und rechts passt ein Holzzaun auf die Dünen auf. Und da hinten rauscht schon das Meer! Wie viele Schritte sind es wohl noch?'),
 ('ostsee-mit-dir.jpg','Da ist es!','Erst kommt der Wald, dann kommen die Dünen, und dann hört man es rauschen. Wer zuerst das Meer sieht, darf rufen.'),
+('ostsee-buhnen.jpg','Eine Straße für Fische','Diese dicken Holzpfähle heißen Buhnen. Sie stehen in langen Reihen im Wasser und bremsen die Wellen. So nimmt das Meer nicht so viel Sand vom Strand mit. Hier laufen zwei Reihen nebeneinander hinaus, fast wie eine Straße.'),
 ('ostsee-thadeo-baumstamm.jpg','Ausguck auf dem Baumstamm','Oben an der Kante stehen die Bäume dicht am Abgrund. Wenn Sturm und Wellen den Sand wegholen, rutscht manchmal einer herunter. Dann wird aus dem Baum ein Balancierbalken.'),
 ('ostsee-wurzel.jpg','Ein Tier aus Holz','Ist das ein Elefant, der den Rüssel hebt? Oder ein Seeungeheuer mit vielen Armen? Das Wasser hat diesen Baum ganz allein hierhergelegt. Was seht ihr?'),
 ('ostsee-junger-schwan.jpg','Das graue Schwanenkind','Junge Schwäne sind erst grau und braun. Weiß werden sie später, wenn sie erwachsen sind. Das Märchen vom hässlichen Entlein stimmt also ein bisschen.'),

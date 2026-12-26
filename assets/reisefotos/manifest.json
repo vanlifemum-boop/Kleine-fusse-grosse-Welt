@@ -1694,6 +1694,83 @@
       "alt": "Bunte Tafel mit Drache, Fee, Einhorn und Biene, auf dem Pfeil steht Przekąski",
       "width": 1200,
       "height": 1006
+    },
+    {
+      "file": "krakau-kutsche.jpg",
+      "place": "Krakau",
+      "alt": "Zwei geschmückte Pferde, eines mit dunklen Punkten, vor einer weißen Kutsche in Krakau",
+      "width": 1200,
+      "height": 1176
+    },
+    {
+      "file": "ostsee-weg-durch-kiefern.jpg",
+      "place": "Ostsee",
+      "alt": "Sandweg zwischen Kiefern, ein Kind läuft auf das Meer zu",
+      "width": 1000,
+      "height": 1200
+    },
+    {
+      "file": "ostsee-buhnen.jpg",
+      "place": "Ostsee",
+      "alt": "Zwei Reihen alter Holzpfähle führen vom Sandstrand in die Wellen",
+      "width": 1200,
+      "height": 1194
+    },
+    {
+      "file": "metz-graoully.jpg",
+      "place": "Metz",
+      "alt": "Der Drache Graoully hängt über einer Gasse in Metz, darunter ein Streifen bunter Pflastersteine",
+      "width": 1023,
+      "height": 1200
+    },
+    {
+      "file": "metz-deutsches-tor.jpg",
+      "place": "Metz",
+      "alt": "Das Deutsche Tor in Metz mit runden Türmen und einem Brückenbogen über der Seille",
+      "width": 978,
+      "height": 1200
+    },
+    {
+      "file": "metz-bummelzug.jpg",
+      "place": "Metz",
+      "alt": "Weißer kleiner Zug mit der Aufschrift Metz unter unzähligen blauen Blättchen",
+      "width": 1034,
+      "height": 1200
+    },
+    {
+      "file": "metz-konditorei.jpg",
+      "place": "Metz",
+      "alt": "Himbeertörtchen, Macarons und Éclairs in der Auslage einer Konditorei",
+      "width": 1200,
+      "height": 656
+    },
+    {
+      "file": "drachenfels-drachenburg.jpg",
+      "place": "Drachenfels",
+      "alt": "Schloss Drachenburg zwischen kahlen Zweigen, dahinter Häuser und der Rhein",
+      "width": 1200,
+      "height": 1152
+    },
+    {
+      "file": "danzig-rieseneis.jpg",
+      "place": "Danzig",
+      "alt": "Thadeo mit einem riesigen gedrehten Eis vor dem Rathausturm von Danzig",
+      "width": 640,
+      "height": 1200
+    },
+    {
+      "file": "camper-lagerfeuer.jpg",
+      "place": "Unterwegs",
+      "alt": "Lagerfeuer zwischen großen Steinen unter dunkelblauem Abendhimmel",
+      "width": 720,
+      "height": 960
+    },
+    {
+      "file": "camper-abendrot.jpg",
+      "place": "Unterwegs",
+      "alt": "Rosa Streifen am Himmel über Hügeln und Wasser, davor dunkle Bäume",
+      "width": 1023,
+      "height": 1200
     }
   ]
 }
