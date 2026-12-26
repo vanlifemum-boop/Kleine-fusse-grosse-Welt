@@ -8,7 +8,7 @@ if(el){
   if(matchMedia('(hover:hover)').matches)addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
   const geh=i=>{const q=el.getBoundingClientRect();scrollTo({top:scrollY+q.top+(q.height-b.offsetHeight)*i/(N-1),behavior:ruhig?'auto':'smooth'})};
   P.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();geh(i)}));
-  new IntersectionObserver(e=>{sicht=e[0].isIntersecting;if(sicht){alt='';requestAnimationFrame(bild)}}).observe(el);
+  new IntersectionObserver(e=>{sicht=e.at(-1).isIntersecting;if(sicht){alt='';requestAnimationFrame(bild)}}).observe(el);
   function bild(t){if(!sicht)return;requestAnimationFrame(bild);const dt=kl((t-l0)/1000,0,.05);l0=t;Z.p+=(ziel-Z.p)*(ruhig?1:1-Math.exp(-dt*9));if(Math.abs(ziel-Z.p)<.0004)Z.p=ziel;Z.ax+=(mx-Z.ax)*Math.min(1,dt*3);Z.ay+=(my-Z.ay)*Math.min(1,dt*3);
     // Nur zeichnen, wenn sich etwas bewegt: schont das Handy
     const neu=[Z.p.toFixed(4),Z.ax.toFixed(3),Z.ay.toFixed(3),welt&&welt.stand()].join();if(neu===alt)return;alt=neu;const p=Z.p,ax=Z.ax,ay=Z.ay;

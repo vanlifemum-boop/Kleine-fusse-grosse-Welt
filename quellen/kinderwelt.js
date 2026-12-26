@@ -1,6 +1,7 @@
 // Thadeos Welt: Die echte Erde wird beim Scrollen zur gemalten Erde. Dann landet man auf einem kleinen Planeten,
 // auf dem die Familie (in Blender gebaut, werkzeug/blender) von Stadt zu Stadt laeuft und erzaehlt.
 // Jede Stadt hat eigene Figuren: Alter und Kleidung wie auf dieser Reise (D[k].figuren, siehe werkzeug/bauen.py).
+import {kopf} from './kopf.js';
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 import {MeshoptDecoder} from 'three/examples/jsm/libs/meshopt_decoder.module.js';
@@ -57,7 +58,8 @@ async function start(el){
   // ---------- Figuren, je Stadt ein eigener Satz
   const WER={thadeo:['Thadeo',-.62,.5,1.15],mama:['Mama',.62,.1,1.26],bobo:['Bobo',.5,.75,.62]},satz=new Map(),AUS={name:'Mama antwortet',o:{position:new THREE.Vector3(.95,0,.1)},h:1.35,spiel(){}},AUS2={...AUS,name:'Thadeo fragt'};
   function figur(g,datei,zahl){const allein=zahl<2,wer=datei.split('-').pop(),[name,x,z,tempo]=wer==='bobo'&&zahl>2?['Bobo',.04,.95,.62]:WER[wer],o=new THREE.Group(),gr=allein?1.9:1,hoehe=new THREE.Box3().setFromObject(g.scene).max.y*gr;g.scene.scale.multiplyScalar(gr);o.add(g.scene);o.position.set(allein?0:x,0,allein?.4:z);o.visible=false;sz.add(o);const f={o,name,x:o.position.x,tempo:tempo*gr,m:new THREE.AnimationMixer(g.scene),a:{},rede:0,dreh:0,ziel:0,da:0,h:hoehe,gast:wer==='bobo'};
-    g.scene.traverse(q=>{q.frustumCulled=false;if(!q.isMesh)return;const alt=q.material;if(alt.name==='Mund'){f.mund=alt.map.clone();f.mund.needsUpdate=true;q.material=new THREE.MeshLambertMaterial({map:f.mund,transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2})}else{q.material=new THREE.MeshLambertMaterial({map:alt.map});q.material.map.anisotropy=4;q.castShadow=true}});
+    const koepfe=[];g.scene.traverse(q=>{q.frustumCulled=false;if(!q.isMesh)return;const alt=q.material;if(alt.name==='Kopf'){koepfe.push(q);q.castShadow=true}else if(alt.name==='Mund'){f.mund=alt.map.clone();f.mund.needsUpdate=true;q.material=new THREE.MeshLambertMaterial({map:f.mund,transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2})}else{q.material=new THREE.MeshLambertMaterial({map:alt.map});q.material.map.anisotropy=4;q.castShadow=true}});
+    f.k=koepfe.map(q=>kopf(q,g.scene))[0];
     g.animations.forEach(c=>f.a[c.name]=f.m.clipAction(c));f.spiel=(k,einmal)=>{if(f.jetzt===k&&!einmal)return;const n=f.a[k],v=f.a[f.jetzt];n.reset();n.setLoop(THREE.LoopRepeat,einmal||Infinity);n.clampWhenFinished=true;n.play();if(v&&v!==n)n.crossFadeFrom(v,.28,false);f.jetzt=k};f.m.addEventListener('finished',()=>f.spiel(f.rede>0?'Erzaehlen':'Stehen'));f.spiel('Stehen');f.m.update(name==='Mama'?1.3:0);return f}
   const schl=k=>D[(k%n+n)%n].figuren.join('+');
   function lade(k){const s=schl(k);if(!satz.has(s)){const e={s,FI:null};e.w=Promise.all(D[(k%n+n)%n].figuren.map((d,_,L)=>gl.loadAsync(F+d+'.glb').then(g=>figur(g,d,L.length)))).then(L=>e.FI=L).catch(()=>satz.delete(s));satz.set(s,e)}return satz.get(s)}
@@ -87,7 +89,7 @@ async function start(el){
   const mass=()=>{W=lw.clientWidth;H=lw.clientHeight;r.setSize(W,H,false);quer=W/H>.95;kam.aspect=kE.aspect=W/H;kam.fov=quer?32:38;kE.fov=32;kam.updateProjectionMatrix();kE.updateProjectionMatrix();rollen()};
   const rollen=()=>{const b=el.getBoundingClientRect(),q=(el.offsetHeight-innerHeight)*.86;p=Math.min(1,Math.max(0,-b.top/q));el.classList.toggle('da',p>.95);el.style.setProperty('--nebel',Math.max(0,1-Math.abs(p-.56)/.1));el.style.setProperty('--titel1',glatt(.0,.03,p)*(1-glatt(.4,.48,p)));if(p<.9&&sprecher)still()};
   addEventListener('scroll',rollen,{passive:true});addEventListener('resize',mass);mass();
-  let sicht=false,l0=0;new IntersectionObserver(e=>{const s=e[0].isIntersecting;if(s&&!sicht){sicht=true;l0=performance.now();requestAnimationFrame(bild)}sicht=s}).observe(el);
+  let sicht=false,l0=0;new IntersectionObserver(e=>{const s=e.at(-1).isIntersecting;if(s&&!sicht){sicht=true;l0=performance.now();requestAnimationFrame(bild)}sicht=s}).observe(el);
   const REDE=[1,3,4,0,1,5,2,4,1,0,3,1];
   function bild(t){if(!sicht)return;requestAnimationFrame(bild);const dt=Math.min(.05,Math.max(0,(t-l0)/1000));l0=t;T+=dt;zeit.value=ruhig?0:T;
     if(p<.56){const a=glatt(0,.3,p),z=glatt(.3,.56,p),lon=-24+a*36+(ruhig?0:Math.sin(T*.12)*2*(1-z)),lat=26+z*20,d0=quer?25:Math.max(27,21/(W/H)),d=d0-z*(d0-5.9);E.comic.value=glatt(.08,.36,p);kE.position.copy(pos(lon,lat,d));kE.lookAt(0,0,0);kE.setViewOffset(W,H,0,-H*(quer?.13:.06)*(1-z),W,H);E.sonne.copy(pos(lon-40,34,1)).normalize();r.render(szE,kE);return}
@@ -98,7 +100,7 @@ async function start(el){
     welt.rotation.z=phi;sektor.forEach((s,i)=>{let d=((i*W1-phi)%(2*PI)+3*PI)%(2*PI)-PI;s.visible=p<.9||Math.abs(d)<1.15});
     alt=alt.filter(f=>{f.da-=dt*5;f.m.update(ruhig?0:dt);if(f.da>0){f.o.scale.setScalar(Math.max(.001,f.da*fahrt));return true}f.da=0;f.o.visible=false;return false});
     if(gz>0){gz-=dt*1.1;for(let i=0;i<NG;i++){gp[i*3]+=gv[i].x*dt;gp[i*3+1]+=gv[i].y*dt;gp[i*3+2]+=gv[i].z*dt;gv[i].y-=dt*1.3}gg.attributes.position.needsUpdate=true;gm.opacity=Math.max(0,Math.min(1,gz*1.8));glitzer.visible=gz>0}
-    FI.forEach((f,j)=>{f.da=Math.min(1,f.da+dt*(ruhig?99:3.2));{const q=f.da,b=q<1?1+2.4*(q-1)**3+1.4*(q-1)**2:1;f.o.scale.setScalar(Math.max(.001,b*fahrt))}f.dreh+=(f.ziel-f.dreh)*(1-Math.exp(-dt*7));f.o.rotation.y=f.dreh+(f.ziel?0:-f.x*.22);if(f.rede>0){f.rede-=dt;if(f.mund)f.mund.offset.x=REDE[Math.floor(T*8.5)%REDE.length]/8;if(f.rede<=0)f.spiel('Stehen')}else if(f.mund)f.mund.offset.x=(f.jetzt==='Huepfen'||f.jetzt==='Winken'?(f===MA?2:3):0)/8;f.m.update(ruhig?0:dt)});
+    FI.forEach((f,j)=>{f.da=Math.min(1,f.da+dt*(ruhig?99:3.2));{const q=f.da,b=q<1?1+2.4*(q-1)**3+1.4*(q-1)**2:1;f.o.scale.setScalar(Math.max(.001,b*fahrt))}f.dreh+=(f.ziel-f.dreh)*(1-Math.exp(-dt*7));f.o.rotation.y=f.dreh+(f.ziel?0:-f.x*.22);let mund=0;if(f.rede>0){f.rede-=dt;mund=REDE[Math.floor(T*8.5)%REDE.length];if(f.rede<=0)f.spiel('Stehen')}f.k?.mund(mund);f.m.update(ruhig?0:dt)});
     if(huepf>0){huepf-=dt*1.6;const b=sektor[i0].userData,k=1+Math.sin(Math.max(0,huepf)*PI*3)*.06*Math.max(0,huepf);b.bau.scale.set(b.y0/Math.sqrt(k),b.y0*k,b.y0/Math.sqrt(k))}
     // Ohne Zutun spazieren die beiden von allein weiter
     if(p>.97&&!lauf&&!sprecher&&!ruhig){ruhe+=dt;if(ruhe>11)geh(i0+1)}
@@ -106,10 +108,10 @@ async function start(el){
     himmel.forEach(m=>{const d=m.userData,a=d.a+T*d.v;m.position.set(Math.sin(a)*d.h,Math.cos(a)*d.h,d.z);m.rotation.z=-a});
     {const u=(T*.055)%1,x=-19+38*u;flug.visible=u<.98;flug.position.set(x,5.9+Math.sin(u*PI)*1.1-x*x*.004,-7.5);flug.rotation.set(Math.sin(T*.8)*.08,0,-x*.02+.03)}
     vogel.forEach((g,i)=>{const w=T*.32+i*.75,f=Math.sin(T*7+i*2)*.5;g.position.set(Math.cos(w)*5.2,4.3+Math.sin(T*.6+i)*.5+i*.3,-3+Math.sin(w)*2.4);g.rotation.y=-w-PI/2;g.userData[0].rotation.x=-f;g.userData[1].rotation.x=f});
-    const an=glatt(.56,.95,p),q=1-(1-an)**2,sch=quer?0:1,y1=quer?2.05:2.2,d1=quer?9.9:10.4,d0=quer?66:96;kam.position.set(Math.sin((1-q)*.7)*18,y1+(1-q)*13,d1+(d0-d1)*(1-q)**1.6);v3.set(0,(quer?1.72:1.95)-(1-q)*(R*.82),0);kam.lookAt(v3);kam.rotation.z+=(1-q)*.12;sz.fog.near=16+(1-q)*200;sz.fog.far=60+(1-q)*400;r.render(sz,kam);
+    const an=glatt(.56,.95,p),q=1-(1-an)**2,sch=quer?0:1,y1=quer?2.05:2.2,d1=quer?9.9:10.4,d0=quer?66:96;kam.position.set(Math.sin((1-q)*.7)*18,y1+(1-q)*13,d1+(d0-d1)*(1-q)**1.6);v3.set(0,(quer?1.72:1.95)-(1-q)*(R*.82),0);kam.lookAt(v3);kam.rotation.z+=(1-q)*.12;for(const f of FI||[])f.k?.schau(kam,dt);for(const f of alt)f.k?.schau(kam,dt);sz.fog.near=16+(1-q)*200;sz.fog.far=60+(1-q)*400;r.render(sz,kam);
     if(sprecher){const[x,y]=schirm(sprecher.o.position.x,sprecher.h+.12,sprecher.o.position.z),b=bl.offsetWidth,l=Math.min(W-b-12,Math.max(12,x-b/2)),o=Math.max(74,y-bl.offsetHeight-16);bl.style.transform=`translate(${l}px,${o}px)`;bl.style.setProperty('--zeiger',Math.min(b-34,Math.max(18,x-l-10))+'px')}
   }
   el.classList.add('bereit');chips[0].setAttribute('aria-current',true);[1,-1].forEach(lade);el.welt={geh,tippe,get TH(){return TH||BO},get MA(){return MA||FI[1]||FI[0]},get FI(){return FI},satz,r,spring:k=>{i0=k;phi=k*W1;ruhe=0;lade(k)}};
 }
 const el=document.querySelector('.kinderwelt');
-if(el){const los=()=>start(el).catch(f=>{console.warn('Kinderwelt nicht verfuegbar',f);el.classList.add('ohne3d')});new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();los()}},{rootMargin:'90% 0px'}).observe(el)}
+if(el){const los=()=>start(el).catch(f=>{console.warn('Kinderwelt nicht verfuegbar',f);el.classList.add('ohne3d')});new IntersectionObserver((e,o)=>{if(e.some(q=>q.isIntersecting)){o.disconnect();los()}},{rootMargin:'90% 0px'}).observe(el)}

@@ -29,7 +29,7 @@ async function start(){
       o=mix(o,vec3(1.),smoothstep(-.011,-.0095,rx)*step(br,.999));gl_FragColor=vec4(o,1.);}`})));
   let W,H,hoch,rand=1;const mass=()=>{W=lw.clientWidth;H=lw.clientHeight;hoch=innerWidth<=860;r.setSize(W,H,false);rand=hoch?1:Math.min(1,(S[0].offsetLeft-26)/W)};mass();addEventListener('resize',mass);
   let ziel=0,p=0,jetzt=-1,sicht=true,mx=0,my=0,ax=0,ay=0,T=0,l0=performance.now();const lies=()=>{const q=el.getBoundingClientRect();ziel=kl(-q.top/(q.height-innerHeight))*(N-1)};addEventListener('scroll',lies,{passive:true});lies();p=ziel;
-  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});new IntersectionObserver(e=>{sicht=e[0].isIntersecting;sicht&&requestAnimationFrame(bild)}).observe(el);
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});new IntersectionObserver(e=>{sicht=e.at(-1).isIntersecting;sicht&&requestAnimationFrame(bild)}).observe(el);
   const setze=(k,z,zoom)=>{U['b'+k].value=z.b;U['t'+k].value=z.t;const a=W/H*rand;let vx=a>z.a?1:a/z.a,vy=a>z.a?z.a/a:1;vx/=zoom;vy/=zoom;U['s'+k].value.set(vx,vy);const mxr=ax*.022+Math.sin(T*.35)*.004,myr=ay*.016;U['m'+k].value.set(kl(z.m[0]+mxr,vx/2,1-vx/2),kl(1-z.m[1]-myr,vy/2,1-vy/2))};
   function bild(t){if(!sicht)return;requestAnimationFrame(bild);const dt=kl((t-l0)/1000,0,.05);l0=t;if(!ruhig)T+=dt;p+=(ziel-p)*(ruhig?1:1-Math.exp(-dt*6));ax+=(mx-ax)*Math.min(1,dt*3);ay+=(my-ay)*Math.min(1,dt*3);
     const n=Math.round(p);if(n!==jetzt){jetzt=n;S.forEach((x,i)=>{x.classList.toggle('an',i===n);x.inert=i!==n})}

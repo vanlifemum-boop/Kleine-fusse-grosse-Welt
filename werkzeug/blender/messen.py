@@ -7,10 +7,10 @@ g1=lambda v,s:nd.gaussian_filter1d(np.asarray(v,float),s)
 def laeufe(z,mind=6):
     d=np.diff(np.r_[0,z.astype(int),0]);return [(a,b-1) for a,b in zip(np.flatnonzero(d==1),np.flatnonzero(d==-1)) if b-a>=mind]
 def messen(ort,wer,wurzel):
-    E,_=figuren(f'{wurzel}/assets/animation/orte/{ORDNER.get(ort,ort)}/avatar-modellblatt.webp');L=PERSONEN[ort];i=[p['wer'] for p in L].index(wer);p=L[i];(bv,mv,fv),_,(bs,ms,fs)=E[i];tv,ts=mv.copy(),ms.copy();mv=nd.binary_fill_holes(mv) if wer!='bobo' else mv
+    E,_=figuren(f'{wurzel}/assets/animation/orte/{ORDNER.get(ort,ort)}/avatar-modellblatt.webp');L=PERSONEN[ort];i=[p['wer'] for p in L].index(wer);p=L[i];(bv,mv,fv),(bh,mh,_f),(bs,ms,fs)=E[i];tv,ts=mv.copy(),ms.copy();mv=nd.binary_fill_holes(mv) if wer!='bobo' else mv
     rk=p.get('rueck')
     if p.get('links'):
-        bs=bs[:,::-1].copy();ms=ms[:,::-1].copy();ts=ts[:,::-1].copy()
+        bs=bs[:,::-1].copy();ms=ms[:,::-1].copy();ts=ts[:,::-1].copy();bh=bh[:,::-1].copy();mh=mh[:,::-1].copy();hx=p['halb'];p=dict(p,halb=(bh.shape[1]-hx[0],hx[1],hx[2],-hx[3]))
         if rk: rk=(rk[0],rk[1],ms.shape[1]-rk[2])
     for im,q in((bv,tv),(bs,ts)): # Himmel zwischen den Haaren und Schatten unter den Schuhen nicht als Farbe verwenden
         c=im.astype(int);w=(np.abs(c-np.median(im[~q],0)).sum(-1)<110)&(c[...,0]-c[...,2]>45);w[(p['kinn']+130 if p['wer']=='mama' else 0):]=0;s=(c[...,0]-c[...,2]>75)&(c[...,0]>140);s[:795]=0;q&=~nd.binary_dilation(w|s,iterations=2);g=mv if im is bv else ms;k=g&~s;l,n=nd.label(nd.binary_opening(k,iterations=2));z=nd.sum(k,l,range(1,n+1));g[790:]&=np.isin(l,[j+1 for j,v in enumerate(z) if v>1500])[790:]
@@ -37,6 +37,14 @@ def messen(ort,wer,wurzel):
             w*=np.sqrt(max(.03,1-(max(0,z-kinn+14)/25)**2));a,b=(a+b)/2-w,(a+b)/2+w
         else: w0=(b-a)/2
         kh[z]=max((b-a)/2-2,2);kx[z]=(a+b)/2-cx;v=y1n if (p['mund'] and p['mund'][1]-58<z) else y1;t=max(0,z-kinn+14)/25;ky[z]=(y0[z]+2+t*t*26*(not bobo),v[z]-2-t*t*24*(not bobo))
+    kopfbild=None
+    if not bobo: # Kopf traegt die Zeichnungen selbst: Huelle so gross, dass vorn, halb und Seite hineinpassen
+        zk=np.array(list(K));A=np.array([(kh[z] if z<kinn-30 else 0) for z in zk],float);A[zk>=kinn-30]=[max(4,min((R[z][-1][1]-R[z][0][0])/2 if R[z] else 4,w0)) for z in zk[zk>=kinn-30]]
+        xm=np.array([kx[z] for z in zk]);a0=y0[zk];a1=np.minimum(y1[zk],np.max(y1[OBEN:kinn-12])+2);th=np.radians(42);yk=0
+        B_=(a1-a0)/2;ym_=(a0+a1)/2;q=2.3/1.3;st=((A*np.cos(th))**q+(B_*np.sin(th))**q)**(1/q);gm=xm*np.cos(th)+ym_*np.sin(th);lh=np.array([np.flatnonzero(mh[max(z,OBEN+2)])[[0,-1]] for z in zk],float);ok=zk<kinn-32
+        cq=float(np.median(((lh[:,0]+lh[:,1])/2-gm)[ok]));fehl=np.maximum(np.abs((lh[:,0]+lh[:,1])/2-cq-gm)+(lh[:,1]-lh[:,0])/2-st,0);fehl[~ok]=fehl[ok][-1];fehl=g1(nd.maximum_filter1d(fehl,3),1);A=g1(nd.maximum_filter1d(A,3),.8)+fehl*.9+14;B_=g1(nd.maximum_filter1d(B_,3),.8)+fehl*.9+14
+        kh={int(z):float(v) for z,v in zip(zk,A)};kx={int(z):float(v) for z,v in zip(zk,g1(xm,1))};ky={int(z):(float(m-b),float(m+b)) for z,m,b in zip(zk,g1(ym_,1),B_)};kh[OBEN-7]=kh[OBEN]*.8;kx[OBEN-7]=kx[OBEN];ky[OBEN-7]=ky[OBEN]
+        kopfbild=dict(z0=OBEN-8,z1=kinn+9,vorn=(bv,mv if wer!='mama' else tv,cx),halb=(bh,mh,cq),seite=(bs,ts),mund=p['mund'],mundh=p['halb'],einseitig=int(ort=='salzburg'),huelle=float(max(A.max(),B_.max())))
     # ---- Rumpf: so breit wie zwischen den Armen, darueber die Schultern
     uh={};ux={};uy={};zu=min(zb+10,SOHLE-120);vor=rk[2] if rk else None
     for z in range(kinn+4,zu+1,6):
@@ -72,16 +80,16 @@ def messen(ort,wer,wurzel):
     # ---- Gemeinsames Blatt
     wsd=bs.shape[1];hin=cv2.GaussianBlur(cv2.inpaint(bv,np.uint8(~nd.binary_erosion(mv,iterations=5))*255,3,cv2.INPAINT_TELEA),(0,0),16);bl=np.concatenate([bv,bs,hin[:,::-1]],1);mm=np.concatenate([tv,ts,tv[:,::-1]],1);cyl=np.mean([my(z) for z in range(kinn+40,zb)]);tw=lambda d:{z:(v[0]+wv,v[1]+wv) for z,v in d.items()}
     nase=None
-    if p['mund']:
+    if p['mund'] and not kopfbild:
         mz=p['mund'][1];zn=mz-44+int(np.argmax(g1(y1,1.5)[mz-44:mz-5]));nase=(p['mund'][0]-cx,zn,y1n[zn]+wv-6,11,12,max(8,y1[zn]-y1n[zn]+4))
     kk=np.array([ky[z] for z in K if (OBEN+60<z<kinn-10)]).mean(0)+wv
     bm=lambda z:(y0[z]+y1[z])/2+wv;M=dict(hoehe=p.get('hoehe') or (1.66 if mama else float(np.clip(1.66*next((E[k][0][2] for k,q in enumerate(L) if q['wer']=='mama'),fv*.73)/fv,1.12,1.3))),cx=cx,cy=cyl+wv,cb=wv+wsd+(wv-1-cx),sohle=SOHLE,oben=OBEN,kopf=dict(hw=kh,xc=kx,y=tw(ky),p=2.3),nase=nase,ohren=[],hals=dict(hw={kinn-26:max(16,min(kh[max(kh)]*.7,40)),kinn+44:max(18,min(ws*.5,44))},y={kinn-26:(kk[0]*.55+kk[1]*.45-34,kk[0]*.45+kk[1]*.55+6),kinn+44:(cyl+wv-30,cyl+wv+26)},p=2),rumpf=dict(hw=uh,xc=ux,y=tw(uy),p=2.45),beine=dict(z=(zb-34,SOHLE-1),lr=lr,mitte={z:bm(z) for z in range(zb-40,SOHLE,8)},tiefe={z:max((y1[z]-y0[z])/2-2,8) for z in range(zb-40,SOHLE,8)}),arm=arm,
         gelenk=dict(schulter=(cx-ro[int(max(zs,zp-r0*2.3))],max(zs,zp-r0*2.3)),ellbogen=arm[2][:2],hand=arm[5][:2],huefte=(cx-ws*.48,schritt-(34 if not bobo else 60)),knie=(float(np.mean(lr[int((schritt+SOHLE)/2)][:2])),int((schritt+SOHLE)/2)-8),knoechel=(float(np.mean(lr[785][:2])),788),fuss=(float(np.mean(lr[825][:2])),828)),
-        hals_z=kinn+8,brust_z=kinn+(92 if not bobo else 80),taille_z=schritt-(100 if not bobo else 130),koerper_y=(kk[0]+.6*(kk[1]-kk[0]),kk[0]+.75*(kk[1]-kk[0])),hinten_y=(-2e4,-1e4),saum=zb,mund=p['mund'],wer=wer,achsel=zp,hemd=p.get('hemd'),muster=p.get('muster'),haar_bis=p.get('haar_bis',0),vor=rk[2]+wv if rk else None,rk=rk,ws=ws,kinn=kinn,y0=g1(y0,1.2)+wv,y1=g1(y1,1.2)+wv,lr=lr,weit=(mv.shape[1]/2+20,(y1.max()-y0.min())/2+45))
+        hals_z=kinn+8,brust_z=kinn+(92 if not bobo else 80),taille_z=schritt-(100 if not bobo else 130),koerper_y=(kk[0]+.6*(kk[1]-kk[0]),kk[0]+.75*(kk[1]-kk[0])),hinten_y=(-2e4,-1e4),saum=zb,mund=p['mund'],wer=wer,rand=np.array([(rum(z) or (cx-ws,cx+ws)) for z in range(HZ)],float),kopfbild=kopfbild,wv=wv,achsel=zp,hemd=p.get('hemd'),muster=p.get('muster'),haar_bis=p.get('haar_bis',0),vor=rk[2]+wv if rk else None,rk=rk,ws=ws,kinn=kinn,y0=g1(y0,1.2)+wv,y1=g1(y1,1.2)+wv,lr=lr,weit=(mv.shape[1]/2+20,(y1.max()-y0.min())/2+45))
     if rk:
         z0,z1,_=rk;M['rueck']=dict(hw={z:ws*.72*np.sqrt(max(.05,1-((z-(z0+z1)/2)/((z1-z0)/2+4))**4)) for z in range(z0,z1+1,6)},y={z:(y0[z]+2+wv,max(vor,y0[z]+12)+18+wv) for z in range(z0,z1+1,6)},p=3)
     if p.get('haar_bis') : # lange Haare neben und hinter dem Hals
-        kz=np.arange(kinn-70,kinn+72,6);hh=[]
+        kz=np.arange(kinn-14,kinn+72,6);hh=[]
         for z in kz: r=R[z];a,b=(r[0][0],r[-1][1]) if z<kinn+10 else (rum(z) or (cx-50,cx+50));hh.append(((b-a)/2-2,(a+b)/2-cx))
         h=np.array(hh);h[:,0]=np.minimum(h[:,0],ws*1.08);e=np.sqrt(np.clip(1-((kz-kinn-1)/74)**4,.05,1));M['maehne']=dict(hw=dict(zip(kz,h[:,0]*(.6+.4*e))),xc=dict(zip(kz,g1(h[:,1],2))),y={int(z):(y0[z]+2+wv,y0[z]+2+wv+(70*q)) for z,q in zip(kz,e)},p=2.3)
     if bobo: # der Teddy ist rundlich: Kopf, Ohren und Arme von Hand gesetzt

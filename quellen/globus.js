@@ -26,7 +26,7 @@ async function start(el){
   lw.addEventListener('pointerup',los);lw.addEventListener('pointercancel',los);
   el.querySelectorAll('[data-zoom]').forEach(b=>b.addEventListener('click',()=>{zd=Math.min(19,Math.max(NAH,R+(zd-R)*(b.dataset.zoom==='+'?.62:1.6)))}));
   let W=0,H=0;const mass=()=>{W=lw.clientWidth;H=lw.clientHeight;r.setSize(W,H,false);kam.aspect=W/H;if(innerWidth>860)kam.setViewOffset(W,H,-W*.14,-H*.05,W,H);else kam.setViewOffset(W,H,0,-H*.125,W,H);kam.updateProjectionMatrix()};mass();addEventListener('resize',mass);
-  new IntersectionObserver(e=>{sicht=e[0].isIntersecting;sicht&&requestAnimationFrame(bild)}).observe(el);
+  new IntersectionObserver(e=>{sicht=e.at(-1).isIntersecting;sicht&&requestAnimationFrame(bild)}).observe(el);
   // Wohin das Foto neben seinem Ort rueckt, damit sich nichts ueberdeckt
   const ORT={sylt:[-78,-52],hamburg:[-112,22],danzig:[70,-26],paris:[-84,14],salzburg:[88,-26],venedig:[112,16],florenz:[128,82],genua:[-98,44],pisa:[-66,112],rom:[28,108]};
   const sch=el.querySelector('.globus-schilder');ziele.forEach(z=>{z.s=document.createElement('span');const[ox,oy]=ORT[z.id]||[0,-50];z.ox=ox;z.oy=oy;z.g=document.createElement('i');z.u=document.createElement('u');z.i=new Image(58,58);z.i.alt='';z.i.src=z.k.dataset.bild;z.b=document.createElement('b');z.b.textContent=z.k.dataset.name;z.g.append(z.i,z.b);z.s.append(z.u,z.g);sch.append(z.s)});
