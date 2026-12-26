@@ -88,7 +88,7 @@
     {
       "file": "hamburg-am-hafen.jpg",
       "place": "Hamburg",
-      "alt": "Thadeo schaut auf die Schiffe im Hamburger Hafen",
+      "alt": "Thadeo am Wasser in Danzig, gegenüber das Museumsschiff Sołdek",
       "width": 900,
       "height": 1200
     },
@@ -153,6 +153,48 @@
       "place": "Salzburg",
       "alt": "Ein gemeinsamer Moment während unserer Winterreise",
       "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "genua-bustour-bobo-angeschnallt.jpg",
+      "place": "Genua",
+      "alt": "Thadeo im offenen Doppeldeckerbus, Bobo ist angeschnallt",
+      "width": 674,
+      "height": 1200
+    },
+    {
+      "file": "moviepark-rasenauto.jpg",
+      "place": "Movie Park Germany",
+      "alt": "Thadeo staunt über ein Auto mit Kunstrasen-Fell",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "herbstreise-see-thadeo.jpg",
+      "place": "Camping Kitowscy, Kaschubei",
+      "alt": "Thadeo sitzt mit Kürbis auf der Holzbank am See",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "herbstreise-see-kuerbisbank.jpg",
+      "place": "Camping Kitowscy, Kaschubei",
+      "alt": "Ein geschnitzter Kürbis auf der Holzbank im Herbstlaub",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "schmalspurbahn-thadeo-lok.jpg",
+      "place": "Hajnówka",
+      "alt": "Thadeo neben der blauen Diesellok und den Holzwaggons",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "riviera-eis-am-strand.jpg",
+      "place": "Ligurische Küste",
+      "alt": "Eis am Strand: Thadeo und Mama an der Riviera westlich von Genua",
+      "width": 900,
       "height": 1200
     }
   ]

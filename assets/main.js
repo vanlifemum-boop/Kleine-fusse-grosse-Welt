@@ -9,4 +9,5 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){zu();n.clas
 window.bookingLink=function(ort){var a=(window.PARTNER||{}).booking;return'https://www.booking.com/searchresults.de.html?ss='+encodeURIComponent(ort)+(a?'&aid='+encodeURIComponent(a):'')};
 window.bookingAn=function(w){w.querySelectorAll('[data-booking]').forEach(function(a){a.href=bookingLink(a.dataset.booking);if((window.PARTNER||{}).booking&&!/\*/.test(a.textContent)){a.textContent+=' *';a.rel='sponsored nofollow noopener';a.title='Werbung'}})};
 bookingAn(document);
+var f=document.querySelector('.film'),h=document.querySelector('.kopf');if(f){var kopf=function(){h.classList.toggle('hell',f.getBoundingClientRect().bottom<80)};addEventListener('scroll',kopf,{passive:true});kopf()}
 })();

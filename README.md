@@ -14,10 +14,13 @@ Familienreisen, Reiseplaner und Vorlesegeschichten mit Thadeo, Mama und Bobo. St
 
 Danach `python3 werkzeug/bauen.py` ausführen. Das erzeugt alle HTML-Seiten neu, deshalb die HTML-Dateien im Hauptordner nicht von Hand ändern.
 
-## 3D-Welt
+## Gestaltung
 
-- `quellen/welt.js` (Startseite) und `quellen/globus.js` (Weltkarte), gebündelt mit esbuild und three.js nach `assets/`.
-- `blender/` enthält alle Modelle als Python-Skripte für Blender 5: `welt.py` (Planet, Globus-Symbole), `dioramen.py` (Bilder, Ausmalbilder), `globus_textur.py` (Landkarten aus Natural Earth).
+- Nachtblau, Weiß, Messing. Titel in Bodoni Moda, Bedienung in Hanken Grotesk, Lesetexte in Literata.
+- Bilder von Mama und Thadeo sind immer echte Fotos (`assets/reisefotos`). Orte ohne eigenes Foto bekommen eine Landkarte (`assets/bilder/karte-*.webp`), nie ein erfundenes Bild.
+- Buchdeckel: Leinenfarbe (`farbe` in `daten.py`) plus goldene Linienzeichnung (`werkzeug/embleme.py`).
+- `quellen/film.js` (Startseite), `quellen/globus.js` (Weltkarte) und `quellen/erde.js` (gemeinsame Erde) werden mit esbuild und three.js nach `assets/` gebündelt.
+- `blender/erde_textur.py` erzeugt Erde und Landkarten (NASA Blue Marble, Natural Earth), `tuer_ebenen.py` die Ebenen des Titelbilds, `dioramen.py` die Ausmalbilder.
 
 ## Besucherzähler
 

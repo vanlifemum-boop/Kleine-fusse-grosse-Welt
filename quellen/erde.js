@@ -1,0 +1,30 @@
+// Realistische Erde: Tag, Nachtlichter, Atmosphaere. Texturen: NASA Blue Marble / Black Marble (gemeinfrei), Kuesten Natural Earth.
+import * as THREE from 'three';
+export const R=5;
+export const pos=(lon,lat,r=R)=>{const p=(90-lat)*Math.PI/180,t=(lon+180)*Math.PI/180;return new THREE.Vector3(-r*Math.sin(p)*Math.cos(t),r*Math.cos(p),r*Math.sin(p)*Math.sin(t))};
+export async function erde(r,pfad='assets/erde/'){
+  const tl=new THREE.TextureLoader(),[tag,nacht,eu]=await Promise.all(['erde-tag.webp','erde-nacht.webp','erde-europa.webp'].map(n=>tl.loadAsync(pfad+n)));
+  for(const t of[tag,nacht,eu]){t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=r.capabilities.getMaxAnisotropy()}
+  const g=new THREE.Group(),sonne=new THREE.Vector3(0,0,1);
+  const m=new THREE.ShaderMaterial({uniforms:{tag:{value:tag},nacht:{value:nacht},eu:{value:eu},sonne:{value:sonne}},
+    vertexShader:'varying vec2 u;varying vec3 n,w;void main(){u=uv;n=normalize(mat3(modelMatrix)*normal);vec4 p=modelMatrix*vec4(position,1.);w=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}',
+    fragmentShader:`varying vec2 u;varying vec3 n,w;uniform sampler2D tag,nacht,eu;uniform vec3 sonne;
+      void main(){vec3 N=normalize(n),V=normalize(cameraPosition-w);vec3 c=texture2D(tag,u).rgb;vec2 q=vec2((u.x*360.-180.+16.)/48.,(u.y*180.-90.-32.)/30.);vec4 e=texture2D(eu,clamp(q,0.,1.));float in_=step(0.,q.x)*step(q.x,1.)*step(0.,q.y)*step(q.y,1.);c=mix(c,e.rgb,e.a*in_);
+      float d=dot(N,sonne),hell=smoothstep(-.14,.3,d),f=1.-max(dot(N,V),0.);
+      float meer=smoothstep(.0,.09,c.b-c.r);vec3 o=c*(hell*(.32+1.5*max(d,0.)));o+=vec3(1.,.9,.72)*meer*pow(max(dot(reflect(-sonne,N),V),0.),26.)*.32*hell;
+      vec3 l=texture2D(nacht,u).rgb;l*=smoothstep(.006,.05,l.r)*smoothstep(-.012,.008,l.r-l.b)*1.5;o+=pow(max(l-vec3(.012),0.),vec3(.92))*vec3(2.3,1.75,1.1)*(1.-hell);o+=c*vec3(.02,.04,.08)*(1.-hell);
+      o=mix(o,vec3(.22,.5,.95)*(.12+hell),pow(f,3.2)*.62);gl_FragColor=vec4(o,1.);
+      #include <tonemapping_fragment>
+      #include <colorspace_fragment>
+      }`});
+  g.add(new THREE.Mesh(new THREE.SphereGeometry(R,192,128),m));
+  g.add(new THREE.Mesh(new THREE.SphereGeometry(R*1.045,96,64),new THREE.ShaderMaterial({uniforms:{sonne:{value:sonne}},transparent:true,side:THREE.BackSide,depthWrite:false,blending:THREE.AdditiveBlending,
+    vertexShader:'varying vec3 n,w;void main(){n=normalize(mat3(modelMatrix)*normal);vec4 p=modelMatrix*vec4(position,1.);w=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}',
+    fragmentShader:'varying vec3 n,w;uniform vec3 sonne;void main(){vec3 N=normalize(n),V=normalize(cameraPosition-w);float i=clamp(-dot(N,V)*3.1,0.,1.);i=i*i*i;float d=smoothstep(-.35,.45,dot(N,sonne));gl_FragColor=vec4(vec3(.22,.52,1.)*i*(.12+d),i);}'})));
+  const a=new Float32Array(5400),z=i=>{const x=Math.sin(i*127.1)*43758.5453;return x-Math.floor(x)};for(let i=0;i<1800;i++){const t=z(i+1)*6.2832,h=z(i+3000)*2-1,s=Math.sqrt(1-h*h);a.set([s*Math.cos(t)*70,h*70,s*Math.sin(t)*70],i*3)}
+  const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.BufferAttribute(a,3));g.add(new THREE.Points(sg,new THREE.PointsMaterial({color:'#cfe0f2',size:1.3,sizeAttenuation:false,transparent:true,opacity:.75})));
+  return{g,sonne};
+}
+// Goldener Bogen zwischen zwei Orten, der sich zeichnen laesst
+export function bogen(a,b,hoch=1){const A=pos(...a,1),B=pos(...b,1),w=Math.max(.001,A.angleTo(B)),p=[];for(let i=0;i<=40;i++){const t=i/40;p.push(A.clone().multiplyScalar(Math.sin((1-t)*w)).add(B.clone().multiplyScalar(Math.sin(t*w))).divideScalar(Math.sin(w)).multiplyScalar(R+.008+Math.sin(Math.PI*t)*w*.55*hoch))}
+  const c=new THREE.CatmullRomCurve3(p),m=new THREE.Mesh(new THREE.TubeGeometry(c,90,.0055,6),new THREE.MeshBasicMaterial({color:'#f0cf85',transparent:true}));m.userData={c,n:m.geometry.index.count};return m}
