@@ -1,168 +1,32 @@
-<!-- =====================================================================
-     Kleine Füße, große Welt — Ausmalbilder
-     Statische Seite ohne Backend.
-     ===================================================================== -->
+<!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ausmalbilder — Kleine Füße, große Welt</title>
-  <meta name="description" content="Kostenlose Ausmalbilder mit Thadeo zum Ausdrucken: Camper, Zug, Flugzeug und Strand. Download gegen E-Mail-Adresse mit Double-Opt-In." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ausmalbilder zum Ausdrucken | Kleine Füße, große Welt</title>
+<meta name="description" content="Sechs kostenlose Ausmalbilder aus Thadeos Welt als PDF: Piratenschiff, Aquarium, schiefer Turm, Insel, Camper und Zug.">
+<meta name="theme-color" content="#8fd3f2">
+<meta property="og:title" content="Ausmalbilder zum Ausdrucken | Kleine Füße, große Welt"><meta property="og:description" content="Sechs kostenlose Ausmalbilder aus Thadeos Welt als PDF: Piratenschiff, Aquarium, schiefer Turm, Insel, Camper und Zug."><meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/schrift/bagel-fat-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+<body class="">
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="kopf"><div class="kopf-in">
+<a class="marke" href="index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="17" fill="#1d7fae"/><path d="M9 24c4-6 9-3 13-6s3-7 6-7.500c8 1.500 13 8 13 15.500-4 3-7-1-11 1s-3 7-8 7-9-4-13-10z" fill="#ffc93c"/><path d="M14 13h20l-2.500-1.500V7q-7.500-4-15 0v4.500z" fill="#f3dca4"/><path d="M16.500 11.500v-2h15v2z" fill="#e2573f"/></svg><span>Kleine Füße,<br>große Welt</span></a>
+<button class="menue-knopf" aria-expanded="false" aria-controls="menue"><span></span>Menü</button>
+<nav id="menue" aria-label="Hauptmenü"><ul><li><a href="reiseplaner.html">Reiseplaner</a></li><li><a href="ziele.html">Reiseziele</a></li><li><a href="buecherregal.html">Geschichten</a></li><li><a href="weltkarte.html">Weltkarte</a></li><li><a href="ausmalbilder.html" aria-current=page>Ausmalen</a></li><li class="mehr"><button aria-expanded="false" aria-controls="mehr">Mehr</button><ul id="mehr"><li><a href="reisen.html">Traumreisen</a></li><li><a href="reisearten.html">Unterwegs mit …</a></li><li><a href="ratgeber.html">Ratgeber</a></li><li><a href="videos.html">Videos</a></li><li><a href="shop.html">Shop</a></li><li><a href="ueber-uns.html">Über uns</a></li></ul></li></ul></nav>
+</div></header>
+<main id="main">
 
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Kleine Füße, große Welt – zur Startseite">
-        <svg class="brand__logo" viewBox="0 0 64 64" role="img" aria-hidden="true" focusable="false">
-          <circle cx="32" cy="32" r="30" fill="#1f6f9e"/>
-          <path d="M14 24c6-3 12 1 18-1s10-4 16-1c-1 6-4 10-9 13-4 2-9 2-13 1-6-1-11-6-12-11z" fill="#a9d8ee"/>
-          <path d="M20 44c5 2 9 0 14 1s8 3 12 1c-3 5-9 8-15 8-8 0-13-4-11-11z" fill="#a9d8ee"/>
-          <g fill="#f6ecdd">
-            <ellipse cx="27" cy="30" rx="3.4" ry="4.8"/>
-            <circle cx="24.4" cy="24.8" r="1.1"/><circle cx="27" cy="24" r="1.2"/><circle cx="29.6" cy="24.8" r="1.1"/>
-            <ellipse cx="37" cy="38" rx="3.4" ry="4.8"/>
-            <circle cx="34.4" cy="32.8" r="1.1"/><circle cx="37" cy="32" r="1.2"/><circle cx="39.6" cy="32.8" r="1.1"/>
-          </g>
-        </svg>
-        <span>Kleine Füße, große Welt<small>Die Welt mit Kleinkindaugen sehen</small></span>
-      </a>
-      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-links">☰</button>
-      <nav aria-label="Hauptnavigation">
-        <ul class="nav__links" id="nav-links">
-          <li><a href="index.html">Start</a></li>
-          <li><a href="reisen.html">Reisen</a></li>
-          <li><a href="reisearten.html">Reisearten</a></li>
-          <li><a href="ratgeber.html">Ratgeber</a></li>
-          <li><a href="weltkarte.html">Weltkarte</a></li>
-          <li><a href="ausmalbilder.html" aria-current="page">Ausmalbilder</a></li>
-          <li><a href="videos.html">Videos</a></li>
-          <li><a href="buecherregal.html">Bücher</a></li>
-          <li><a href="shop.html">Shop</a></li>
-          <li><a href="ueber-uns.html">Über uns</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="section section--sand">
-      <div class="container">
-        <span class="eyebrow">Zum Ausdrucken</span>
-        <h1>Ausmalbilder</h1>
-        <p class="lead">Vier liebevolle Comic-Motive zum Ausmalen — perfekt für den Regentag oder
-        die lange Autofahrt. Gib deine E-Mail an und wir schicken dir die PDFs.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="grid grid--4">
-          <article class="card reveal">
-            <div class="ph" role="img" aria-label="Comic-Umriss: Thadeo winkt aus dem Camperfenster"><span>[Comic-Umriss: Thadeo winkt aus dem Camperfenster]</span></div>
-            <div class="card__body">
-              <h3 class="card__title">Thadeo im Camper</h3>
-              <p class="card__text">DIN-A4-Umrisszeichnung zum Ausdrucken und Ausmalen.</p>
-              <div class="card__foot"><a class="btn btn--primary" href="#download">Kostenlos laden →</a></div>
-            </div>
-          </article>
-          <article class="card reveal">
-            <div class="ph" role="img" aria-label="Comic-Umriss: fröhlicher Zug fährt durch eine Berglandschaft"><span>[Comic-Umriss: fröhlicher Zug fährt durch eine Berglandschaft]</span></div>
-            <div class="card__body">
-              <h3 class="card__title">Zug durch die Berge</h3>
-              <p class="card__text">DIN-A4-Umrisszeichnung zum Ausdrucken und Ausmalen.</p>
-              <div class="card__foot"><a class="btn btn--primary" href="#download">Kostenlos laden →</a></div>
-            </div>
-          </article>
-          <article class="card reveal">
-            <div class="ph" role="img" aria-label="Comic-Umriss: Flugzeug mit lachender Sonne und Wolken"><span>[Comic-Umriss: Flugzeug mit lachender Sonne und Wolken]</span></div>
-            <div class="card__body">
-              <h3 class="card__title">Flugzeug über Wolken</h3>
-              <p class="card__text">DIN-A4-Umrisszeichnung zum Ausdrucken und Ausmalen.</p>
-              <div class="card__foot"><a class="btn btn--primary" href="#download">Kostenlos laden →</a></div>
-            </div>
-          </article>
-          <article class="card reveal">
-            <div class="ph" role="img" aria-label="Comic-Umriss: Eimer, Schaufel und Sandburg am Strand"><span>[Comic-Umriss: Eimer, Schaufel und Sandburg am Strand]</span></div>
-            <div class="card__body">
-              <h3 class="card__title">Sandburg am Meer</h3>
-              <p class="card__text">DIN-A4-Umrisszeichnung zum Ausdrucken und Ausmalen.</p>
-              <div class="card__foot"><a class="btn btn--primary" href="#download">Kostenlos laden →</a></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <hr class="divider" />
-
-    <section class="section" id="download">
-      <div class="container" style="max-width:620px">
-        <div class="form-card reveal">
-          <h2>Ausmalbilder herunterladen</h2>
-          <p>Trag deine E-Mail-Adresse ein — wir senden dir die Ausmalbilder als PDF zu.</p>
-          <form data-fake novalidate>
-            <label for="dl-name">Name (optional)</label>
-            <input type="text" id="dl-name" name="name" placeholder="Dein Name" autocomplete="name" />
-            <label for="dl-mail">E-Mail-Adresse *</label>
-            <input type="email" id="dl-mail" name="email" placeholder="du@beispiel.de" autocomplete="email" required />
-            <button class="btn btn--primary" type="submit">PDFs anfordern</button>
-            <p class="form-hint" style="color:var(--text-soft)">
-              Double-Opt-In: Nach dem Absenden erhältst du eine Bestätigungs-Mail. Erst nach dem
-              Klick auf den Link darin bekommst du die Ausmalbilder und wirst (falls gewünscht)
-              zum Newsletter angemeldet. Details in der <a href="datenschutz.html">Datenschutzerklärung</a>.
-            </p>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4>Kleine Füße, große Welt</h4>
-          <p>Warmherzige Traumreisen für Familien mit den Allerkleinsten. Reisen mit Kleinkind ist machbar und schön.</p>
-          <div class="social">
-            <a href="#" aria-label="Instagram" title="Instagram">📷</a>
-            <a href="#" aria-label="YouTube" title="YouTube">▶️</a>
-            <a href="#" aria-label="Pinterest" title="Pinterest">📌</a>
-          </div>
-        </div>
-        <div>
-          <h4>Entdecken</h4>
-          <ul class="footer-links">
-            <li><a href="reisen.html">Reise-Archiv</a></li>
-            <li><a href="reisearten.html">Reisearten</a></li>
-            <li><a href="ratgeber.html">Ratgeber</a></li>
-            <li><a href="weltkarte.html">Weltkarte</a></li>
-            <li><a href="buecherregal.html">Thadeos Bücherregal</a></li>
-            <li><a href="shop.html">Shop</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Rechtliches</h4>
-          <ul class="footer-links">
-            <li><a href="impressum.html">Impressum</a></li>
-            <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
-            <li><a href="ueber-uns.html">Über uns</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-legal">
-        <span>© <span id="year">2026</span> Kleine Füße, große Welt</span>
-        <span>*Affiliate-Link / Werbung</span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/main.js"></script>
+<section class="titel-himmel schmal"><div class="container mitte"><h1>Stifte raus!</h1><p class="lead">Sechs Bilder aus Thadeos Welt. Einfach herunterladen, ausdrucken und losmalen, ganz ohne Anmeldung.</p></div></section><section class="section oben-weg"><div class="container malgitter"><article><a class="blatt" href="assets/malen/hafen.pdf" download><img src="assets/malen/hafen.webp" alt="Ausmalbild: Das Piratenschiff im Hafen" loading="lazy"></a><h2>Das Piratenschiff im Hafen</h2><p class="knoepfe"><a class="btn btn--primary" href="assets/malen/hafen.pdf" download>PDF herunterladen</a><a href="buch-genua-piratenschiff.html">Mehr dazu</a></p></article><article><a class="blatt" href="assets/malen/aquarium.pdf" download><img src="assets/malen/aquarium.webp" alt="Ausmalbild: Im Aquarium von Genua" loading="lazy"></a><h2>Im Aquarium von Genua</h2><p class="knoepfe"><a class="btn btn--primary" href="assets/malen/aquarium.pdf" download>PDF herunterladen</a><a href="buch-genua-aquarium.html">Mehr dazu</a></p></article><article><a class="blatt" href="assets/malen/pisa.pdf" download><img src="assets/malen/pisa.webp" alt="Ausmalbild: Der schiefe Turm von Pisa" loading="lazy"></a><h2>Der schiefe Turm von Pisa</h2><p class="knoepfe"><a class="btn btn--primary" href="assets/malen/pisa.pdf" download>PDF herunterladen</a><a href="buch-pisa.html">Mehr dazu</a></p></article><article><a class="blatt" href="assets/malen/sylt.pdf" download><img src="assets/malen/sylt.webp" alt="Ausmalbild: Ein Tag auf der Insel" loading="lazy"></a><h2>Ein Tag auf der Insel</h2><p class="knoepfe"><a class="btn btn--primary" href="assets/malen/sylt.pdf" download>PDF herunterladen</a><a href="ziel-sylt.html">Mehr dazu</a></p></article><article><a class="blatt" href="assets/malen/camper.pdf" download><img src="assets/malen/camper.webp" alt="Ausmalbild: Unterwegs mit dem Camper" loading="lazy"></a><h2>Unterwegs mit dem Camper</h2><p class="knoepfe"><a class="btn btn--primary" href="assets/malen/camper.pdf" download>PDF herunterladen</a><a href="ratgeber-herbstcamping.html">Mehr dazu</a></p></article><article><a class="blatt" href="assets/malen/zug.pdf" download><img src="assets/malen/zug.webp" alt="Ausmalbild: Mit dem Zug durch die Berge" loading="lazy"></a><h2>Mit dem Zug durch die Berge</h2><p class="knoepfe"><a class="btn btn--primary" href="assets/malen/zug.pdf" download>PDF herunterladen</a><a href="reisearten.html#zug">Mehr dazu</a></p></article></div></section>
+</main>
+<footer class="fuss"><div class="container fuss-in">
+<div><p class="fuss-marke">Kleine Füße,<br>große Welt</p><p>Mama, Thadeo und Bobo entdecken die Welt. Ihr könnt mitkommen.</p></div>
+<nav aria-label="Seiten"><h2>Entdecken</h2><ul><li><a href="reiseplaner.html">Reiseplaner</a></li><li><a href="ziele.html">Reiseziele</a></li><li><a href="buecherregal.html">Geschichten</a></li><li><a href="weltkarte.html">Weltkarte</a></li><li><a href="ausmalbilder.html" aria-current=page>Ausmalen</a></li></ul></nav><nav aria-label="Weitere Seiten"><h2>Mehr</h2><ul><li><a href="reisen.html">Traumreisen</a></li><li><a href="reisearten.html">Unterwegs mit …</a></li><li><a href="ratgeber.html">Ratgeber</a></li><li><a href="videos.html">Videos</a></li><li><a href="shop.html">Shop</a></li><li><a href="ueber-uns.html">Über uns</a></li></ul></nav>
+<div><h2>Rechtliches</h2><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul><p class="klein">Links mit * sind Werbung. Bucht ihr darüber, bekommen wir eine kleine Provision. Für euch bleibt der Preis gleich.</p></div>
+</div></footer>
+<script src="assets/partner.js"></script><script src="assets/main.js"></script><script src="assets/zaehler.js" defer></script>
 </body>
 </html>

@@ -1,266 +1,38 @@
-<!-- =====================================================================
-     Kleine Füße, große Welt — Startseite
-     Deutschsprachiger Familien-Reiseblog (statisch, ohne Backend).
-     ===================================================================== -->
+<!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kleine Füße, große Welt — Familien-Reiseblog mit Kleinkind</title>
-  <meta name="description" content="Warmherzige Traumreisen für Familien mit Kleinkind: Mama & Thadeo (1–2 J.) entdecken die Welt mit Kleinkindaugen. Reisegeschichten, Ratgeber, Packlisten & mehr." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kleine Füße, große Welt: Reisen mit Kindern und Geschichten dazu</title>
+<meta name="description" content="Reisen mit Kindern planen und die passende Vorlesegeschichte dazu finden. Mit Reiseplaner nach Alter, echten Erlebnissen und Tipps für Familien.">
+<meta name="theme-color" content="#8fd3f2">
+<meta property="og:title" content="Kleine Füße, große Welt: Reisen mit Kindern und Geschichten dazu"><meta property="og:description" content="Reisen mit Kindern planen und die passende Vorlesegeschichte dazu finden. Mit Reiseplaner nach Alter, echten Erlebnissen und Tipps für Familien."><meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/schrift/bagel-fat-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+<body class="seite-start">
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="kopf"><div class="kopf-in">
+<a class="marke" href="index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="17" fill="#1d7fae"/><path d="M9 24c4-6 9-3 13-6s3-7 6-7.500c8 1.500 13 8 13 15.500-4 3-7-1-11 1s-3 7-8 7-9-4-13-10z" fill="#ffc93c"/><path d="M14 13h20l-2.500-1.500V7q-7.500-4-15 0v4.500z" fill="#f3dca4"/><path d="M16.500 11.500v-2h15v2z" fill="#e2573f"/></svg><span>Kleine Füße,<br>große Welt</span></a>
+<button class="menue-knopf" aria-expanded="false" aria-controls="menue"><span></span>Menü</button>
+<nav id="menue" aria-label="Hauptmenü"><ul><li><a href="reiseplaner.html">Reiseplaner</a></li><li><a href="ziele.html">Reiseziele</a></li><li><a href="buecherregal.html">Geschichten</a></li><li><a href="weltkarte.html">Weltkarte</a></li><li><a href="ausmalbilder.html">Ausmalen</a></li><li class="mehr"><button aria-expanded="false" aria-controls="mehr">Mehr</button><ul id="mehr"><li><a href="reisen.html">Traumreisen</a></li><li><a href="reisearten.html">Unterwegs mit …</a></li><li><a href="ratgeber.html">Ratgeber</a></li><li><a href="videos.html">Videos</a></li><li><a href="shop.html">Shop</a></li><li><a href="ueber-uns.html">Über uns</a></li></ul></li></ul></nav>
+</div></header>
+<main id="main">
 
-  <!-- ===== Kopfzeile / Navigation ===== -->
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Kleine Füße, große Welt – zur Startseite">
-        <svg class="brand__logo" viewBox="0 0 64 64" role="img" aria-hidden="true" focusable="false">
-          <circle cx="32" cy="32" r="30" fill="#1f6f9e"/>
-          <path d="M14 24c6-3 12 1 18-1s10-4 16-1c-1 6-4 10-9 13-4 2-9 2-13 1-6-1-11-6-12-11z" fill="#a9d8ee"/>
-          <path d="M20 44c5 2 9 0 14 1s8 3 12 1c-3 5-9 8-15 8-8 0-13-4-11-11z" fill="#a9d8ee"/>
-          <g fill="#f6ecdd">
-            <ellipse cx="27" cy="30" rx="3.4" ry="4.8"/>
-            <circle cx="24.4" cy="24.8" r="1.1"/><circle cx="27" cy="24" r="1.2"/><circle cx="29.6" cy="24.8" r="1.1"/>
-            <ellipse cx="37" cy="38" rx="3.4" ry="4.8"/>
-            <circle cx="34.4" cy="32.8" r="1.1"/><circle cx="37" cy="32" r="1.2"/><circle cx="39.6" cy="32.8" r="1.1"/>
-          </g>
-        </svg>
-        <span>Kleine Füße, große Welt<small>Die Welt mit Kleinkindaugen sehen</small></span>
-      </a>
-      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-links">☰</button>
-      <nav aria-label="Hauptnavigation">
-        <ul class="nav__links" id="nav-links">
-          <li><a href="index.html" aria-current="page">Start</a></li>
-          <li><a href="reisen.html">Reisen</a></li>
-          <li><a href="reisearten.html">Reisearten</a></li>
-          <li><a href="ratgeber.html">Ratgeber</a></li>
-          <li><a href="weltkarte.html">Weltkarte</a></li>
-          <li><a href="ausmalbilder.html">Ausmalbilder</a></li>
-          <li><a href="videos.html">Videos</a></li>
-          <li><a href="buecherregal.html">Bücher</a></li>
-          <li><a href="shop.html">Shop</a></li>
-          <li><a href="ueber-uns.html">Über uns</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <!-- ===== Hero ===== -->
-    <section class="hero">
-      <!-- dezente schwebende Wolken -->
-      <svg class="cloud" style="top:8%;left:6%;width:90px" viewBox="0 0 100 60" aria-hidden="true"><ellipse cx="50" cy="40" rx="40" ry="18" fill="#ffffff"/><circle cx="35" cy="32" r="16" fill="#ffffff"/><circle cx="60" cy="28" r="20" fill="#ffffff"/></svg>
-      <svg class="cloud cloud--2" style="top:18%;right:8%;width:70px" viewBox="0 0 100 60" aria-hidden="true"><ellipse cx="50" cy="40" rx="40" ry="18" fill="#ffffff"/><circle cx="38" cy="32" r="15" fill="#ffffff"/><circle cx="62" cy="30" r="18" fill="#ffffff"/></svg>
-      <div class="container hero__grid">
-        <div class="reveal">
-          <span class="eyebrow">Familien-Reiseblog · 0–4 Jahre</span>
-          <h1>Kleine Füße, große Welt</h1>
-          <p class="tagline">„Die Welt mit Kleinkindaugen sehen"</p>
-          <p class="lead">
-            Mama und ihr kleiner Sohn Thadeo (1–2 Jahre) nehmen dich mit auf warmherzige
-            <strong>Traumreisen</strong> — erzählt als liebevoller Dialog und illustriert im
-            fröhlichen Comic-Stil. Denn Reisen mit Kleinkind ist machbar <em>und</em> wunderschön.
-          </p>
-          <div class="hero__cta">
-            <a class="btn btn--primary" href="reisen.html">Reisen entdecken →</a>
-            <a class="btn btn--ghost" href="ueber-uns.html">Wer ist Thadeo?</a>
-          </div>
-        </div>
-        <div class="reveal">
-          <div class="ph ph--tall wiggle" role="img" aria-label="Comic-Illustration: Mama trägt Thadeo im Tragetuch, im Hintergrund eine Weltkarte mit kleinen Fußabdrücken">
-            <span>[Comic: Mama & Thadeo vor einer Weltkarte voller kleiner Fußabdrücke]</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===== Reise des Monats ===== -->
-    <section class="section">
-      <div class="container">
-        <div class="text-center" style="margin-bottom:1.6rem">
-          <span class="eyebrow">Frisch erzählt</span>
-          <h2>Reise des Monats</h2>
-        </div>
-        <div class="feature reveal">
-          <div class="ph" role="img" aria-label="Comic-Illustration: Thadeo winkt aus dem Camper vor den Hügeln der Toskana">
-            <span>[Comic: Thadeo winkt aus dem Camper vor Toskana-Hügeln]</span>
-          </div>
-          <div class="feature__body">
-            <div class="tags">
-              <span class="tag tag--jahreszeit">Herbst</span>
-              <span class="tag tag--fahrzeug">Camper</span>
-              <span class="tag tag--region">Europa</span>
-            </div>
-            <h3 class="mb-0">Herbstzauber in der Toskana</h3>
-            <p>
-              Mit dem Camper durch goldene Weinberge: Thadeo zählt Zypressen und Traktoren,
-              Mama erzählt von Sonnenblumen, die schlafen gegangen sind. Eine Traumreise voller
-              warmer Farben — mit Packliste, Snack-Idee und dem schönsten Stellplatz.
-            </p>
-            <div><a class="btn btn--primary" href="reise-beispiel.html">Diese Reise lesen →</a></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===== Reise-Momente: aufziehende Comic-Galerie (Expand-Cards) ===== -->
-    <section class="section">
-      <div class="container">
-        <div class="text-center" style="margin-bottom:1.6rem">
-          <span class="eyebrow">Zum Aufziehen</span>
-          <h2>Reise-Momente</h2>
-          <p class="lead" style="margin-inline:auto">Fahr mit der Maus über ein Bild (oder tippe es an) — es zieht auf wie eine Comic-Seite.</p>
-        </div>
-        <!-- Panels sind Bild-Platzhalter im Comic-Stil; --panel-bg = späterer Bildplatz -->
-        <div class="expand-gallery reveal" role="group" aria-label="Bilder-Galerie zum Aufziehen">
-          <div class="expand-panel" style="--panel-bg:linear-gradient(135deg,#e6b43c,#c48a1c)" role="button" aria-label="Reise-Moment: Camper im Herbstwald">
-            <div class="expand-panel__motif" aria-hidden="true">[Comic: Camper im goldenen Herbstwald]</div>
-            <div class="expand-panel__label">Herbstcamping<small>Kastanien, Laub &amp; Lagerfeuer</small></div>
-          </div>
-          <div class="expand-panel" style="--panel-bg:linear-gradient(135deg,#3ba0cf,#124e6e)" role="button" aria-label="Reise-Moment: Thadeo am Meer">
-            <div class="expand-panel__motif" aria-hidden="true" style="color:#eaf5fb">[Comic: Thadeo mit Eimer am Meer]</div>
-            <div class="expand-panel__label">Am Meer<small>Sandburgen &amp; Möwen</small></div>
-          </div>
-          <div class="expand-panel" style="--panel-bg:linear-gradient(135deg,#5b93d6,#2b4f8f)" role="button" aria-label="Reise-Moment: Zugfahrt durch die Berge">
-            <div class="expand-panel__motif" aria-hidden="true" style="color:#eef4fd">[Comic: Zug durch grüne Berge]</div>
-            <div class="expand-panel__label">Mit dem Zug<small>Fenster-Kino für Kleine</small></div>
-          </div>
-          <div class="expand-panel" style="--panel-bg:linear-gradient(135deg,#6aa9c9,#1d4668)" role="button" aria-label="Reise-Moment: Weihnachtsmarkt im Winter">
-            <div class="expand-panel__motif" aria-hidden="true" style="color:#eef7fc">[Comic: Lichter am Weihnachtsmarkt]</div>
-            <div class="expand-panel__label">Wintermarkt<small>Lichter &amp; Lebkuchen</small></div>
-          </div>
-          <div class="expand-panel" style="--panel-bg:linear-gradient(135deg,#7cc3e2,#1f77a8)" role="button" aria-label="Reise-Moment: Fernreise mit dem Flugzeug">
-            <div class="expand-panel__motif" aria-hidden="true" style="color:#eef7fc">[Comic: Flugzeug über Palmeninsel]</div>
-            <div class="expand-panel__label">Fernreise<small>Große Traumreise</small></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===== Schnell-Einstieg / Kacheln ===== -->
-    <section class="section section--sand">
-      <div class="container">
-        <div class="text-center" style="margin-bottom:1.6rem">
-          <span class="eyebrow">Wo möchtest du starten?</span>
-          <h2>Für jede kleine Entdeckerin & jeden kleinen Entdecker</h2>
-        </div>
-        <div class="grid grid--4">
-          <a class="card reveal" href="reisearten.html" style="text-decoration:none;color:inherit">
-            <div class="card__body">
-              <div style="font-size:2.2rem" aria-hidden="true">🚂</div>
-              <h3 class="card__title">Reisearten</h3>
-              <p class="card__text">Zug, Camper, Flugzeug oder Auto — mit den passenden Tipps.</p>
-            </div>
-          </a>
-          <a class="card reveal" href="ratgeber.html" style="text-decoration:none;color:inherit">
-            <div class="card__body">
-              <div style="font-size:2.2rem" aria-hidden="true">🎒</div>
-              <h3 class="card__title">Ratgeber</h3>
-              <p class="card__text">Packlisten, Snacks, Schlafen unterwegs & die Reiseapotheke.</p>
-            </div>
-          </a>
-          <a class="card reveal" href="weltkarte.html" style="text-decoration:none;color:inherit">
-            <div class="card__body">
-              <div style="font-size:2.2rem" aria-hidden="true">🗺️</div>
-              <h3 class="card__title">Weltkarte</h3>
-              <p class="card__text">Klick dich durch Thadeos Lieblingsorte auf der Landkarte.</p>
-            </div>
-          </a>
-          <a class="card reveal" href="ausmalbilder.html" style="text-decoration:none;color:inherit">
-            <div class="card__body">
-              <div style="font-size:2.2rem" aria-hidden="true">🖍️</div>
-              <h3 class="card__title">Ausmalbilder</h3>
-              <p class="card__text">Kostenlose Comic-Motive zum Ausdrucken und Losmalen.</p>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===== Newsletter (wiederkehrender Block) ===== -->
-    <section class="section">
-      <div class="container">
-        <div class="newsletter reveal">
-          <span class="eyebrow">Post von Thadeo</span>
-          <h2>Keine Traumreise verpassen</h2>
-          <p>
-            Einmal im Monat eine neue Reisegeschichte, eine Packliste und ein Ausmalbild —
-            direkt in dein Postfach. Kostenlos und jederzeit abbestellbar.
-          </p>
-          <form data-fake novalidate>
-            <div class="form-row">
-              <input type="text" name="name" placeholder="Dein Name (optional)" autocomplete="name" />
-              <input type="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" required aria-label="E-Mail-Adresse" />
-              <button class="btn btn--sonne" type="submit">Anmelden</button>
-            </div>
-            <p class="form-hint">
-              Double-Opt-In: Nach dem Absenden bekommst du eine Bestätigungs-Mail. Erst nach
-              dem Klick auf den Link darin bist du angemeldet. Mehr in der
-              <a href="datenschutz.html" style="color:#fff;text-decoration:underline">Datenschutzerklärung</a>.
-            </p>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ===== Footer ===== -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4>Kleine Füße, große Welt</h4>
-          <p>Warmherzige Traumreisen für Familien mit den Allerkleinsten. Reisen mit Kleinkind ist machbar und schön.</p>
-          <div class="social">
-            <a href="#" aria-label="Instagram" title="Instagram">📷</a>
-            <a href="#" aria-label="YouTube" title="YouTube">▶️</a>
-            <a href="#" aria-label="Pinterest" title="Pinterest">📌</a>
-          </div>
-        </div>
-        <div>
-          <h4>Entdecken</h4>
-          <ul class="footer-links">
-            <li><a href="reisen.html">Reise-Archiv</a></li>
-            <li><a href="reisearten.html">Reisearten</a></li>
-            <li><a href="ratgeber.html">Ratgeber</a></li>
-            <li><a href="weltkarte.html">Weltkarte</a></li>
-            <li><a href="buecherregal.html">Thadeos Bücherregal</a></li>
-            <li><a href="shop.html">Shop</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Rechtliches</h4>
-          <ul class="footer-links">
-            <li><a href="impressum.html">Impressum</a></li>
-            <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
-            <li><a href="ueber-uns.html">Über uns</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-legal">
-        <span>© <span id="year">2026</span> Kleine Füße, große Welt</span>
-        <span>*Affiliate-Link / Werbung</span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/main.js"></script>
+<section class="welt" data-modell="assets/welt/welt.glb" aria-label="Eine Reise um die kleine Welt"><div class="welt-buehne"><div class="welt-himmel"></div><div class="welt-titel"><h1>Kleine Füße, <span>große Welt</span></h1></div><canvas aria-hidden="true"></canvas><img class="welt-ersatz" src="assets/bilder/duo.webp" alt="Mama und Thadeo winken">
+<div class="etappen"><div class="etappe an"><p class="etappe-ort">Zuhause</p><h2>Mama packt den Camper</h2><p>Ein Junge mit Strohhut, ein Teddy im Rucksack und eine ganze Welt vor der Tür. Scrollt los und lauft mit!</p><p class="knoepfe"><a class="btn btn--primary" href="reiseplaner.html">Reise planen</a><a class="btn btn--hell" href="buecherregal.html">Geschichten lesen</a></p></div><div class="etappe" inert><p class="etappe-ort">Sylt</p><h2>Wo der Wind wohnt</h2><p>Leuchtturm, Strandkorb und Sand in den Sandalen. Bei Sturm geht es ins Aquarium.</p><a class="btn btn--primary" href="ziel-sylt.html">Sylt entdecken</a></div><div class="etappe" inert><p class="etappe-ort">Paris</p><h2>Ein Turm zum Hochgucken</h2><p>Thadeo legt den Kopf in den Nacken. Und noch ein Stück weiter.</p><a class="btn btn--primary" href="ziel-paris.html">Paris entdecken</a></div><div class="etappe" inert><p class="etappe-ort">Genua</p><h2>Bobo wird angeschnallt</h2><p>Erst der Teddy, dann die Stadt: Mit dem roten Bus geht es an alten Palästen vorbei.</p><a class="btn btn--primary" href="buch-genua-rote-route.html">Die Rote Route lesen</a></div><div class="etappe" inert><p class="etappe-ort">Hafen von Genua</p><h2>Ein Schiff mit einem Geheimnis</h2><p>Es sieht aus, als kämen gleich Piraten. Was wirklich dahintersteckt, findet Thadeo heraus.</p><a class="btn btn--primary" href="buch-genua-piratenschiff.html">Das Piratenschiff lesen</a></div><div class="etappe" inert><p class="etappe-ort">Pisa</p><h2>Der Turm, der nicht gerade stehen will</h2><p>Warum fällt er nicht um? Eine Frage, die sich zum Glück beantworten lässt.</p><a class="btn btn--primary" href="buch-pisa.html">Die Pisa-Geschichte lesen</a></div><div class="etappe" inert><p class="etappe-ort">Irgendwo im Wald</p><h2>Gute Nacht, große Welt</h2><p>Das Feuer knistert, im Camper brennt Licht. Zeit für eine Geschichte.</p><a class="btn btn--primary" href="ratgeber-herbstcamping.html">Camping im Herbst</a></div><div class="etappe" inert><p class="etappe-ort">Wieder daheim</p><h2>Und wohin geht ihr?</h2><p>Einmal um die Welt, und zum Abendessen zurück. Jetzt seid ihr dran.</p><a class="btn btn--primary" href="reiseplaner.html">Eure Reise planen</a></div></div>
+<ol class="welt-punkte" aria-label="Stationen"><li><a href="#" aria-current="true"><span>Zuhause</span></a></li><li><a href="#" aria-current="false"><span>Sylt</span></a></li><li><a href="#" aria-current="false"><span>Paris</span></a></li><li><a href="#" aria-current="false"><span>Genua</span></a></li><li><a href="#" aria-current="false"><span>Hafen von Genua</span></a></li><li><a href="#" aria-current="false"><span>Pisa</span></a></li><li><a href="#" aria-current="false"><span>Irgendwo im Wald</span></a></li></ol><p class="welt-weiter" aria-hidden="true"><i></i>Scrollen und loslaufen</p></div></section>
+<section class="section planer-start"><div class="container"><h2 class="gross">Drei Fragen, dann steht eure Reise</h2><form class="schnellplaner" action="reiseplaner.html"><fieldset><legend>Wie alt ist dein Kind?</legend><div class="alter-wahl"><label><input type="radio" name="alter" value="1"><span>0–1</span></label><label><input type="radio" name="alter" value="2"><span>2–3</span></label><label><input type="radio" name="alter" value="4" checked><span>4–5</span></label><label><input type="radio" name="alter" value="6"><span>6–8</span></label><label><input type="radio" name="alter" value="9"><span>9–12</span></label></div></fieldset><fieldset><legend>Was liebt es gerade?</legend><div class="mag-wahl"><label><input type="checkbox" name="mag" value="tiere"><span>Tiere</span></label><label><input type="checkbox" name="mag" value="schiffe" checked><span>Schiffe</span></label><label><input type="checkbox" name="mag" value="fahrzeuge"><span>Fahrzeuge</span></label><label><input type="checkbox" name="mag" value="geschichte"><span>Alte Zeiten</span></label><label><input type="checkbox" name="mag" value="meer"><span>Meer</span></label><label><input type="checkbox" name="mag" value="natur"><span>Draußen toben</span></label><label><input type="checkbox" name="mag" value="museum"><span>Mitmachen</span></label></div></fieldset><fieldset><legend>Wie viele Tage habt ihr?</legend><div class="alter-wahl"><label><input type="radio" name="tage" value="2"><span>2</span></label><label><input type="radio" name="tage" value="3" checked><span>3</span></label><label><input type="radio" name="tage" value="4"><span>4</span></label><label><input type="radio" name="tage" value="5"><span>5</span></label><label><input type="radio" name="tage" value="7"><span>7</span></label></div></fieldset><button class="btn btn--primary btn--gross">Zeig uns unsere Reise</button></form></div></section>
+<section class="section regal-start"><div class="container"><div class="kopfzeile"><h2 class="gross">Gleich eine Geschichte?</h2><a href="buecherregal.html">Alle Geschichten ansehen</a></div><div class="regal"><a class="buch" href="buch-genua-piratenschiff.html" style="--bf:#16324a"><span class="buch-koerper"><span class="buch-deckel"><span class="buch-titel">Das Piratenschiff im Hafen</span><img src="assets/bilder/hafen.webp" alt="" loading=lazy><span class="buch-reihe">Thadeo &amp; Bobo</span></span></span><span class="buch-info"><strong>Das Piratenschiff im Hafen</strong><span>Ein Schiff mit einem Geheimnis</span><span class="zeit">23 Min. Vorlesen · Genua</span></span></a><a class="buch" href="buch-genua-aquarium.html" style="--bf:#2aa3b8"><span class="buch-koerper"><span class="buch-deckel"><span class="buch-titel">Das Aquarium von Genua</span><img src="assets/bilder/aquarium.webp" alt="" loading=lazy><span class="buch-reihe">Thadeo &amp; Bobo</span></span></span><span class="buch-info"><strong>Das Aquarium von Genua</strong><span>Haie, Seekühe und eine gläserne Kugel</span><span class="zeit">22 Min. Vorlesen · Genua</span></span></a><a class="buch" href="buch-pisa.html" style="--bf:#f0a81c"><span class="buch-koerper"><span class="buch-deckel"><span class="buch-titel">Der schiefe Turm von Pisa</span><img src="assets/bilder/pisa.webp" alt="" loading=lazy><span class="buch-reihe">Thadeo &amp; Bobo</span></span></span><span class="buch-info"><strong>Der schiefe Turm von Pisa</strong><span>Ein Baufehler wird weltberühmt</span><span class="zeit">21 Min. Vorlesen · Pisa</span></span></a><a class="buch" href="buch-genua-rote-route.html" style="--bf:#e2573f"><span class="buch-koerper"><span class="buch-deckel"><span class="buch-titel">Die Rote Route</span><img src="assets/bilder/genua.webp" alt="" loading=lazy><span class="buch-reihe">Thadeo &amp; Bobo</span></span></span><span class="buch-info"><strong>Die Rote Route</strong><span>Mit dem roten Bus durch das alte Genua</span><span class="zeit">24 Min. Vorlesen · Genua</span></span></a></div></div></section>
+<section class="section fotos-start"><div class="container"><h2 class="gross">Alles wirklich erlebt</h2><p class="lead">Die Welt oben ist gebaut, diese Tage waren echt.</p></div><div class="fotostreifen" tabindex="0" role="region" aria-label="Fotos von unseren Reisen"><a class="polaroid" href="ziel-genua.html"><img src="assets/reisefotos/genua-piratenschiff-entdecken.jpg" alt="Thadeo entdeckt das Piratenschiff im Hafen" loading="lazy"><span>Genua</span></a><a class="polaroid" href="ziel-paris.html"><img src="assets/reisefotos/paris-eiffelturm.jpg" alt="Thadeo vor dem Eiffelturm" loading="lazy"><span>Paris</span></a><a class="polaroid" href="ziel-venedig.html"><img src="assets/reisefotos/venedig-gondeln.jpg" alt="Gondeln in einem venezianischen Kanal" loading="lazy"><span>Venedig</span></a><a class="polaroid" href="ziel-hamburg.html"><img src="assets/reisefotos/hamburg-am-hafen.jpg" alt="Thadeo schaut auf die Schiffe im Hamburger Hafen" loading="lazy"><span>Hamburg</span></a><a class="polaroid" href="ziel-rom.html"><img src="assets/reisefotos/rom-kolosseum.jpg" alt="Ein Blick auf die alten Mauern des Kolosseums" loading="lazy"><span>Rom</span></a><a class="polaroid" href="ziel-sylt.html"><img src="assets/reisefotos/sylt-aquarium.jpg" alt="Thadeo entdeckt die Unterwasserwelt im Aquarium" loading="lazy"><span>Sylt</span></a><a class="polaroid" href="ziel-salzburg.html"><img src="assets/reisefotos/salzburg-winter.jpg" alt="Ein gemeinsamer Moment während unserer Winterreise" loading="lazy"><span>Salzburg</span></a></div></section>
+<section class="section blau"><div class="container drei-wege"><a href="weltkarte.html"><img src="assets/bilder/flug.webp" alt="" loading=lazy><strong>Dreht den Globus</strong><span>Alle Orte auf einer Weltkarte, die ihr anfassen könnt.</span></a><a href="ausmalbilder.html"><img src="assets/malen/hafen.webp" alt="" loading="lazy" class="blatt"><strong>Malt mit</strong><span>Sechs Ausmalbilder aus Thadeos Welt, gleich zum Ausdrucken.</span></a><a href="ratgeber.html"><img src="assets/bilder/camper.webp" alt="" loading=lazy><strong>Gut zu wissen</strong><span>Praktisches für unterwegs, von Packliste bis Herbstcamping.</span></a></div></section>
+</main>
+<footer class="fuss"><div class="container fuss-in">
+<div><p class="fuss-marke">Kleine Füße,<br>große Welt</p><p>Mama, Thadeo und Bobo entdecken die Welt. Ihr könnt mitkommen.</p></div>
+<nav aria-label="Seiten"><h2>Entdecken</h2><ul><li><a href="reiseplaner.html">Reiseplaner</a></li><li><a href="ziele.html">Reiseziele</a></li><li><a href="buecherregal.html">Geschichten</a></li><li><a href="weltkarte.html">Weltkarte</a></li><li><a href="ausmalbilder.html">Ausmalen</a></li></ul></nav><nav aria-label="Weitere Seiten"><h2>Mehr</h2><ul><li><a href="reisen.html">Traumreisen</a></li><li><a href="reisearten.html">Unterwegs mit …</a></li><li><a href="ratgeber.html">Ratgeber</a></li><li><a href="videos.html">Videos</a></li><li><a href="shop.html">Shop</a></li><li><a href="ueber-uns.html">Über uns</a></li></ul></nav>
+<div><h2>Rechtliches</h2><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul><p class="klein">Links mit * sind Werbung. Bucht ihr darüber, bekommen wir eine kleine Provision. Für euch bleibt der Preis gleich.</p></div>
+</div></footer>
+<script src="assets/partner.js"></script><script src="assets/main.js"></script><script src="assets/zaehler.js" defer></script><script type=module src="assets/welt.js"></script>
 </body>
 </html>

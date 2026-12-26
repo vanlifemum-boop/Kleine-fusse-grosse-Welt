@@ -1,0 +1,31 @@
+<!-- Inhalt von reisen.html. Kopf, Menue und Fuss kommen aus werkzeug/bauen.py -->
+    <section class="section section--sand">
+      <div class="container">
+        <span class="eyebrow">Reise-Archiv</span>
+        <h1>Alle Traumreisen von Mama &amp; Thadeo</h1>
+        <p class="lead">
+          Wähle Jahreszeit, Fahrzeug und Region — die Liste passt sich sofort an.
+          Alle drei Filter wirken zusammen (UND-Verknüpfung), damit du genau die
+          Geschichte findest, die zu eurem nächsten Abenteuer passt.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filterleiste wird von filter.js befüllt -->
+        <div class="filterbar" id="filterbar" role="group" aria-label="Reisen filtern"></div>
+
+        <div class="filter-meta">
+          <p class="filter-count" id="filter-count" role="status" aria-live="polite">Alle Reisen</p>
+        </div>
+
+        <!-- Kartenraster wird von filter.js befüllt -->
+        <div class="grid grid--3" id="reise-grid" style="margin-top:1rem"></div>
+      </div>
+    </section>
+
+    
+
+    
+  

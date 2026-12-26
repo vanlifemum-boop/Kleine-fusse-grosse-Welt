@@ -1,0 +1,3 @@
+(function(){var l=document.querySelector('[data-tippliste]');if(!l)return;var a=document.querySelector('[data-alter]'),r=document.querySelector('[data-regen]'),o=a.parentNode.querySelector('output'),leer=document.querySelector('.leer');
+function f(){var n=0,x=+a.value;o.textContent=x?x+(x===1?' Jahr':' Jahre'):'alle';l.querySelectorAll('.tipp').forEach(function(t){var ok=(!x||+t.dataset.ab<=x)&&(r.getAttribute('aria-pressed')!=='true'||t.dataset.drin==='1');t.hidden=!ok;n+=ok});leer.hidden=n>0}
+a.addEventListener('input',f);r.addEventListener('click',function(){r.setAttribute('aria-pressed',r.getAttribute('aria-pressed')!=='true');f()})})();
