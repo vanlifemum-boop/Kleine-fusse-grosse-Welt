@@ -8,7 +8,7 @@ BESUCHT=[
 ('Düsseldorf','Deutschland',6.77,51.23,'Rhein, Altstadt und die große Campermesse'),
 ('Bonn','Deutschland',7.10,50.73,'Beethoven und Rhein'),
 ('Friedrichshafen','Deutschland',9.48,47.65,'Zeppelin Museum am Bodensee'),
-('Langenargen','Deutschland',9.54,47.60,'Ein Halt am Bodensee'),
+('Noli','Italien',8.41,44.20,'Fischerboote unter einer alten Burg'),
 ('Siegsdorf','Deutschland',12.64,47.82,'Ein Mammut neben dem Museum'),
 ('Amsterdam','Niederlande',4.90,52.37,'Grachten und Dünen'),
 ('Normandie','Frankreich',0.20,49.71,'Klippen und Geschichte am Strand'),

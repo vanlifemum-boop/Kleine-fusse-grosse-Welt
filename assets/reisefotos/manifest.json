@@ -2044,6 +2044,132 @@
       "alt": "Buntes Glasfenster in Schloss Drachenburg mit einem Drachen, einem Ritterhelm und roten Blüten",
       "width": 719,
       "height": 972
+    },
+    {
+      "file": "wien-dommodell.jpg",
+      "place": "Wien",
+      "alt": "Thadeo mit Elefantenmütze vor einem Metallmodell vom Stephansdom",
+      "width": 707,
+      "height": 1200
+    },
+    {
+      "file": "koeln-linie-zum-dom.jpg",
+      "place": "Köln",
+      "alt": "Eine Eisenschiene im Boden führt genau auf den Kölner Dom zu",
+      "width": 750,
+      "height": 1200
+    },
+    {
+      "file": "koeln-dom-von-vorn.jpg",
+      "place": "Köln",
+      "alt": "Der Kölner Dom von vorn mit einem Gerüst hoch oben am linken Turm",
+      "width": 750,
+      "height": 1200
+    },
+    {
+      "file": "unterwegs-damhirsch.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo füttert ein geflecktes Damwild aus der Hand",
+      "width": 1125,
+      "height": 1200
+    },
+    {
+      "file": "drachenfels-steindrache.jpg",
+      "place": "Drachenfels",
+      "alt": "Thadeo steht vor einem riesigen Drachen aus Stein an einem Teich",
+      "width": 1200,
+      "height": 747
+    },
+    {
+      "file": "bodensee-mit-dir.jpg",
+      "place": "Bodensee",
+      "alt": "Mama und Thadeo am Bodensee, hinter ihnen der Turm von Schloss Montfort",
+      "width": 1200,
+      "height": 541
+    },
+    {
+      "file": "bodensee-vogelkette.jpg",
+      "place": "Bodensee",
+      "alt": "Kiesufer am Bodensee, über dem Wasser fliegen viele Vögel vor hohen Bergen",
+      "width": 1200,
+      "height": 666
+    },
+    {
+      "file": "friedrichshafen-zeppelin.jpg",
+      "place": "Friedrichshafen",
+      "alt": "Ein silberner Zeppelin als Klettergerüst mit Rutsche",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "file": "bodensee-felsen.jpg",
+      "place": "Bodensee",
+      "alt": "Thadeo steht auf einem Felsen am Bodensee, hinter ihm ein Segelboot",
+      "width": 1200,
+      "height": 1058
+    },
+    {
+      "file": "bodensee-arme-weit.jpg",
+      "place": "Bodensee",
+      "alt": "Thadeo steht von hinten gesehen im flachen Wasser und breitet die Arme aus",
+      "width": 1200,
+      "height": 962
+    },
+    {
+      "file": "bodensee-fischpfanne.jpg",
+      "place": "Bodensee",
+      "alt": "Zwei Fische in einer Pfanne mit Löchern über einem Lagerfeuer zwischen Steinen",
+      "width": 1125,
+      "height": 1200
+    },
+    {
+      "file": "bodensee-abendwolken.jpg",
+      "place": "Bodensee",
+      "alt": "Rosa Wolken und blaue Berge über dem Bodensee am Abend",
+      "width": 1200,
+      "height": 701
+    },
+    {
+      "file": "bodensee-sonnenuntergang.jpg",
+      "place": "Bodensee",
+      "alt": "Sonnenuntergang am Kiesufer, vorn eine Pfanne mit Fisch auf einem Stein",
+      "width": 924,
+      "height": 1200
+    },
+    {
+      "file": "berlin-muenze-kurbeln.jpg",
+      "place": "Berlin",
+      "alt": "Thadeo dreht an der Kurbel einer Münzmaschine",
+      "width": 1027,
+      "height": 1200
+    },
+    {
+      "file": "berlin-siegessaeule-nah.jpg",
+      "place": "Berlin",
+      "alt": "Die Siegessäule mit der goldenen Viktoria vor Wolken",
+      "width": 742,
+      "height": 1200
+    },
+    {
+      "file": "ligurien-noli.jpg",
+      "place": "Noli",
+      "alt": "Fischerboote am Strand von Noli, dahinter Türme und eine Burg auf dem Berg",
+      "width": 719,
+      "height": 730
+    },
+    {
+      "file": "genua-museum-puzzle.jpg",
+      "place": "Genua",
+      "alt": "Thadeo sitzt auf einem grünen Hocker und legt ein Puzzle auf einem Bildschirm",
+      "width": 719,
+      "height": 947
+    },
+    {
+      "file": "genua-museum-maus.jpg",
+      "place": "Genua",
+      "alt": "Thadeo lacht vor einer großen gezeichneten Maus mit grünem Anzug und Koffer",
+      "width": 618,
+      "height": 1050
     }
   ]
 }

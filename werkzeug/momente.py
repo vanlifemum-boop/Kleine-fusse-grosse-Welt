@@ -4,6 +4,15 @@ Nur schreiben, was auf dem Bild zu sehen ist oder was nachweislich stimmt."""
 # Bilder mit viel leerem Rand: nur diesen Ausschnitt zeigen (Seitenverhaeltnis, Lage)
 SCHNITT={'leba-kreuz.jpg':('1/1','50% 12%')}
 MOMENTE=dict(
+bodensee=[
+('bodensee-mit-dir.jpg','Ein Schloss für die Ferien','Hinter uns schaut ein Turm aus den Bäumen. Er gehört zu Schloss Montfort in Langenargen. Ein König ließ es vor ungefähr 160 Jahren bauen, nur für den Sommer. Es steht so nah am See, dass man fast hineinspringen könnte.'),
+('bodensee-arme-weit.jpg','So groß ist der See!','Thadeo breitet die Arme aus, so weit er kann. Für den Bodensee reicht das nicht. Er ist der größte See in Deutschland. Und da drüben, auf der anderen Seite, liegt schon die Schweiz.'),
+('bodensee-felsen.jpg','Was ist hier verschieden?','Thadeo steht auf einem dicken Felsen am Ufer, und über dem See hängen graue Wolken. Schaut euch einmal seine Schuhe an. Einer ist blau, der andere rot. So gehören sie zusammen!'),
+('bodensee-vogelkette.jpg','Eine Kette aus Vögeln','Schaut genau hin: Über dem Wasser fliegen unzählige Vögel in einer langen Reihe. Ganz hinten steht ein hoher Berg, und auf dem liegt sogar im Juli noch Schnee. Wie viele Segelboote findet ihr?'),
+('bodensee-fischpfanne.jpg','Eine Pfanne voller Löcher','Zwei Fische brutzeln über dem Feuer, und dicke Steine halten die Glut zusammen. Durch die Löcher zieht der Rauch, darum schmeckt der Fisch nach Lagerfeuer. Feuer macht man nur dort, wo es erlaubt ist, und niemals ohne Erwachsene.'),
+('bodensee-sonnenuntergang.jpg','Der schönste Tisch am See','Ein Stein ist der Tisch, eine Decke ist die Bank. Die Sonne malt noch einen letzten Streifen über das Ufer. Und im Wasser schwimmt sogar noch jemand. Seht ihr den kleinen Kopf?'),
+('bodensee-abendwolken.jpg','Wolken wie Zuckerwatte','Unten am See ist die Sonne schon weg, aber die Wolken leuchten noch. Sie sind so hoch oben, dass das Licht sie länger erreicht. Darunter liegen die blauen Berge. Wie viele Segelboote ruhen sich auf dem Wasser aus?'),
+('friedrichshafen-zeppelin.jpg','Ein Zeppelin zum Klettern','In Friedrichshafen wurden früher die großen Zeppeline gebaut. Dieser hier fliegt nicht. Dafür hat er eine Rutsche, eine Leiter und sogar Propeller. Wohin würdet ihr mit ihm reisen?')],
 billund=[
 ('legoland-eingang.jpg','Die Mauer ist noch nicht fertig','Über dem Eingang bauen Figuren an einer Mauer aus riesigen Steinen. Eine trägt einen blauen Stein, eine andere einen grünen. Und eine schwingt sich am Seil vorbei! Findet ihr alle?'),
 ('legoland-safari.jpg','Achtung, Nashorn!','Das Auto hat Streifen wie ein Zebra, und Thadeo sitzt am Lenkrad. Da vorn stehen zwei Nashörner. Keine Angst, sie beißen nicht. Sie bestehen aus lauter kleinen Steinen.'),
@@ -37,6 +46,7 @@ sylt=[
 wien=[
 ('wien-hundertwasserhaus.jpg','Ein Haus ohne Lineal','Blau, Gelb, Rot und Weiß: Hier sieht jede Wohnung anders aus. Der Künstler Friedensreich Hundertwasser mochte keine geraden Linien. Darum schlängeln sich sogar die Streifen zwischen den Stockwerken. Welches Fenster wäre eures?'),
 ('wien-dach-mit-dir.jpg','Mit dem Kopf am Dach','Gleich hinter dem Gitter beginnt das Dach vom Stephansdom. Es besteht aus ungefähr 230.000 bunten Ziegeln, wie ein riesiges Puzzle. Links über Mamas Mütze versteckt sich ein Adler. Findet ihr ihn?'),
+('wien-dommodell.jpg','Ein Dom zum Umrunden','Der Stephansdom ist so hoch, dass er kaum auf ein Foto passt. Darum steht gleich daneben ein kleiner aus Metall. Thadeo mit der Elefantenmütze schaut ihn sich ganz genau an. Entdeckt ihr das Zickzack auf dem Dach?'),
 ('wien-pummerin.jpg','Schwer wie vier Elefanten','Die Pummerin ist die größte Glocke in ganz Österreich. Lest mal auf der Tafel nach: Sie ist mehr als drei Meter hoch und wiegt über 20.000 Kilogramm. Und sie singt immer nur einen Ton, das C.'),
 ('wien-muenze-kurbeln.jpg','Zehnmal kurbeln','In diesem Automaten wird eine kleine Kupfermünze platt gedrückt. Danach ist ein Bild vom Stephansdom darauf. Dafür muss man die Kurbel zehnmal herumdrehen. Thadeo stemmt sich mit aller Kraft dagegen.'),
 ('wien-mozarthaus.jpg','Wer ist der rote Kopf?','Es ist nur ein Schatten, und trotzdem erkennt man ihn am Zopf: Wolfgang Amadeus Mozart. In Salzburg kam er zur Welt. In diesem Haus in Wien hat er später gewohnt und Musik geschrieben.'),
@@ -96,6 +106,8 @@ koeln=[
 ('koeln-karneval-ausguck.jpg','Der Guckloch-Orden','Im Karneval bekommt man Orden zum Umhängen. Durch diesen hier kann man sogar hindurchschauen. Ein Auge zu, das andere ans Loch, und der Beutel für die Kamelle ist offen.'),
 ('koeln-karneval.jpg','Ein Engel und ein gelber Freund','Mama trägt einen Heiligenschein aus Federn, Thadeo ist von oben bis unten gelb. Im Karneval darf jeder sein, was er will. Dazu ruft man: Kölle Alaaf!'),
 ('koeln-domblick.jpg','Zwei Spitzen über den Bäumen','Von hier oben schauen nur die zwei Türme aus den Bäumen heraus. Sie sind 157 Meter hoch. An diesem Dom wurde über 600 Jahre lang gebaut.'),
+('koeln-dom-von-vorn.jpg','Hoch oben hängt ein Gerüst','Seht ihr es am linken Turm? Der Dom ist so groß, dass immer irgendwo etwas repariert wird. Dafür hat er sogar seine eigene Werkstatt, die Dombauhütte.'),
+('koeln-linie-zum-dom.jpg','Immer der Linie nach','Im Boden steckt eine Schiene aus Eisen, und sie führt genau auf den Dom zu. Ein Zug fährt hier nicht. Der Künstler Dani Karavan hat den ganzen Platz gestaltet, mit Schienen, Steinen und Bäumen. Wer kann auf der Linie balancieren?'),
 ('koeln-muenze-praegen.jpg','Aus fünf Cent wird ein Dom','Vorn am Dom steht eine Maschine mit Zahnrädern und Kurbel. Oben kommt ein Fünf-Cent-Stück hinein. Dann kurbeln, kurbeln, kurbeln, und zwei Walzen drücken ein neues Bild hinein. Heraus fällt eine ovale Münze. Findet ihr sie? Der Hase mit dem Zylinder hält sie schon in den Händen.'),
 ('koeln-von-oben-mit-dir.jpg','Alles ein bisschen schief','Der Dom ist gar nicht schief, Mama hat nur das Telefon schräg gehalten. Neben den zwei Spitzen steht noch eine Kirche mit einem dicken Turm. Sie heißt Groß St. Martin. Wie viele Schiffe zählt ihr auf dem Rhein?')],
 salzburg=[
@@ -118,6 +130,7 @@ kaschubei=[
 ('kaschubei-lapalice-schloss.jpg','Das Schloss, das nie fertig wurde','Es sieht uralt aus, ist aber jünger als viele Omas und Opas. Vor gut vierzig Jahren wollte sich ein Künstler hier ein riesiges Schloss bauen. Dann war das Geld alle. Jetzt wachsen Bäume davor, und in den Fenstern fehlt das Glas. Hinein darf man nicht, aber staunen geht auch von draußen.')],
 drachenfels=[
 ('drachenfels-mit-dir.jpg','Der Löwe auf dem Felsen','Thadeo sitzt oben an der alten Burgmauer, mit Löwenmütze. Die Burg ist mehr als 850 Jahre alt. Von ihr steht nur noch ein Rest, aber der ist ziemlich dick.'),
+('drachenfels-steindrache.jpg','Da liegt er!','In der Drachenhöhle ruht ein Drache aus Stein. Er ist länger als ein Bus und liegt schon seit 1933 hier. Sein Maul reicht bis ans Wasser. Thadeo bleibt lieber auf der anderen Seite. Zählt ihr die Zacken auf dem Rücken?'),
 ('drachenfels-rheinblick.jpg','Der Rhein von oben','Unten liegt der Rhein, und mitten im Fluss schwimmt eine Insel. Von hier aus sehen die Schiffe aus wie Spielzeug in der Badewanne.'),
 ('drachenfels-drachenburg.jpg','Ein Schloss zwischen den Zweigen','Das ist Schloss Drachenburg. Es sieht aus wie aus der Ritterzeit, ist aber erst ungefähr 140 Jahre alt. In nur zwei Jahren war es fertig. Der Mann, der es bauen ließ, hat nie darin gewohnt! Wie viele Türmchen zählt ihr?'),
 ('drachenfels-drachenfenster.jpg','Ein Drache im Fenster','Dieses bunte Fenster ist drinnen in Schloss Drachenburg. Es gehört zu einer uralten Heldensage, den Nibelungen. Unten liegt der Drache mit offenem Maul. Findet ihr auch seine Krallen?')],
@@ -187,6 +200,7 @@ camper=[
 ('camper-swiebodzin.jpg','Größer als jeder Camper','In Świebodzin in Polen steht eine riesige Christusfigur. Sie ist 33 Meter hoch, und die goldene Krone kommt noch obendrauf. Daneben sieht sogar ein Camper aus wie ein Spielzeugauto.'),
 ('unterwegs-kuestenstrasse.jpg','Das Seepferdchen fährt mit','Am Spiegel baumelt ein Seepferdchen aus Holz, und gleich neben der Straße beginnt das Meer. Bei jeder Kurve schaukelt es ein bisschen. Bei den Seepferdchen bekommen übrigens die Papas die Babys.'),
 ('unterwegs-strand-mit-tunnel.jpg','Eine Straße verschwindet','Ganz unten liegt ein kleiner Strand mit weißen Sonnenschirmen. Und daneben läuft eine Straße mitten in den Felsen hinein. Wo kommt sie wohl wieder heraus?'),
+('unterwegs-damhirsch.jpg','Das kitzelt!','Ein Reh ist das nicht, sondern Damwild. Es sucht in Thadeos Hand nach Futter. Am besten hält man die Hand dabei ganz flach. Die weißen Flecken im Fell leuchten im Sommer besonders hell.'),
 ('unterwegs-papagei.jpg','Ein bunter Beifahrer','Dieser Papagei ist ein Ara. Er sitzt ganz ruhig auf Mamas Schulter und schaut sich ihre rosa Mütze an. Mit seinem krummen Schnabel kann er die härtesten Nüsse knacken.'),
 ('unterwegs-buddeln-am-meer.jpg','Erst mal buddeln','Schaufel, Eimer und ein Loch, in das immer wieder Wasser läuft. Mehr braucht ein guter Strandtag nicht.'),
 ('unterwegs-boot-schwimmweste.jpg','Weste an, Hut auf','Auf dem Boot gilt eine einfache Regel: erst die Schwimmweste, dann alles andere. Thadeo trägt dazu seinen Hut.'),
@@ -262,7 +276,12 @@ genua=[
 ('genua-riesenrad-rundblick.jpg','Einmal rundherum','Aus der Gondel sieht man den ganzen Hafen: Segelboote, Fähren und Häuser bis hinauf auf den Berg. Die weißen Arme unten gehören zu einem Aufzug, der wie eine Spinne aussieht. Er heißt Bigo.'),
 ('genua-bustour-bobo-angeschnallt.jpg','Bobo ist angeschnallt','Im Bus ohne Dach fährt der Wind mit. Bobo sitzt auf seinem eigenen Platz, und der Gurt ist zu. Sicher ist sicher.'),
 ('genua-bustour-ausblick.jpg','Fenster ohne Scheibe','Wo sonst Glas ist, sind hier nur zwei gelbe Stangen. So hört und riecht man die ganze Stadt: Roller, Kaffee und das Meer.'),
-('genua-strand-bagni.jpg','Der Hai passt auf','In Italien heißen die Strandbäder Bagni. Hier ist der Strand grau und voller kleiner Steine. Der Hai mit den großen Zähnen ist zum Glück nur eine Tasche.')],
+('genua-strand-bagni.jpg','Der Hai passt auf','In Italien heißen die Strandbäder Bagni. Hier ist der Strand grau und voller kleiner Steine. Der Hai mit den großen Zähnen ist zum Glück nur eine Tasche.'),
+'## museum|Im Museum',
+('genua-museum-maus.jpg','Eine Maus mit Koffer','Das ist Geronimo Stilton. Er trägt einen grünen Anzug und einen roten Schlips, und in Italien stehen seine Bücher in vielen Kinderzimmern. Unten steht auf Italienisch: Mach ein Selfie mit mir! Thadeo stand sofort daneben.'),
+('genua-museum-puzzle.jpg','Ein Puzzle ohne Schachtel','Auf diesem Bildschirm schiebt man die Teile mit den Fingern hin und her. Thadeo braucht dafür beide Hände. Auf dem Schirm daneben ist ein Steuerrad. Was für ein Bild wird es wohl?'),
+'## noli|Ausflug nach Noli',
+('ligurien-noli.jpg','Eine Burg auf dem Berg','In Noli liegen die Fischerboote am Strand, gleich neben den Palmen. Oben steht eine alte Burg, und ihre Mauer läuft den Hang hinunter bis in die Stadt. Früher war das kleine Noli ein eigenes Land mit eigenen Schiffen. Wie viele Türme zählt ihr?')],
 paris=[
 ('paris-eiffelturm.jpg','Zwei Eiffeltürme','Der große ist 330 Meter hoch. Der kleine passt in Thadeos Hände. Hält man ihn nah vor die Augen, sind auf einmal beide gleich groß. Probiert das mal mit einem Haus und eurem Daumen!'),
 ('paris-louvre.jpg','Die Pyramide aus Glas','Pyramiden stehen in Ägypten? Diese hier steht in Paris, mitten im Hof vom Louvre. Sie besteht aus über 600 Glasscheiben. Unter ihr geht es hinunter ins Museum.'),
@@ -303,7 +322,9 @@ bielsko=[
 berlin=[
 ('berlin-brandenburger-tor.jpg','Vier Pferde auf dem Tor','Die Ampel ist rot, also haben wir Zeit zum Gucken. Oben auf dem Brandenburger Tor steht ein Wagen mit vier grünen Pferden. Grün sind sie, weil Kupfer an der Luft mit den Jahren die Farbe wechselt.'),
 ('berlin-siegessaeule.jpg','Die goldene Frau im Abendlicht','Vorn der Camper, dahinter die Siegessäule. Ganz oben steht Viktoria. Die Berliner nennen sie Goldelse. Zusammen mit der Säule ist sie 67 Meter hoch.'),
-('berlin-goldelse-mit-dir.jpg','285 Stufen später','Geschafft! Einen Aufzug gibt es nicht, also sind wir im Kreis nach oben gestiegen. Jetzt steht die Goldelse direkt über uns. Man sieht sogar die Falten in ihrem Kleid.')],
+('berlin-goldelse-mit-dir.jpg','285 Stufen später','Geschafft! Einen Aufzug gibt es nicht, also sind wir im Kreis nach oben gestiegen. Jetzt steht die Goldelse direkt über uns. Man sieht sogar die Falten in ihrem Kleid.'),
+('berlin-siegessaeule-nah.jpg','Was glänzt da an der Säule?','Drei der goldenen Ringe bestehen aus alten Kanonenrohren. Schießen können sie nicht mehr, dafür glänzen sie in der Sonne. Die Goldelse obendrauf ist mehr als acht Meter groß.'),
+('berlin-muenze-kurbeln.jpg','Siebenmal kurbeln','Zahnräder, Streusel und eine lange Kurbel: Diese Maschine drückt ein neues Bild in eine kleine Münze. Dafür muss man siebenmal drehen. In Köln und in Wien haben wir auch schon solche Maschinen gefunden.')],
 wolfsburg=[
 ('wolfsburg-wer-lenkt.jpg','Ein Schild, das Fragen stellt','Wer lenkt Sie eigentlich? Das steht hier auf einem Wegweiser. Rechts am Wasser stehen riesige Buchstaben. Wir sehen sie nur von hinten. Könnt ihr das Wort trotzdem lesen?'),
 ('wolfsburg-loewe-an-der-tuer.jpg','Ein Löwe hält die Tür auf','Links steht ein rotes Haus mit lauter schwarzen Zacken, fast wie ein Drache. Rechts steht ein Löwe in Winterstiefeln. Wer von beiden ist wilder?'),

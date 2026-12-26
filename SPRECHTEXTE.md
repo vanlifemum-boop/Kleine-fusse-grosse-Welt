@@ -381,7 +381,20 @@ Thadeo: 2168 Zeichen, Mama: 16122 Zeichen, Bobo: 9977 Zeichen.
 
 # Bilderbuch auf den Seiten der Reiseziele
 
-Wird beim Antippen eines Bildes vorgelesen. Zusammen 52211 Zeichen.
+Wird beim Antippen eines Bildes vorgelesen. Zusammen 56181 Zeichen.
+
+## Bodensee
+
+| Dateiname | Text |
+|---|---|
+| `bodensee-moment-1.mp3` | Ein Schloss für die Ferien. Hinter uns schaut ein Turm aus den Bäumen. Er gehört zu Schloss Montfort in Langenargen. Ein König ließ es vor ungefähr 160 Jahren bauen, nur für den Sommer. Es steht so nah am See, dass man fast hineinspringen könnte. |
+| `bodensee-moment-2.mp3` | So groß ist der See!. Thadeo breitet die Arme aus, so weit er kann. Für den Bodensee reicht das nicht. Er ist der größte See in Deutschland. Und da drüben, auf der anderen Seite, liegt schon die Schweiz. |
+| `bodensee-moment-3.mp3` | Was ist hier verschieden?. Thadeo steht auf einem dicken Felsen am Ufer, und über dem See hängen graue Wolken. Schaut euch einmal seine Schuhe an. Einer ist blau, der andere rot. So gehören sie zusammen! |
+| `bodensee-moment-4.mp3` | Eine Kette aus Vögeln. Schaut genau hin: Über dem Wasser fliegen unzählige Vögel in einer langen Reihe. Ganz hinten steht ein hoher Berg, und auf dem liegt sogar im Juli noch Schnee. Wie viele Segelboote findet ihr? |
+| `bodensee-moment-5.mp3` | Eine Pfanne voller Löcher. Zwei Fische brutzeln über dem Feuer, und dicke Steine halten die Glut zusammen. Durch die Löcher zieht der Rauch, darum schmeckt der Fisch nach Lagerfeuer. Feuer macht man nur dort, wo es erlaubt ist, und niemals ohne Erwachsene. |
+| `bodensee-moment-6.mp3` | Der schönste Tisch am See. Ein Stein ist der Tisch, eine Decke ist die Bank. Die Sonne malt noch einen letzten Streifen über das Ufer. Und im Wasser schwimmt sogar noch jemand. Seht ihr den kleinen Kopf? |
+| `bodensee-moment-7.mp3` | Wolken wie Zuckerwatte. Unten am See ist die Sonne schon weg, aber die Wolken leuchten noch. Sie sind so hoch oben, dass das Licht sie länger erreicht. Darunter liegen die blauen Berge. Wie viele Segelboote ruhen sich auf dem Wasser aus? |
+| `bodensee-moment-8.mp3` | Ein Zeppelin zum Klettern. In Friedrichshafen wurden früher die großen Zeppeline gebaut. Dieser hier fliegt nicht. Dafür hat er eine Rutsche, eine Leiter und sogar Propeller. Wohin würdet ihr mit ihm reisen? |
 
 ## Legoland
 
@@ -439,14 +452,15 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 52211 Zeichen.
 |---|---|
 | `wien-moment-1.mp3` | Ein Haus ohne Lineal. Blau, Gelb, Rot und Weiß: Hier sieht jede Wohnung anders aus. Der Künstler Friedensreich Hundertwasser mochte keine geraden Linien. Darum schlängeln sich sogar die Streifen zwischen den Stockwerken. Welches Fenster wäre eures? |
 | `wien-moment-2.mp3` | Mit dem Kopf am Dach. Gleich hinter dem Gitter beginnt das Dach vom Stephansdom. Es besteht aus ungefähr 230.000 bunten Ziegeln, wie ein riesiges Puzzle. Links über Mamas Mütze versteckt sich ein Adler. Findet ihr ihn? |
-| `wien-moment-3.mp3` | Schwer wie vier Elefanten. Die Pummerin ist die größte Glocke in ganz Österreich. Lest mal auf der Tafel nach: Sie ist mehr als drei Meter hoch und wiegt über 20.000 Kilogramm. Und sie singt immer nur einen Ton, das C. |
-| `wien-moment-4.mp3` | Zehnmal kurbeln. In diesem Automaten wird eine kleine Kupfermünze platt gedrückt. Danach ist ein Bild vom Stephansdom darauf. Dafür muss man die Kurbel zehnmal herumdrehen. Thadeo stemmt sich mit aller Kraft dagegen. |
-| `wien-moment-5.mp3` | Wer ist der rote Kopf?. Es ist nur ein Schatten, und trotzdem erkennt man ihn am Zopf: Wolfgang Amadeus Mozart. In Salzburg kam er zur Welt. In diesem Haus in Wien hat er später gewohnt und Musik geschrieben. |
-| `wien-moment-6.mp3` | Wohin zeigt die Hand?. Diese rote Hand ist größer als die Autos dahinter und hat ganz viele Löcher. Der Finger zeigt genau auf einen Baum. Was könnte dort versteckt sein? |
-| `wien-moment-7.mp3` | Laufen auf einer Hand. Gleich daneben liegt noch eine Hand, diesmal flach wie ein Tisch. Man kann darauf herumlaufen und sich sogar an den Daumen lehnen. Thadeo hüpft gerade auf einem Bein. |
-| `wien-moment-8.mp3` | Eine Treppe wie ein Flickenteppich. Gelbe Steine, rote Steine und dazwischen ein blauer Streifen: Keine Stufe sieht aus wie die andere. Thadeo flitzt so schnell herunter, dass die Kamera kaum mitkommt. |
-| `wien-moment-9.mp3` | Ein Haus im Schachbrettkleid. Auch dieses Haus hat Hundertwasser gestaltet. Es ist ein Museum. Unten steht eine Säule, die aussieht wie bunte Perlen übereinander. Eine davon glänzt wie ein Spiegel. |
-| `wien-moment-10.mp3` | Eine Nixe an der Hauswand. Sie schwimmt im Kreis, und das Wasser dreht sich mit. Solche kleinen Bilder übersieht man leicht, wenn man nur geradeaus schaut. Thadeo hat genau hingeguckt. |
+| `wien-moment-3.mp3` | Ein Dom zum Umrunden. Der Stephansdom ist so hoch, dass er kaum auf ein Foto passt. Darum steht gleich daneben ein kleiner aus Metall. Thadeo mit der Elefantenmütze schaut ihn sich ganz genau an. Entdeckt ihr das Zickzack auf dem Dach? |
+| `wien-moment-4.mp3` | Schwer wie vier Elefanten. Die Pummerin ist die größte Glocke in ganz Österreich. Lest mal auf der Tafel nach: Sie ist mehr als drei Meter hoch und wiegt über 20.000 Kilogramm. Und sie singt immer nur einen Ton, das C. |
+| `wien-moment-5.mp3` | Zehnmal kurbeln. In diesem Automaten wird eine kleine Kupfermünze platt gedrückt. Danach ist ein Bild vom Stephansdom darauf. Dafür muss man die Kurbel zehnmal herumdrehen. Thadeo stemmt sich mit aller Kraft dagegen. |
+| `wien-moment-6.mp3` | Wer ist der rote Kopf?. Es ist nur ein Schatten, und trotzdem erkennt man ihn am Zopf: Wolfgang Amadeus Mozart. In Salzburg kam er zur Welt. In diesem Haus in Wien hat er später gewohnt und Musik geschrieben. |
+| `wien-moment-7.mp3` | Wohin zeigt die Hand?. Diese rote Hand ist größer als die Autos dahinter und hat ganz viele Löcher. Der Finger zeigt genau auf einen Baum. Was könnte dort versteckt sein? |
+| `wien-moment-8.mp3` | Laufen auf einer Hand. Gleich daneben liegt noch eine Hand, diesmal flach wie ein Tisch. Man kann darauf herumlaufen und sich sogar an den Daumen lehnen. Thadeo hüpft gerade auf einem Bein. |
+| `wien-moment-9.mp3` | Eine Treppe wie ein Flickenteppich. Gelbe Steine, rote Steine und dazwischen ein blauer Streifen: Keine Stufe sieht aus wie die andere. Thadeo flitzt so schnell herunter, dass die Kamera kaum mitkommt. |
+| `wien-moment-10.mp3` | Ein Haus im Schachbrettkleid. Auch dieses Haus hat Hundertwasser gestaltet. Es ist ein Museum. Unten steht eine Säule, die aussieht wie bunte Perlen übereinander. Eine davon glänzt wie ein Spiegel. |
+| `wien-moment-11.mp3` | Eine Nixe an der Hauswand. Sie schwimmt im Kreis, und das Wasser dreht sich mit. Solche kleinen Bilder übersieht man leicht, wenn man nur geradeaus schaut. Thadeo hat genau hingeguckt. |
 
 ## Danzig
 
@@ -509,8 +523,10 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 52211 Zeichen.
 | `koeln-moment-4.mp3` | Der Guckloch-Orden. Im Karneval bekommt man Orden zum Umhängen. Durch diesen hier kann man sogar hindurchschauen. Ein Auge zu, das andere ans Loch, und der Beutel für die Kamelle ist offen. |
 | `koeln-moment-5.mp3` | Ein Engel und ein gelber Freund. Mama trägt einen Heiligenschein aus Federn, Thadeo ist von oben bis unten gelb. Im Karneval darf jeder sein, was er will. Dazu ruft man: Kölle Alaaf! |
 | `koeln-moment-6.mp3` | Zwei Spitzen über den Bäumen. Von hier oben schauen nur die zwei Türme aus den Bäumen heraus. Sie sind 157 Meter hoch. An diesem Dom wurde über 600 Jahre lang gebaut. |
-| `koeln-moment-7.mp3` | Aus fünf Cent wird ein Dom. Vorn am Dom steht eine Maschine mit Zahnrädern und Kurbel. Oben kommt ein Fünf-Cent-Stück hinein. Dann kurbeln, kurbeln, kurbeln, und zwei Walzen drücken ein neues Bild hinein. Heraus fällt eine ovale Münze. Findet ihr sie? Der Hase mit dem Zylinder hält sie schon in den Händen. |
-| `koeln-moment-8.mp3` | Alles ein bisschen schief. Der Dom ist gar nicht schief, Mama hat nur das Telefon schräg gehalten. Neben den zwei Spitzen steht noch eine Kirche mit einem dicken Turm. Sie heißt Groß St. Martin. Wie viele Schiffe zählt ihr auf dem Rhein? |
+| `koeln-moment-7.mp3` | Hoch oben hängt ein Gerüst. Seht ihr es am linken Turm? Der Dom ist so groß, dass immer irgendwo etwas repariert wird. Dafür hat er sogar seine eigene Werkstatt, die Dombauhütte. |
+| `koeln-moment-8.mp3` | Immer der Linie nach. Im Boden steckt eine Schiene aus Eisen, und sie führt genau auf den Dom zu. Ein Zug fährt hier nicht. Der Künstler Dani Karavan hat den ganzen Platz gestaltet, mit Schienen, Steinen und Bäumen. Wer kann auf der Linie balancieren? |
+| `koeln-moment-9.mp3` | Aus fünf Cent wird ein Dom. Vorn am Dom steht eine Maschine mit Zahnrädern und Kurbel. Oben kommt ein Fünf-Cent-Stück hinein. Dann kurbeln, kurbeln, kurbeln, und zwei Walzen drücken ein neues Bild hinein. Heraus fällt eine ovale Münze. Findet ihr sie? Der Hase mit dem Zylinder hält sie schon in den Händen. |
+| `koeln-moment-10.mp3` | Alles ein bisschen schief. Der Dom ist gar nicht schief, Mama hat nur das Telefon schräg gehalten. Neben den zwei Spitzen steht noch eine Kirche mit einem dicken Turm. Sie heißt Groß St. Martin. Wie viele Schiffe zählt ihr auf dem Rhein? |
 
 ## Salzburg
 
@@ -540,9 +556,10 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 52211 Zeichen.
 | Dateiname | Text |
 |---|---|
 | `drachenfels-moment-1.mp3` | Der Löwe auf dem Felsen. Thadeo sitzt oben an der alten Burgmauer, mit Löwenmütze. Die Burg ist mehr als 850 Jahre alt. Von ihr steht nur noch ein Rest, aber der ist ziemlich dick. |
-| `drachenfels-moment-2.mp3` | Der Rhein von oben. Unten liegt der Rhein, und mitten im Fluss schwimmt eine Insel. Von hier aus sehen die Schiffe aus wie Spielzeug in der Badewanne. |
-| `drachenfels-moment-3.mp3` | Ein Schloss zwischen den Zweigen. Das ist Schloss Drachenburg. Es sieht aus wie aus der Ritterzeit, ist aber erst ungefähr 140 Jahre alt. In nur zwei Jahren war es fertig. Der Mann, der es bauen ließ, hat nie darin gewohnt! Wie viele Türmchen zählt ihr? |
-| `drachenfels-moment-4.mp3` | Ein Drache im Fenster. Dieses bunte Fenster ist drinnen in Schloss Drachenburg. Es gehört zu einer uralten Heldensage, den Nibelungen. Unten liegt der Drache mit offenem Maul. Findet ihr auch seine Krallen? |
+| `drachenfels-moment-2.mp3` | Da liegt er!. In der Drachenhöhle ruht ein Drache aus Stein. Er ist länger als ein Bus und liegt schon seit 1933 hier. Sein Maul reicht bis ans Wasser. Thadeo bleibt lieber auf der anderen Seite. Zählt ihr die Zacken auf dem Rücken? |
+| `drachenfels-moment-3.mp3` | Der Rhein von oben. Unten liegt der Rhein, und mitten im Fluss schwimmt eine Insel. Von hier aus sehen die Schiffe aus wie Spielzeug in der Badewanne. |
+| `drachenfels-moment-4.mp3` | Ein Schloss zwischen den Zweigen. Das ist Schloss Drachenburg. Es sieht aus wie aus der Ritterzeit, ist aber erst ungefähr 140 Jahre alt. In nur zwei Jahren war es fertig. Der Mann, der es bauen ließ, hat nie darin gewohnt! Wie viele Türmchen zählt ihr? |
+| `drachenfels-moment-5.mp3` | Ein Drache im Fenster. Dieses bunte Fenster ist drinnen in Schloss Drachenburg. Es gehört zu einer uralten Heldensage, den Nibelungen. Unten liegt der Drache mit offenem Maul. Findet ihr auch seine Krallen? |
 
 ## Metz
 
@@ -616,10 +633,11 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 52211 Zeichen.
 | `camper-moment-28.mp3` | Größer als jeder Camper. In Świebodzin in Polen steht eine riesige Christusfigur. Sie ist 33 Meter hoch, und die goldene Krone kommt noch obendrauf. Daneben sieht sogar ein Camper aus wie ein Spielzeugauto. |
 | `camper-moment-29.mp3` | Das Seepferdchen fährt mit. Am Spiegel baumelt ein Seepferdchen aus Holz, und gleich neben der Straße beginnt das Meer. Bei jeder Kurve schaukelt es ein bisschen. Bei den Seepferdchen bekommen übrigens die Papas die Babys. |
 | `camper-moment-30.mp3` | Eine Straße verschwindet. Ganz unten liegt ein kleiner Strand mit weißen Sonnenschirmen. Und daneben läuft eine Straße mitten in den Felsen hinein. Wo kommt sie wohl wieder heraus? |
-| `camper-moment-31.mp3` | Ein bunter Beifahrer. Dieser Papagei ist ein Ara. Er sitzt ganz ruhig auf Mamas Schulter und schaut sich ihre rosa Mütze an. Mit seinem krummen Schnabel kann er die härtesten Nüsse knacken. |
-| `camper-moment-32.mp3` | Erst mal buddeln. Schaufel, Eimer und ein Loch, in das immer wieder Wasser läuft. Mehr braucht ein guter Strandtag nicht. |
-| `camper-moment-33.mp3` | Weste an, Hut auf. Auf dem Boot gilt eine einfache Regel: erst die Schwimmweste, dann alles andere. Thadeo trägt dazu seinen Hut. |
-| `camper-moment-34.mp3` | Das große rote W. Mitten auf dem Platz steht ein Buchstabe, der höher ist als alle Menschen. Welche Wörter mit W fallen euch ein? Wasser, Wolke, Wohnmobil … |
+| `camper-moment-31.mp3` | Das kitzelt!. Ein Reh ist das nicht, sondern Damwild. Es sucht in Thadeos Hand nach Futter. Am besten hält man die Hand dabei ganz flach. Die weißen Flecken im Fell leuchten im Sommer besonders hell. |
+| `camper-moment-32.mp3` | Ein bunter Beifahrer. Dieser Papagei ist ein Ara. Er sitzt ganz ruhig auf Mamas Schulter und schaut sich ihre rosa Mütze an. Mit seinem krummen Schnabel kann er die härtesten Nüsse knacken. |
+| `camper-moment-33.mp3` | Erst mal buddeln. Schaufel, Eimer und ein Loch, in das immer wieder Wasser läuft. Mehr braucht ein guter Strandtag nicht. |
+| `camper-moment-34.mp3` | Weste an, Hut auf. Auf dem Boot gilt eine einfache Regel: erst die Schwimmweste, dann alles andere. Thadeo trägt dazu seinen Hut. |
+| `camper-moment-35.mp3` | Das große rote W. Mitten auf dem Platz steht ein Buchstabe, der höher ist als alle Menschen. Welche Wörter mit W fallen euch ein? Wasser, Wolke, Wohnmobil … |
 
 ## Krakau
 
@@ -698,6 +716,9 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 52211 Zeichen.
 | `genua-moment-6.mp3` | Bobo ist angeschnallt. Im Bus ohne Dach fährt der Wind mit. Bobo sitzt auf seinem eigenen Platz, und der Gurt ist zu. Sicher ist sicher. |
 | `genua-moment-7.mp3` | Fenster ohne Scheibe. Wo sonst Glas ist, sind hier nur zwei gelbe Stangen. So hört und riecht man die ganze Stadt: Roller, Kaffee und das Meer. |
 | `genua-moment-8.mp3` | Der Hai passt auf. In Italien heißen die Strandbäder Bagni. Hier ist der Strand grau und voller kleiner Steine. Der Hai mit den großen Zähnen ist zum Glück nur eine Tasche. |
+| `genua-moment-9.mp3` | Eine Maus mit Koffer. Das ist Geronimo Stilton. Er trägt einen grünen Anzug und einen roten Schlips, und in Italien stehen seine Bücher in vielen Kinderzimmern. Unten steht auf Italienisch: Mach ein Selfie mit mir! Thadeo stand sofort daneben. |
+| `genua-moment-10.mp3` | Ein Puzzle ohne Schachtel. Auf diesem Bildschirm schiebt man die Teile mit den Fingern hin und her. Thadeo braucht dafür beide Hände. Auf dem Schirm daneben ist ein Steuerrad. Was für ein Bild wird es wohl? |
+| `genua-moment-11.mp3` | Eine Burg auf dem Berg. In Noli liegen die Fischerboote am Strand, gleich neben den Palmen. Oben steht eine alte Burg, und ihre Mauer läuft den Hang hinunter bis in die Stadt. Früher war das kleine Noli ein eigenes Land mit eigenen Schiffen. Wie viele Türme zählt ihr? |
 
 ## Paris
 
@@ -768,6 +789,8 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 52211 Zeichen.
 | `berlin-moment-1.mp3` | Vier Pferde auf dem Tor. Die Ampel ist rot, also haben wir Zeit zum Gucken. Oben auf dem Brandenburger Tor steht ein Wagen mit vier grünen Pferden. Grün sind sie, weil Kupfer an der Luft mit den Jahren die Farbe wechselt. |
 | `berlin-moment-2.mp3` | Die goldene Frau im Abendlicht. Vorn der Camper, dahinter die Siegessäule. Ganz oben steht Viktoria. Die Berliner nennen sie Goldelse. Zusammen mit der Säule ist sie 67 Meter hoch. |
 | `berlin-moment-3.mp3` | 285 Stufen später. Geschafft! Einen Aufzug gibt es nicht, also sind wir im Kreis nach oben gestiegen. Jetzt steht die Goldelse direkt über uns. Man sieht sogar die Falten in ihrem Kleid. |
+| `berlin-moment-4.mp3` | Was glänzt da an der Säule?. Drei der goldenen Ringe bestehen aus alten Kanonenrohren. Schießen können sie nicht mehr, dafür glänzen sie in der Sonne. Die Goldelse obendrauf ist mehr als acht Meter groß. |
+| `berlin-moment-5.mp3` | Siebenmal kurbeln. Zahnräder, Streusel und eine lange Kurbel: Diese Maschine drückt ein neues Bild in eine kleine Münze. Dafür muss man siebenmal drehen. In Köln und in Wien haben wir auch schon solche Maschinen gefunden. |
 
 ## Wolfsburg
 
