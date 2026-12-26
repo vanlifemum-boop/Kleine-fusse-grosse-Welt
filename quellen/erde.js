@@ -30,6 +30,8 @@ export async function erde(r,pfad='assets/erde/'){
   const scharf=()=>setz('tag',KLEIN?'erde-tag-mittel.webp':'erde-tag.webp').then(()=>setz('eu',`erde-europa${m_}.webp`)).then(()=>setz('nacht','erde-nacht.webp')),malerei=()=>Promise.all([setz('com',`comic${m_}.webp`),setz('ceu',`comic-europa${m_}.webp`)]);
   return{g,sonne,tages,sterne,comic,scharf,malerei};
 }
+// Heller Lichtsaum fuer Seiten, auf denen der Himmel hinter der Kugel durchscheint
+export function dunst(g){const m=g.children[1].material;m.blending=THREE.NormalBlending;m.fragmentShader='varying vec3 n,w;void main(){float i=clamp(-dot(normalize(n),normalize(cameraPosition-w))*3.1,0.,1.);gl_FragColor=vec4(1.,1.,1.,i*i*.75);}';m.needsUpdate=true}
 // Goldener Bogen zwischen zwei Orten, der sich zeichnen laesst
 export function bogen(a,b,hoch=1){const A=pos(...a,1),B=pos(...b,1),w=Math.max(.001,A.angleTo(B)),p=[];for(let i=0;i<=40;i++){const t=i/40;p.push(A.clone().multiplyScalar(Math.sin((1-t)*w)).add(B.clone().multiplyScalar(Math.sin(t*w))).divideScalar(Math.sin(w)).multiplyScalar(R+.008+Math.sin(Math.PI*t)*w*.55*hoch))}
   const c=new THREE.CatmullRomCurve3(p),m=new THREE.Mesh(new THREE.TubeGeometry(c,90,.009,8),new THREE.MeshBasicMaterial({color:'#ff5a45',transparent:true}));m.userData={c,n:m.geometry.index.count};return m}

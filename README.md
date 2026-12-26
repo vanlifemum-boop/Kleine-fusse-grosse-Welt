@@ -21,6 +21,8 @@ Danach `python3 werkzeug/bauen.py` ausführen. Das erzeugt alle HTML-Seiten neu,
 - Buchdeckel: Leinenfarbe (`farbe` in `daten.py`) plus goldene Linienzeichnung (`werkzeug/embleme.py`).
 - `quellen/film.js` steuert die Startseite und lädt `quellen/film3d.js` (Weltkugel) nach. `film3d.js`, `globus.js` (Weltkarte), `welt.js` (Thadeos Welt) und die gemeinsame Erde `erde.js` werden mit esbuild und three.js nach `assets/` gebündelt.
 - `assets/animation/` enthält die eigenen Zeichnungen und Modellblätter. `werkzeug/zeichnungen.py` legt sie passgenau auf die Fotos, `werkzeug/welt_bilder.py` rechnet daraus die Bilder für Thadeos Welt.
+- **Kinderbereich** (unten auf der Weltkarte): `quellen/kinderwelt.js`. Die 3D-Figuren baut `werkzeug/blender/figur.py thadeo|mama` in Blender aus den Modellblättern (Körpermaße in `masse.py`), die Wahrzeichen `werkzeug/blender/orte.py`, den Boden `werkzeug/planet.py`. Zum Weiterarbeiten in Blender liegen `mama.blend` und `thadeo.blend` mit Skelett und Bewegungen (Gehen, Stehen, Winken, Erzaehlen, Huepfen) in `assets/animation/blender/`.
+- **Bewegte Fotos**: `werkzeug/lebendig.py` macht aus eigenen Fotos kurze Schleifen (`assets/lebendig/`). Nur Wasser, Wolken und Blätter bewegen sich, Menschen bleiben unverändert. Ein Foto mit gleichnamigem Video wird auf jeder Seite automatisch bewegt.
 - `blender/erde_textur.py` erzeugt Erde und Landkarten (NASA Blue Marble, Natural Earth), `tuer_ebenen.py` die Ebenen des Titelbilds, `dioramen.py` die Ausmalbilder.
 
 ## Besucherzähler

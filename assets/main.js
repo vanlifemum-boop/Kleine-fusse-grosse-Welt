@@ -17,4 +17,11 @@ document.querySelectorAll('[data-stempelzahl]').forEach(function(x){x.textConten
 document.querySelectorAll('[data-stempeltext]').forEach(function(x){x.textContent=S.indexOf(x.closest('.stempel-holen').querySelector('[data-stempel]').dataset.stempel)>-1?'Gestempelt!':'Tippt auf den Stempel!'})}
 alle.forEach(function(x){if(x.hasAttribute('data-holen'))x.addEventListener('click',function(){var i=S.indexOf(x.dataset.stempel);if(i<0)S.push(x.dataset.stempel);else S.splice(i,1);try{localStorage.setItem('kfgw-stempel',JSON.stringify(S))}catch(e){}male()})});
 if(alle.length)male();
+// Fotos zum Leben erwecken: Sobald ein Foto zu sehen ist, wird das kleine Video geladen und nahtlos daruebergelegt
+var L=document.querySelectorAll('img[data-lebt]'),spar=(navigator.connection||{}).saveData||matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(L.length&&!spar&&'IntersectionObserver'in window){
+var io=new IntersectionObserver(function(E){E.forEach(function(e){var x=e.target;if(x.tagName==='VIDEO'){if(e.isIntersecting){var q=x.play();q&&q.catch(function(){})}else x.pause();return}
+if(!e.isIntersecting)return;io.unobserve(x);var v=document.createElement('video');v.muted=v.loop=v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.poster=x.currentSrc||x.src;v.className=(x.className+' lebt').trim();v.style.cssText=x.style.cssText;if(x.alt){v.setAttribute('role','img');v.setAttribute('aria-label',x.alt)}else v.setAttribute('aria-hidden','true');
+v.addEventListener('canplay',function f(){v.removeEventListener('canplay',f);if(x.parentNode){x.replaceWith(v);io.observe(v)}});v.preload='auto';v.src=x.dataset.lebt;v.load()})},{rootMargin:'15% 0px'});
+L.forEach(function(x){io.observe(x)})}
 })();
