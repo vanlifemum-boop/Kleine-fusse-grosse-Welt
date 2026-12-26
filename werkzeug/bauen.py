@@ -72,7 +72,14 @@ def lies(b):
         kap[-1][1].append(('p',l))
     b['kap']=[dict(t=k,id=slug(k),p=p,w=sum(len(x[1].split()) for x in p)) for k,p in kap if p]; b['w']=sum(k['w'] for k in b['kap']); b['min']=min_(b['w'])
 for b in BUECHER: lies(b)
-def buchkarte(b,gross=False): return f'''<a class="buch" href="{b['datei']}" style="--bf:{b['farbe']}"><span class="buch-koerper"><span class="buch-deckel"><span class="buch-titel">{e(b['titel']).replace('Auswanderermuseum','Auswanderer&shy;museum')}</span>{EMBLEM[b['id']]}<span class="buch-reihe">Thadeo &amp; Bobo</span></span></span><span class="buch-info"><strong>{e(b['titel']).replace('Auswanderermuseum','Auswanderer&shy;museum')}</strong><span>{e(b['unter'])}</span><span class="zeit">{b['min']} Min. Vorlesen · {Z[b['ort']]['name']}</span></span></a>'''
+BUCHCOVER={"genua-aquarium", "genua-auswanderermuseum", "genua-blaue-route", "genua-piratenschiff", "genua-rote-route", "pisa"}
+def buchkarte(b,gross=False):
+    slug=b['datei'].removeprefix('buch-').removesuffix('.html')
+    if slug in BUCHCOVER:
+        deckel=f'<span class="buch-deckel buch-deckel--bild"><img src="assets/buchcover/{slug}.webp" alt="Buchcover: {e(b["titel"])}" width="900" height="1200" loading="lazy" decoding="async"></span>'
+    else:
+        deckel=f'''<span class="buch-deckel"><span class="buch-titel">{e(b['titel']).replace('Auswanderermuseum','Auswanderer&shy;museum')}</span>{EMBLEM[b['id']]}<span class="buch-reihe">Thadeo &amp; Bobo</span></span>'''
+    return f'''<a class="buch" href="{b['datei']}" style="--bf:{b['farbe']}"><span class="buch-koerper">{deckel}</span><span class="buch-info"><strong>{e(b['titel']).replace('Auswanderermuseum','Auswanderer&shy;museum')}</strong><span>{e(b['unter'])}</span><span class="zeit">{b['min']} Min. Vorlesen · {Z[b['ort']]['name']}</span></span></a>'''
 for i,b in enumerate(BUECHER):
     n=BUECHER[(i+1)%len(BUECHER)]; z=Z[b['ort']]; body=''
     for k in b['kap']: body+=f'<section class="kapitel" id="{k["id"]}"><h2>{inline(k["t"])}</h2><p class="kap-zeit">{min_(k["w"])} Min.</p>'+''.join(f'<p>{inline(x)}</p>' if a=='p' else f'<aside class="factbox">{inline(x)}</aside>' for a,x in k['p'])+'</section>'
