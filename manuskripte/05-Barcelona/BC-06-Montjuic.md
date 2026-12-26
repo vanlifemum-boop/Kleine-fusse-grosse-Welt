@@ -41,17 +41,17 @@ Er legte die drei Karten in diese Reihenfolge: Stadt ganz vorn, Hafen dahinter, 
 
 Mama fragte: „Und wenn keiner davon hilft?“
 
-„Dann sage ich Stopp, bevor wir einsteigen. Oder an einer Station.“
+„Dann sage ich Stopp, bevor wir einsteigen. Bis zum Schloss hält die Kabine nicht mehr an.“
 
-Die Möglichkeit, nicht fahren zu müssen, machte die Entscheidung leichter. Thadeo prüfte den Gurt von Bobos Schlaufe selbst und bat Mama anschließend um eine zweite Kontrolle.
+Die Möglichkeit, nicht fahren zu müssen, machte die Entscheidung leichter. Thadeo prüfte selbst, ob Bobo fest im Rucksack saß, und bat Mama anschließend um eine zweite Kontrolle.
 
-Bobo wurde in der Trageschlaufe gesichert. Heute durfte keine Pfote über den Rand einer Tasche hängen.
+Nur Bobos Kopf schaute heraus. Heute durfte keine Pfote über den Rand hängen.
 
 ## Eine Kabine mit durchsichtigem Rand
 
 Die Türen schlossen sich. Die Kabine setzte sich sanft in Bewegung.
 
-Thadeo stand mit beiden Füßen fest und blickte zunächst geradeaus. Der nächste Stützturm war sein erster Punkt. Dahinter sah er Bäume und den Hang.
+Thadeo saß auf der Bank, stellte beide Füße fest auf den Boden und blickte zunächst geradeaus. Der nächste Stützturm war sein erster Punkt. Dahinter sah er Bäume und den Hang.
 
 Als die Kabine höher stieg, wurde die Station kleiner.
 
@@ -59,9 +59,9 @@ Als die Kabine höher stieg, wurde die Station kleiner.
 
 „Flatterig. Aber nicht Stopp.“
 
-Er legte eine Hand auf Bobo und die andere an die Haltestange.
+Er legte eine Hand auf Bobo und die andere neben sich auf die Sitzbank.
 
-Das Tragseil und die technischen Bauteile über ihnen hielten und führten die Kabine. Ein weiteres Seilsystem sorgte für ihre Bewegung. An den Stützen wechselte das Rollgeräusch kurz.
+Eine kräftige Klemme über ihnen hielt die Kabine am Stahlseil fest. Dieses eine Seil trug die Kabine und zog sie zugleich den Hang hinauf. An den Stützen wechselte das Rollgeräusch kurz.
 
 *Sssss – rrrr – sssss.*
 
@@ -109,7 +109,7 @@ Dieses Mal fand er den Schatten ihrer Kabine. Er wanderte über Bäume und Boden
 
 „Aber nur, weil unsere echte Kabine und die Sonne da sind.“
 
-Als die Station näher kam, wusste Thadeo, dass er weiterfahren wollte. Nicht weil die Höhe plötzlich verschwunden war, sondern weil er Geräusch, Blick und Körpergefühl einzeln beobachten konnte.
+Als die Kabine ohne Halt durch die mittlere Station glitt, wusste Thadeo, dass er gern bis oben fuhr. Nicht weil die Höhe plötzlich verschwunden war, sondern weil er Geräusch, Blick und Körpergefühl einzeln beobachten konnte.
 
 ## Der Hafen wird zur Zeichnung
 
@@ -323,7 +323,7 @@ Auf dem Rückweg zum Hafen führte ihr Weg zum Port Vell. Dort lag das Aquarium 
 
 „Welche Lebensräume es zeigt. In Genua haben wir Tiere aus vielen Weltregionen gesehen. Hier möchte ich besonders das Mittelmeer kennenlernen.“
 
-Bobo schaute aus der Trageschlaufe in Richtung des Wassers.
+Bobo schaute aus dem Rucksack in Richtung des Wassers.
 
 „Und diesmal gehen wir unter den Haien durch, ohne in einer Seilbahn zu sitzen.“
 

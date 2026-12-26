@@ -21,7 +21,7 @@ Hinter der Pyramide zogen sich die hellen Fassaden des Louvre weit um den Hof. D
 
 Sie gingen durch den vorgesehenen Eingang. Unter der Pyramide wurde das Licht weich und weiß. Treppen führten in mehrere Richtungen. Menschen blieben vor Plänen stehen, drehten sich um, gingen wieder zurück. Stimmen mischten sich zu einem tiefen Summen.
 
-Thadeo hielt Bobo in der Trageschlaufe und betrachtete den Museumsplan. Die drei Werke lagen nicht nebeneinander. Linien, Räume und Treppen trennten sie.
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Thadeo betrachtete den Museumsplan. Die drei Werke lagen nicht nebeneinander. Linien, Räume und Treppen trennten sie.
 
 „Meine große Frage ist heute nicht nur, warum die Mona Lisa lächelt“, sagte er. „Ich will wissen, wie man in so einem Museum wirklich etwas findet.“
 
@@ -219,7 +219,7 @@ Er zeichnete die fehlende Fortsetzung gestrichelt. Eine durchgezogene Linie bede
 
 ## Bobos eigene Galerie
 
-In einem ruhigeren Flur holte Thadeo Bobo kurz aus der Schlaufe. „Du darfst jetzt deine Lieblingsentdeckung wählen“, sagte er.
+In einem ruhigeren Flur holte Thadeo Bobo kurz aus dem Rucksack. „Du darfst jetzt deine Lieblingsentdeckung wählen“, sagte er.
 
 Natürlich antwortete der Teddy nicht. Thadeo hielt ihn nacheinander vor die drei kleinen Zeichnungen auf seiner Karte.
 

@@ -11,7 +11,7 @@
 
 Mama sah die Marktstände entlang. „Ich sehe viele Tulpenbilder.“
 
-Thadeo blieb stehen. Auf Tüten, Dosen, Magneten und Schildern leuchteten rote, gelbe, violette und gestreifte Blüten. Dazwischen standen Sträuße, Zwiebeln, Samenpäckchen und Andenken.
+Thadeo blieb stehen. Auf Tüten, Dosen, Magneten und Schildern leuchteten rote, gelbe, violette und gestreifte Blüten. Dazwischen lagen Zwiebeln, Samenpäckchen, Holztulpen und Andenken.
 
 „Dann sehe ich hundert Möglichkeiten für Tulpen“, verbesserte er sich.
 
@@ -65,7 +65,7 @@ Meike erklärte, dass nicht jedes unterirdische Speicherorgan botanisch gleich w
 
 „Dann frage ich nach der genauen Pflanzenart und vertraue nicht nur einer runden Form“, sagte Thadeo.
 
-Er roch an einer Schnittblume erst, nachdem Meike es erlaubt hatte. Der Duft war viel schwächer als das große Bild an der Tüte vermuten ließ. Bilder konnten Farbe zeigen, aber keinen verlässlichen Duft liefern.
+Er roch an einer der wenigen echten Blüten erst, nachdem Meike es erlaubt hatte. Der Duft war viel schwächer als das große Bild an der Tüte vermuten ließ. Bilder konnten Farbe zeigen, aber keinen verlässlichen Duft liefern.
 
 Eine Frau am Stand hatte zugehört. Sie hieß Dr. Asha Raman und arbeitete in einem botanischen Garten. Sie half ihm, den Lebenslauf einer Tulpe als Kreis zu zeichnen. Nach der Blüte konnte die Pflanze über ihre grünen Blätter weiter Energie aufnehmen. Die Blätter waren also nicht bloß Verpackung unter der bunten Hauptsache. Sie gehörten zur Versorgung. Später zog sich die Pflanze zurück; unter passenden Bedingungen konnte die Zwiebel eine Ruhephase durchlaufen und in einer neuen Saison wieder austreiben.
 
@@ -159,7 +159,7 @@ Bobo bekam im Heft einen winzigen Koffer. Darauf stand nicht **Tulpe**, sondern 
 
 ## Blüten sind Arbeit und Reise
 
-Thadeo betrachtete die frischen Sträuße. Manche Blumen konnten in den Niederlanden angebaut worden sein, andere aus weiteren Entfernungen kommen. Er wollte nicht aus dem Aussehen auf die Herkunft schließen.
+Thadeo betrachtete ein altes Foto vom Markt mit frischen Sträußen. Früher waren sie hier viel häufiger verkauft worden. Manche Blumen konnten in den Niederlanden angebaut worden sein, andere aus weiteren Entfernungen kommen. Er wollte nicht aus dem Aussehen auf die Herkunft schließen.
 
 Meike zeigte ihm, wo bei einer konkreten Ware Informationen standen, soweit sie für Kundinnen und Kunden angegeben waren. Herkunft, Saison, Anbauweise, Kühlung und Transport beeinflussten die Reise einer Schnittblume. Ein Strauß erschien nicht über Nacht aus einem bunten Nichts.
 
@@ -177,7 +177,7 @@ Meike lobte die genaue Formulierung. Sie zeigte ihm, dass Kundinnen und Kunden F
 
 Dr. Raman ergänzte, dass auch Lebensdauer, Anbaubedingungen, Transportart und Umgang nach dem Kauf mitzählten. Eine Pflanze im passenden Standort konnte lange wachsen; eine Schnittblume hatte eine andere Aufgabe und Lebensdauer.
 
-Thadeo wählte für Mama keine Blume aus einem Strauß, den sie unterwegs kaum versorgen konnten. Er zeichnete ihr stattdessen eine Beobachtungskarte mit drei Blütenformen vom Markt. Neben jede Form setzte er eine Frage nach Herkunft und Wachstum.
+Thadeo wählte für Mama keine Pflanze, die sie unterwegs kaum versorgen konnten. Er zeichnete ihr stattdessen eine Beobachtungskarte mit drei Blütenformen vom Markt. Neben jede Form setzte er eine Frage nach Herkunft und Wachstum.
 
 „Das Geschenk blüht nicht“, sagte Mama.
 

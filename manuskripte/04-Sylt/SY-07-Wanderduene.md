@@ -67,7 +67,7 @@ Sein erster und zweiter Beweis lagen zusammen: Wind bewegte einzelne Körner, un
 
 ## Vier Meter sind kein Schritt
 
-Auf einer Informationstafel stand, dass sich die Lister Wanderdünen im Mittel ungefähr vier Meter pro Jahr nach Osten bewegen können. Der genaue Weg war nicht in jedem Jahr und an jeder Stelle gleich. Wind, Feuchtigkeit, Form und Bewuchs spielten mit.
+Auf einer Informationstafel stand, dass sich die Lister Wanderdünen im Mittel ungefähr drei bis vier Meter pro Jahr nach Osten bewegen können. Der genaue Weg war nicht in jedem Jahr und an jeder Stelle gleich. Wind, Feuchtigkeit, Form und Bewuchs spielten mit.
 
 Thadeo breitete die Arme aus. Vier Meter waren ungefähr drei solcher Spannweiten.
 

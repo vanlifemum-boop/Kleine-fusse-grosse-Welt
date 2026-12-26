@@ -111,7 +111,7 @@ Thadeo zog die *erneuert*-Karte hervor. Er zeichnete zuerst keine Flamme. Stattd
 
 „Weil der Brand nicht die ganze Geschichte des Wiederaufbaus sein soll.“
 
-Viele Fachleute arbeiteten danach an der Kathedrale: Sie sicherten Mauern, untersuchten Steine, reinigten Oberflächen, fertigten Holzteile, restaurierten Kunst und setzten den Turmhelm wieder zusammen. Für manche Arbeiten nutzten sie alte Handwerkstechniken, unterstützt durch moderne Messungen und Sicherheitsverfahren.
+Viele Fachleute arbeiteten danach an der Kathedrale: Sie sicherten Mauern, untersuchten Steine, reinigten Oberflächen, fertigten Holzteile, restaurierten Kunst und bauten den Turmhelm nach altem Vorbild neu. Für manche Arbeiten nutzten sie alte Handwerkstechniken, unterstützt durch moderne Messungen und Sicherheitsverfahren.
 
 „Wiederaufbau heißt nicht, dass man einfach ein neues Dach aus einer Schachtel nimmt“, sagte Thadeo.
 

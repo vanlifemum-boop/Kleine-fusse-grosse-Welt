@@ -21,7 +21,7 @@ Er schnitt vier grüne Karten in verschiedene Formen: einen geraden Streifen fü
 
 „Dann wähle ich drei grüne Zimmer und lasse den Rest geschlossen.“
 
-Bobo kam in den Rucksack. Eine kleine Papierlupe hing an seiner Schlaufe. Sie vergrößerte nichts, zeigte aber, dass er heute offiziell Blattprüfer war.
+Bobo kam in den Rucksack. Außen daran hing eine kleine Papierlupe. Sie vergrößerte nichts, zeigte aber, dass er heute offiziell Blattprüfer war.
 
 ## Ein Eingang ohne Haustür
 

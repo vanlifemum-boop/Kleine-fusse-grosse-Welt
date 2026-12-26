@@ -179,7 +179,7 @@ Er suchte danach noch einen fünften Ort, obwohl der Auftrag längst erfüllt wa
 
 Auf seine Karte zeichnete er deshalb eine gestrichelte Linie. Was er gestern gelernt hatte, half ihm heute, mehr zu verstehen, als seine Augen allein zeigen konnten.
 
-Er setzte Bobo kurz auf den sicheren inneren Sims und richtete dessen Papierpfeile aus.
+Er nahm den Rucksack nach vorn und richtete Bobos Papierpfeile aus.
 
 „Vom Bus aus waren es einzelne Orte“, sagte Thadeo. „Von hier sind sie ein Muster.“
 

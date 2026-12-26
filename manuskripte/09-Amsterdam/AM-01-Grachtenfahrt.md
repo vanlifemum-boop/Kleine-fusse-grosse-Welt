@@ -25,7 +25,7 @@ Auf die erste Seite seines neuen Heftes schrieb er drei Fragen:
 2. Wie teilen sich Boote, Fahrräder und Menschen den knappen Platz?
 3. Woran erkennt man vom Wasser aus den richtigen Rückweg?
 
-Bobo saß in der Trageschlaufe. Um seinen Bauch hatte Thadeo ein schmales blaues Band gelegt.
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Um seinen Hals hatte Thadeo locker ein schmales blaues Band gelegt.
 
 „Bobo ist heute kein Kapitän“, erklärte er. „Er ist der Wasserfaden.“
 

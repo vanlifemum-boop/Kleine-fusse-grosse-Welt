@@ -115,7 +115,7 @@ Thadeo fügte seinem Entscheidungsnetz eine neue Station hinzu: **festhalten**. 
 
 „Ja. Archive sind Gedächtnisse, aber keine vollständigen Spiegel“, sagte Mama. „Dokumente können verloren gehen, absichtlich vernichtet werden oder nur die Sicht der Verwaltung wiedergeben.“
 
-Thadeo dachte an die Punkte außerhalb seines großen Kreises. Eine Marktträgerin, die nicht schreiben durfte oder deren Alltag niemand amtlich festhielt, hinterließ vielleicht weniger Spuren als ein Doge.
+Thadeo dachte an die Punkte außerhalb seines großen Kreises. Eine Marktträgerin, die nie schreiben gelernt hatte oder deren Alltag niemand amtlich festhielt, hinterließ vielleicht weniger Spuren als ein Doge.
 
 „Dann sind viele Akten nicht automatisch viele Stimmen.“
 
@@ -161,7 +161,7 @@ Thadeo dachte an seine Leitfrage. Recht und Strafe gehörten zur Macht des Palas
 
 ## Über die Brücke ins Gefängnis
 
-Der Weg führte zur Seufzerbrücke und in die sogenannten Neuen Gefängnisse auf der anderen Seite des Kanals. Diese Gefängnisanlage war ab dem späten 16. Jahrhundert geplant worden. Größere, hellere und luftigere Zellen sollten Bedingungen verbessern, doch nicht alle Räume erfüllten dieses Ziel. Manche blieben eng, dunkel oder bedrückend.
+Der Weg führte zur Seufzerbrücke und in die sogenannten Neuen Gefängnisse auf der anderen Seite des Kanals. Diese Gefängnisanlage war ab der Mitte des 16. Jahrhunderts geplant worden. Größere, hellere und luftigere Zellen sollten Bedingungen verbessern, doch nicht alle Räume erfüllten dieses Ziel. Manche blieben eng, dunkel oder bedrückend.
 
 Thadeo sah Holzverkleidungen und schwere Türen. Er sprach leiser, obwohl die früheren Gefangenen ihn nicht hören konnten.
 

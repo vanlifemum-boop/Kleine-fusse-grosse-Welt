@@ -22,7 +22,7 @@ Auf ihnen waren einfache Zeichen:
 
 „Der Plan ist die Hilfe. Die Zeichen sind das, was ich selbst erkenne.“
 
-Bobo saß in der Trageschlaufe. Thadeo hatte ihn bewusst nicht tief in den Rucksack gesteckt.
+Bobo saß im Rucksack. Thadeo hatte ihn bewusst nicht tief hineingesteckt, sein Kopf schaute oben heraus.
 
 „In den engen Gassen möchte ich wissen, wo Bobo ist, ohne anzuhalten.“
 
@@ -42,7 +42,7 @@ Er probierte es mit geschlossenen Augen. Vorn: Turm. Hinten: Mauer. Rechts: Plat
 
 „Mein Körper kann auch eine kleine Karte sein“, sagte er.
 
-Mama überprüfte mit ihm, ob keine Karte herausfallen konnte. Bobo saß so in der Trageschlaufe, dass Thadeo dessen Ohr mit dem Handrücken spürte.
+Mama überprüfte mit ihm, ob keine Karte herausfallen konnte. Bobo saß so im Rucksack, dass Thadeo dessen Ohr im Nacken spürte.
 
 „Und Bobo ist der feste Mittelpunkt“, sagte er.
 
@@ -62,7 +62,7 @@ Thadeo stellte sich so, dass er die ganze Fassade sehen konnte.
 
 „Ist sie wirklich mittelalterlich?“
 
-Mama las mit ihm die Information. Der Hauptbau der gotischen Kathedrale entstand über mehrere Jahrhunderte im Mittelalter. Die auffällige Hauptfassade wurde jedoch erst viel später im neugotischen Stil vollendet.
+Mama las mit ihm die Information. Der Hauptbau der gotischen Kathedrale entstand im Mittelalter in rund 150 Jahren. Die auffällige Hauptfassade wurde jedoch erst viel später im neugotischen Stil vollendet.
 
 „Neugotisch bedeutet später gebaut, aber mit Formen, die an Gotik erinnern?“
 
@@ -216,7 +216,7 @@ Er drehte die Karte mit der Brückenzeichnung um. Auch die neugotische Brücke h
 2. Was vermute ich daraus?
 3. Welche Quelle kann es bestätigen?
 
-Bobo schaute aus der Schlaufe auf die Karten. „Bobo würde bei seinem Fell auch falsch geschätzt“, sagte Thadeo. „Es sieht an manchen Stellen älter aus, weil ich es oft anfasse. Aber die Pfoten sind genauso alt wie die Ohren.“
+Bobo schaute aus dem Rucksack auf die Karten. „Bobo würde bei seinem Fell auch falsch geschätzt“, sagte Thadeo. „Es sieht an manchen Stellen älter aus, weil ich es oft anfasse. Aber die Pfoten sind genauso alt wie die Ohren.“
 
 „Abnutzung kann eine Spur sein“, sagte Mama, „aber allein noch kein genaues Datum.“
 
@@ -244,7 +244,7 @@ Sie gingen wenige Meter zum Platz zurück, an den Thadeo sich erinnerte. Dort wa
 
 „Das ist ein wichtiger Unterschied.“
 
-Bevor sie weitergingen, setzte sich Thadeo auf den Rand einer erlaubten Bankfläche. Er trank Wasser und nahm Bobo kurz aus der Schlaufe. Der Teddy lag quer auf seinen Knien, während Thadeo den Plan so drehte, dass die Gasse vor ihm nach oben zeigte.
+Bevor sie weitergingen, setzte sich Thadeo auf den Rand einer erlaubten Bankfläche. Er trank Wasser und nahm Bobo kurz aus dem Rucksack. Der Teddy lag quer auf seinen Knien, während Thadeo den Plan so drehte, dass die Gasse vor ihm nach oben zeigte.
 
 „Wenn ich die Karte passend zur Wirklichkeit halte, muss ich im Kopf weniger drehen“, sagte er.
 
@@ -252,7 +252,7 @@ Er zeigte Mama zuerst den letzten sicheren Platz, dann ihre vermutete Position u
 
 „Etwas länger“, sagte er. „Dafür weniger Abzweigungen.“
 
-Mama ließ ihn entscheiden. Als sie wieder aufstanden, führte Thadeo nicht schnell. An jeder Ecke suchte er erst den nächsten Straßennamen. Bobo kam zurück in die Schlaufe, und die Rückwegkarte blieb in Thadeos Hand.
+Mama ließ ihn entscheiden. Als sie wieder aufstanden, führte Thadeo nicht schnell. An jeder Ecke suchte er erst den nächsten Straßennamen. Bobo kam zurück in den Rucksack, und die Rückwegkarte blieb in Thadeos Hand.
 
 Kurz darauf tauchte der Turm wieder über den Dächern auf.
 

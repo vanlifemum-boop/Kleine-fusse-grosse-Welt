@@ -17,7 +17,7 @@ Mama hörte die Aufnahme mit ihm an. „Sie klingt ziemlich belebt.“
 
 „Deshalb ist meine Leitfrage: Gibt es überhaupt völlige Stille?“
 
-Bobo trug heute keine Kopfhörer. Thadeo wollte nicht so tun, als könne der Teddy hören. Stattdessen steckte an seiner Schlaufe eine Karte mit drei Lautstärkefeldern: grün für angenehm, gelb für Pause prüfen, rot für hinausgehen.
+Bobo trug heute keine Kopfhörer. Thadeo wollte nicht so tun, als könne der Teddy hören. Stattdessen steckte am Rucksack, gleich neben Bobos Kopf, eine Karte mit drei Lautstärkefeldern: grün für angenehm, gelb für Pause prüfen, rot für hinausgehen.
 
 Das Haus der Musik verteilte seine Klangwelten über vier Etagen. Thadeo wählte drei Aufträge: eine Schwingung fühlen, einen Klang verändern und eine Gruppe ohne Worte ordnen. Die letzte Aufgabe klang rätselhaft.
 

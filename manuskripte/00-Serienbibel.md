@@ -30,7 +30,7 @@ Diese Arbeitsbibel gilt für die Städtereihen Paris, Berlin, Hamburg, Sylt, Bar
 
 - Bobo ist ein Teddybär und Thadeos Trost- und Reisebegleiter.
 - Er spricht nicht wirklich. Thadeo kann spielerisch sagen, was Bobo wohl denkt.
-- Je nach Ausflug sitzt Bobo angeschnallt, im Rucksack oder in einer Trageschlaufe.
+- Bobo sitzt unterwegs in Thadeos Rucksack, und nur sein Kopf schaut heraus. Thadeo setzt ihn selbst hinein. In Auto und Bus darf Bobo angeschnallt neben Thadeo sitzen. Eine Trageschlaufe gibt es nicht.
 - Bobo erhält pro Band einen kleinen natürlichen Moment: Suchhilfe, Fotopartner, Ruheanker oder humorvolle Beobachtung.
 - Bobo darf nie absichtlich in Gefahr geraten oder als künstlicher Spannungstrick verloren gehen.
 

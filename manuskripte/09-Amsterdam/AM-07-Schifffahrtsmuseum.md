@@ -110,7 +110,7 @@ Kwame erklärte, dass heutige Forschung Karten mit anderen Quellen vergleicht: B
 
 In der Ausstellung *Shadows on the Atlantic* betrachtete Thadeo ein langes historisches Schiffsmodell. Solche Modelle konnten Bauform, Segel, Decks und Ausrüstung sichtbar machen. Doch ein Modell sprach nicht von selbst über die Erfahrungen der Menschen an Bord.
 
-Kwame erklärte in klaren Worten: Europäische Kolonialmächte, darunter die Niederlande, nutzten Schiffe für Eroberung, Handel und Gewalt. Im transatlantischen Versklavungshandel wurden Menschen in Westafrika entführt oder unter Gewalt in Gefangenschaft gebracht, auf Schiffen über den Atlantik verschleppt und in Amerika zur Arbeit gezwungen. Familien wurden getrennt. Menschen widersetzten sich auf verschiedene Weise, überlebten, bewahrten Wissen und schufen Gemeinschaften – unter Bedingungen, die andere ihnen mit Gewalt auferlegt hatten.
+Kwame erklärte in klaren Worten: Europäische Kolonialmächte, darunter die Niederlande, nutzten Schiffe für Eroberung, Handel und Gewalt. Im transatlantischen Versklavungshandel wurden Menschen in West- und Zentralafrika entführt oder unter Gewalt in Gefangenschaft gebracht, auf Schiffen über den Atlantik verschleppt und in Amerika zur Arbeit gezwungen. Familien wurden getrennt. Menschen widersetzten sich auf verschiedene Weise, überlebten, bewahrten Wissen und schufen Gemeinschaften – unter Bedingungen, die andere ihnen mit Gewalt auferlegt hatten.
 
 Thadeo wurde still. Er sah wieder auf das Modell.
 

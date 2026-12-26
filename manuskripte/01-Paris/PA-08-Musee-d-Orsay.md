@@ -9,7 +9,7 @@
 
 ## Ein Bahnhof ohne Reisekoffer
 
-Am Ufer der Seine stand ein langes, helles Gebäude mit einer gewaltigen Uhr an der Fassade. Unter dem Namen *Musée d’Orsay* konnte Thadeo noch ein anderes Wort lesen: *gare* bedeutete Bahnhof.
+Am Ufer der Seine stand ein langes, helles Gebäude mit zwei gewaltigen Uhren an der Fassade. Neben dem Namen *Musée d’Orsay* las Thadeo in seinem Faltblatt noch ein anderes Wort: *gare* bedeutete Bahnhof.
 
 „Ein Museum, das Bahnhof heißt“, sagte er. „Heute suche ich Zugspuren.“
 
@@ -25,7 +25,7 @@ Mama nickte. „Was ist deine Regel?“
 
 Der frühere Bahnhof war für die Pariser Weltausstellung von 1900 gebaut worden. Der Architekt Victor Laloux hatte hinter einer steinernen Fassade eine moderne Konstruktion aus Metall und Glas entworfen. Züge brachten Reisende nahe an das Stadtzentrum.
 
-Thadeo betrachtete die Uhr. Ein Bahnhof brauchte genaue Zeit, damit Abfahrten und Ankünfte zusammenpassten. Schon draußen hatte er seine erste Spur gefunden. Er zeichnete aber noch nichts. Er wollte prüfen, wie Zeit im Inneren aussah.
+Thadeo betrachtete die Uhren. Ein Bahnhof brauchte genaue Zeit, damit Abfahrten und Ankünfte zusammenpassten. Schon draußen hatte er seine erste Spur gefunden. Er zeichnete aber noch nichts. Er wollte prüfen, wie Zeit im Inneren aussah.
 
 ## Die Halle, in der früher Züge ankamen
 
@@ -141,7 +141,7 @@ Mama ergänzte nichts. Sie wartete, bis Thadeo die Figur von einer zweiten Seite
 
 ## Ein Bahnhof voller Rückkehr
 
-In einer Dokumentation zur Gebäudegeschichte entdeckte Thadeo ein Foto aus dem Frühjahr 1945. Die frühere Gare d’Orsay war damals ein Ankunftsort für Menschen, die nach dem Ende des Krieges aus Deutschland zurückkehrten – darunter befreite Gefangene, Deportierte und zur Arbeit gezwungene Menschen.
+In einer Dokumentation zur Gebäudegeschichte entdeckte Thadeo ein Foto aus dem Frühjahr 1945. Die frühere Gare d’Orsay war damals ein Ankunftsort für Menschen, die am Ende des Krieges aus Deutschland zurückkehrten – darunter befreite Gefangene, Deportierte und zur Arbeit gezwungene Menschen.
 
 Thadeo sah Gesichter, Gepäck und Helfende. Die Halle, die später Museum werden sollte, war für diese Menschen ein Ort zwischen schlimmer Gefangenschaft und dem Weg nach Hause gewesen.
 
@@ -159,7 +159,7 @@ Eine Weile saßen Thadeo und Mama schweigend auf einer Bank. Bobo ruhte auf Thad
 
 ## Der Himmel über der Rhône
 
-Für sein drittes Kunstwerk suchte Thadeo ein Bild, in dem Zeit und Licht besonders deutlich wurden. Er fand Vincent van Goghs *Sternennacht über der Rhône*. Dunkles Blau füllte Himmel und Wasser. Sterne und Lampen spiegelten sich in gelben Linien. Zwei Menschen standen klein am Ufer.
+Für sein drittes Kunstwerk suchte Thadeo ein Bild, in dem Zeit und Licht besonders deutlich wurden. Er fand Vincent van Goghs *Sternennacht über der Rhône*. Dunkles Blau füllte Himmel und Wasser. Oben leuchteten Sterne, unten spiegelten sich Lampen in gelben Linien. Zwei Menschen standen klein am Ufer.
 
 „Es ist Nacht, aber das Bild ist nicht einfach schwarz“, sagte er.
 
@@ -199,7 +199,7 @@ Er sah auf die Zeiger. Seit ihrem ersten Besuch waren sie deutlich weitergewande
 
 Das galt für Uhren, für Gebäude und vielleicht auch für ihn. Am ersten Paris-Tag hatte er eine Pause erst gebraucht, als schon alles zu viel geworden war. Inzwischen plante er Pausen vorher und änderte Wege früher.
 
-Bobo kam zurück in den Rucksack. Thadeo prüfte den Verschluss. Dann setzte er sich noch einmal vor die Aussicht. Die Seine floss draußen unter mehreren Brücken hindurch. Auf dem anderen Ufer lag der Tuileriengarten, dahinter der Louvre.
+Bobo kam zurück in den Rucksack. Thadeo prüfte den Verschluss. Dann setzte er sich noch einmal vor die Aussicht. Die Seine floss draußen unter mehreren Brücken hindurch. Auf dem anderen Ufer lag der Tuileriengarten, rechts daneben der Louvre.
 
 ## Ein Gebäude mit zwei Leben – und mehr
 

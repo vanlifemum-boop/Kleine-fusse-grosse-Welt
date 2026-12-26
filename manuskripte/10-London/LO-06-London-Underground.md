@@ -19,7 +19,7 @@ Thadeo zeichnete drei kleine Netze. Im ersten markierte er Farben und Umstieg. I
 
 Seine Leitfrage lautete: **Wie hilft ein vereinfachter Plan durch ein echtes, ungleiches Netz – und für wen braucht es zusätzliche Karten?**
 
-Bobo kam in die Trageschlaufe. An seinen Bauch heftete Thadeo einen Papierkreis mit blauem Balken, ähnlich dem bekannten Underground-Zeichen, aber deutlich als eigene Zeichnung.
+Bobo kam in den Rucksack, nur sein Kopf schaute heraus. Außen an den Rucksack heftete Thadeo einen Papierkreis mit blauem Balken, ähnlich dem bekannten Underground-Zeichen, aber deutlich als eigene Zeichnung.
 
 „Du bist kein offizielles Stationsschild“, sagte er. „Du erinnerst nur an unseren Einstieg.“
 
@@ -197,7 +197,7 @@ Das war keine Niederlage. Ein Verkehrsnetz verband verschiedene Verkehrsmittel. 
 
 ## Ein Ausgang ist mehr als das Wort Exit
 
-An dieser Station folgte Thadeo nicht nur **Way out**. Mehrere Ausgänge führten zu verschiedenen Straßen. Er verglich den Buchstaben des Ausgangs mit dem Stadtplan. Der passende Weg ersparte ihnen oben eine zusätzliche Kreuzung.
+An dieser Station folgte Thadeo nicht nur **Way out**. Mehrere Ausgänge führten zu verschiedenen Straßen. Er verglich die Nummer des Ausgangs mit dem Stadtplan. Der passende Weg ersparte ihnen oben eine zusätzliche Kreuzung.
 
 Nach der Rolltreppe blendete Tageslicht. Straßenlärm ersetzte das Tunnelgeräusch, und Thadeo blieb zunächst an einer Wand stehen, ohne den Ausgang zu blockieren.
 

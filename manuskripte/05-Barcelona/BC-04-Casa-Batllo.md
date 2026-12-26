@@ -48,7 +48,7 @@ Die vierte Karte hielt er zuletzt hoch. Sie passte zu nichts, was man fotografie
 
 Bobo saß im Rucksack. An seiner Pfote hing jetzt der blaue Papierschnipsel aus dem Park Güell.
 
-Thadeo schob ihn tiefer unter die Schlaufe, damit er auf der belebten Straße sicher saß. „Heute bist du kein Drache“, sagte er zu Bobo. „Du bist mein Prüfpartner.“
+Thadeo schob ihn ein Stück tiefer, damit er auf der belebten Straße sicher saß. Nur der Kopf schaute noch heraus. „Heute bist du kein Drache“, sagte er zu Bobo. „Du bist mein Prüfpartner.“
 
 ## Kein neues Haus
 
@@ -292,7 +292,7 @@ Bobo lag auf dem blauen Papierschnipsel.
 
 Auf dem Rückweg gingen sie Richtung historisches Zentrum. Die Straßen wurden schmaler. Zwischen späteren Häusern tauchten alte Steine und Teile römischer Mauern auf.
 
-„Morgen wird es schwieriger“, sagte Thadeo. „Ein einzelnes Haus kann ich umrunden. In einem ganzen Viertel kann ich mich verirren.“
+„Morgen wird es schwieriger“, sagte Thadeo. „Ein einzelnes Haus kann ich von der Straße aus überblicken. In einem ganzen Viertel kann ich mich verirren.“
 
 Mama holte den Stadtplan heraus.
 

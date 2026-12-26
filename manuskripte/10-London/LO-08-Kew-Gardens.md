@@ -21,7 +21,7 @@ Seine Leitfrage lautete: **Wie kann eine Sammlung aus lebenden Pflanzen der Fors
 
 Für seinen Auftrag bekam er fünf Blattformen. Auf ihnen standen **Name**, **Herkunft**, **Pflege**, **Wissen** und **Beziehung**. An jedem Ort wollte er eine Verbindung zwischen mindestens zwei Blättern finden.
 
-Bobo saß in der Trageschlaufe. Thadeo heftete ihm kein echtes Blatt an. „Wir pflücken nicht für unsere Karte.“
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Thadeo heftete ihm kein echtes Blatt an. „Wir pflücken nicht für unsere Karte.“
 
 ## Ein botanischer Garten ist mehr als ein Park
 
@@ -43,17 +43,17 @@ Kew hatte sich seit dem 18. Jahrhundert von königlichen Gärten zu einer öffen
 
 Er setzte **Pflege** als drittes Blatt dazu. Ein lebender Bestand war nie fertig.
 
-## Im Palm House regnet es von den Scheiben
+## Ein Glashaus ohne Dschungelhitze
 
-Vor dem Palm House wölbten sich Glas und Eisen wie ein durchsichtiges Schiff. Das im 19. Jahrhundert errichtete Gewächshaus war selbst Teil der Geschichte von Technik und Gartenbau.
+Vor dem Temperate House standen Glas und Eisen wie ein riesiger, heller Palast. Der Architekt Decimus Burton hatte es entworfen. 1863 öffneten die ersten Teile, ganz fertig wurde es erst 1899. Es galt als das größte erhaltene Gewächshaus aus der Zeit von Königin Victoria und war selbst Teil der Geschichte von Technik und Gartenbau.
 
-Drinnen traf Thadeo warme, feuchte Luft. Von einem Blatt tropfte Wasser, und an den Scheiben sammelte sich Kondenswasser.
+Drinnen traf Thadeo keine heiße Dschungelluft. Es war mild und hell, und es roch nach Erde und Blättern.
 
-„Hier ist nicht plötzlich echtes Tropenklima“, sagte er.
+„Hier ist gar kein Tropenklima“, sagte er.
 
-Mama nickte. „Das Gewächshaus schafft ausgewählte Bedingungen für Pflanzen aus verschiedenen tropischen Regionen. Diese Regionen sind untereinander ebenfalls sehr verschieden.“
+Mama nickte. „Temperate heißt gemäßigt. Hier wachsen Pflanzen, die es nicht so heiß brauchen wie im Regenwald, aber keinen Frost vertragen. Sie kommen zum Beispiel aus Teilen von Afrika, Australien, Neuseeland, Amerika und Asien. Diese Regionen sind untereinander ebenfalls sehr verschieden.“
 
-Thadeo blieb auf dem Weg. Blätter ragten nahe heran, waren aber keine Einladung zum Anfassen.
+Thadeo blieb auf dem Weg. Blätter ragten nahe heran, waren aber keine Einladung zum Anfassen. Auf einem Schild las er, dass einige Arten in der freien Natur gar nicht mehr vorkamen. Es gab sie nur noch in Gärten wie diesem.
 
 Eine Gärtnerin prüfte eine Pflanze. Thadeo wartete, bis sie den Arbeitsgang beendet hatte, und fragte: „Wie wissen Sie, ob eine Pflanze mehr Wasser braucht?“
 
@@ -63,7 +63,7 @@ Thadeo verband **Pflege** mit **Wissen**. Er verglich zwei Blätter. Das größe
 
 „Pflege heißt beobachten und begründet reagieren“, sagte er. „Nicht allen dasselbe geben.“
 
-Die Feuchtigkeit wurde ihm bald zu viel. Er wählte den Ausgang, bevor sein Kopf sich anstrengte. Das obere Laufpodest ließ er aus. Eine Aussicht war keine Pflicht.
+Die vielen Stimmen unter dem Glasdach wurden ihm bald zu viel. Er wählte den Ausgang, bevor sein Kopf sich anstrengte. Die obere Galerie ließ er aus. Eine Aussicht war keine Pflicht.
 
 ## Ein Etikett ist die Biografie in Kurzform
 
@@ -141,7 +141,7 @@ Thadeo wollte kein Blatt zerreiben und daran riechen. Manche Pflanzen konnten Ha
 
 „Neugier braucht eine Erlaubnis“, sagte er.
 
-Bobo blieb bei den Baumwollfasern in seiner Trageschlaufe. Sein eigener Stoff war ebenfalls Teil einer Pflanzen- und Produktionsgeschichte, die Thadeo zu Hause am Etikett weiterverfolgen wollte.
+Bobo schaute bei den Baumwollfasern aus dem Rucksack. Sein eigener Stoff war ebenfalls Teil einer Pflanzen- und Produktionsgeschichte, die Thadeo zu Hause am Etikett weiterverfolgen wollte.
 
 ## Schutz außerhalb und innerhalb des Gartens
 
@@ -163,7 +163,7 @@ Auf **Herkunft** schrieb er: **Schutz soll dem Lebensraum und den Menschen dort 
 
 ## Ein Garten arbeitet auch im Winter
 
-Sie trafen die Gärtnerin aus dem Palm House später im Freien wieder. Sie prüfte eine junge Pflanze und befestigte einen Schutz, ohne den Stamm einzuschnüren.
+Sie trafen die Gärtnerin aus dem Temperate House später im Freien wieder. Sie prüfte eine junge Pflanze und befestigte einen Schutz, ohne den Stamm einzuschnüren.
 
 Thadeo fragte, welche Arbeit Besucher kaum sahen. Sie nannte Vermehrung, Schädlingskontrolle, Bodenpflege, Bewässerung, Datenerfassung, Baumsicherheit, Reparaturen und die Planung für Wetterextreme.
 
@@ -221,7 +221,7 @@ Recherchegrundlage:
 
 Vor Veröffentlichung prüfen:
 
-- das Palm House soll nach Presseberichten ab 2027 geräumt und mehrere Jahre saniert werden: Szene vor dem Druck prüfen, eventuell ins Temperate House verlegen
+- Szene spielt im Temperate House, weil das Palm House ab 2027 für mehrere Jahre saniert werden soll; Öffnung und Galerie vor dem Druck prüfen
 - aktuelle Pflanzenbestände, Beschriftungen, Wege, Gewächshauszugänge und Sperrungen
 - aktuelle Ausstellungen und Vermittlungsangebote zu kolonialer Geschichte
 - Zahlen zu lebenden, Herbarium- und Saatgutsammlungen sowie heutige Partnerregeln

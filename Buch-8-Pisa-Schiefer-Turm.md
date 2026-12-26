@@ -82,7 +82,7 @@ Thadeo betrachtete den Turm genauer und kniff die Augen zusammen. „Stimmt, er 
 
 „14.000 Tonnen? Wie viel ist das ungefähr?"
 
-„Das wäre in etwa so schwer wie 2.000 ausgewachsene Elefanten."
+„Das wäre ungefähr so schwer wie 3.000 ausgewachsene Elefanten."
 
 „Und trotzdem fällt er nicht um?"
 
@@ -98,11 +98,11 @@ Thadeo betrachtete den Turm genauer und kniff die Augen zusammen. „Stimmt, er 
 
 „Das schaffe ich."
 
-„Ganz oben hängen übrigens sieben große Glocken, jede auf einen anderen Ton gestimmt, wie eine kleine Musikskala. Die größte davon heißt Glocke des Heiligen Rainer, benannt nach dem Schutzheiligen von Pisa."
+„Ganz oben hängen übrigens sieben große Glocken, jede auf einen anderen Ton gestimmt, wie eine kleine Musikskala. Die größte davon heißt Assunta, das bedeutet Mariä Himmelfahrt. Eine andere ist nach dem heiligen Rainer benannt, dem Schutzheiligen von Pisa."
 
 „Läuten die auch heute noch?"
 
-„Nach der Restaurierung durften sie lange Zeit aus Sicherheitsgründen nicht mehr richtig läuten, weil man Angst hatte, die Erschütterungen könnten dem Turm schaden. Heute läuten sie wieder, aber sehr vorsichtig und nur zu besonderen Anlässen."
+„Ja, aber anders als früher. Sie schwingen nicht mehr hin und her, weil man Angst hatte, das Schaukeln könnte dem Turm schaden. Heute hängen die Glocken still, und kleine Hämmer schlagen sie von innen an."
 
 „Schade, ich hätte sie gerne mal laut gehört."
 
@@ -142,9 +142,9 @@ Direkt daneben stand ein rundes Gebäude mit einer besonderen Kuppel.
 
 „Das ist das Baptisterium, die Taufkapelle. Schau dir das Dach genau an – siehst du den Unterschied?"
 
-Thadeo kniff die Augen zusammen. „Eine Seite hat rote Dachziegel, die andere weiße."
+Thadeo kniff die Augen zusammen. „Eine Seite hat rote Dachziegel, die andere ist ganz grau."
 
-„Ganz genau beobachtet. Man erzählt sich, dass die Seite zum Meer hin mit widerstandsfähigeren Ziegeln gedeckt wurde, weil sie mehr Feuchtigkeit und Salz aushalten musste."
+„Ganz genau beobachtet. Die graue Seite ist mit Platten aus Blei gedeckt, die roten Ziegel zeigen zum Meer. Man erzählt sich, dass die Ziegel den feuchten, salzigen Wind besser aushalten."
 
 „Das Gebäude ist also praktisch für das Wetter gebaut, nicht nur für die Schönheit."
 
@@ -166,9 +166,9 @@ Am nördlichen Ende des Platzes erreichten sie ein langgestrecktes Gebäude mit 
 
 „Ein Friedhof mit Erde von so weit weg?"
 
-„So die Legende, ja. Innen gibt es wunderschöne alte Fresken an den Wänden, auch wenn manche davon im Zweiten Weltkrieg leider beschädigt wurden, als eine Bombe das Dach beschädigte."
+„So die Legende, ja. Innen gibt es wunderschöne alte Fresken an den Wänden, auch wenn manche davon im Zweiten Weltkrieg leider beschädigt wurden. Im Juli 1944 traf eine Granate das Dach, und es fing an zu brennen."
 
-„Wieder eine traurige Geschichte aus dem Krieg, wie bei der Brücke in Genua."
+„Wieder eine traurige Geschichte aus dem Krieg, wie bei der Via XX Settembre in Genua."
 
 „Leider haben viele historische Orte in Italien Spuren dieser schweren Zeit."
 
@@ -184,7 +184,7 @@ Am nördlichen Ende des Platzes erreichten sie ein langgestrecktes Gebäude mit 
 
 „Gibt es noch mehr zu sehen hier?", fragte Thadeo.
 
-„Ja, gleich zwei kleinere Museen. Das Museo dell'Opera del Duomo zeigt kirchliche Kunstschätze, alte Statuen und Gegenstände, die früher in der Kathedrale und am Turm selbst zu sehen waren, bevor man sie zum Schutz vor Wind und Wetter ins Museum brachte."
+„Ja, gleich zwei kleinere Museen. Das Museo dell'Opera del Duomo zeigt kirchliche Kunstschätze, alte Statuen und Gegenstände, die früher in und an den Gebäuden des Platzes zu sehen waren, bevor man sie zum Schutz vor Wind und Wetter ins Museum brachte."
 
 „Warum nimmt man die echten Sachen weg und stellt Kopien hin?"
 
@@ -192,7 +192,7 @@ Am nördlichen Ende des Platzes erreichten sie ein langgestrecktes Gebäude mit 
 
 „Das andere Museum?"
 
-„Das Museo delle Sinopie. Dort zeigt man die sogenannten Sinopien – das sind die ursprünglichen Vorzeichnungen, die Künstler früher unter die eigentlichen Fresken gemalt haben, bevor sie mit der finalen Malerei begannen. Nach der Bombenbeschädigung im Camposanto hat man einige dieser verborgenen Vorzeichnungen erst entdeckt."
+„Das Museo delle Sinopie. Dort zeigt man die sogenannten Sinopien – das sind die ursprünglichen Vorzeichnungen, die Künstler früher unter die eigentlichen Fresken gemalt haben, bevor sie mit der finalen Malerei begannen. Nach dem Brand im Camposanto hat man einige dieser verborgenen Vorzeichnungen erst entdeckt."
 
 „Also versteckte Zeichnungen unter den eigentlichen Bildern?"
 
@@ -202,11 +202,11 @@ Am nördlichen Ende des Platzes erreichten sie ein langgestrecktes Gebäude mit 
 
 „Wenn du magst, ja. Es ist meistens deutlich ruhiger dort drinnen als draußen auf dem Platz, mit den vielen Touristen. Manchmal ist es schön, sich nach so viel Trubel ein paar ruhige Minuten in einem Museum zu gönnen."
 
-Sie betraten das Museo dell'Opera del Duomo, wo es tatsächlich angenehm still war. In einer der ersten Vitrinen stand eine kunstvoll geschnitzte Steinfigur, die einst hoch oben am Turm gestanden hatte.
+Sie betraten das Museo dell'Opera del Duomo, wo es tatsächlich angenehm still war. In einer der ersten Vitrinen stand eine kunstvoll gemeißelte Steinfigur, die einst draußen am Baptisterium gestanden hatte.
 
-„Diese Figur stand früher ganz oben, an einer der Ecken?"
+„Diese Figur stand früher draußen, im Regen?"
 
-„Genau, viele der Originalskulpturen, die du am Turm oder an der Kathedrale siehst, sind heute schon Nachbildungen. Die echten, oft Jahrhunderte alten Originale stehen sicher geschützt hier drinnen."
+„Genau, viele der Figuren, die du draußen am Baptisterium siehst, sind heute schon Nachbildungen. Die echten, oft Jahrhunderte alten Originale stehen sicher geschützt hier drinnen."
 
 „Fast so, als würde das Museum die alten Originale vor der Zeit selbst beschützen."
 

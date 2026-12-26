@@ -11,7 +11,7 @@
 
 Schon auf dem Bahnsteig in Niebüll roch die Luft anders als zu Hause. Sie roch nach Regen, Metall und einer Spur Salz. Über den Gleisen jagten helle Wolken nach Norden. Eine Möwe stand auf einem Lampenmast und rief, als müsse sie allen Reisenden persönlich mitteilen, welcher Zug der richtige war.
 
-Thadeo hielt Bobo im Arm. Für die Fahrt hatte er den Teddy nicht tief in den Rucksack gesteckt. Bobo saß in der Trageschlaufe vor Thadeos Brust, sein Kopf schaute sicher über den Rand.
+Thadeo hatte Bobo selbst in den Rucksack gesetzt, aber nicht tief hinein. Der Teddykopf schaute oben heraus, damit Bobo auf der Fahrt alles sehen konnte.
 
 „Welchen Platz möchtest du?“, fragte Mama, als der Zug einfuhr. „Am Fenster, am Gang oder erst einmal dort, wo es etwas ruhiger ist?“
 
@@ -19,7 +19,7 @@ Thadeo sah durch die Scheiben. Auf der einen Seite würde später vielleicht die
 
 „Fenster rechts“, entschied er. „Dann kann Bobo auch hinaussehen.“
 
-Sie verstauten den Rucksack, setzten sich und legten eine gefaltete Karte auf den kleinen Tisch. Mama hatte mit einem blauen Punkt das Festland markiert und mit einem roten Punkt Westerland auf Sylt. Dazwischen verlief eine dünne schwarze Linie.
+Sie verstauten die Reisetaschen, setzten sich und legten eine gefaltete Karte auf den kleinen Tisch. Mama hatte mit einem blauen Punkt das Festland markiert und mit einem roten Punkt Westerland auf Sylt. Dazwischen verlief eine dünne schwarze Linie.
 
 „Ist das eine Brücke?“, fragte Thadeo.
 
@@ -165,7 +165,7 @@ Er entdeckte zuerst die Wolkenschatten. Dann sah er das Wasser in einem Priel la
 
 Thadeo öffnete einen Müsliriegel. Er aß langsam und schaute weiter hinaus. Das Licht wurde heller. Für einen Moment lagen die Wasserflächen wie zerbrochene Spiegel zwischen dem braunen Watt.
 
-Bobo lehnte an seiner Brust. Thadeo legte eine Hand auf den Teddy. Es war ein guter Augenblick, nichts erklären zu müssen.
+Bobos Kopf schaute neben ihm aus dem Rucksack. Thadeo legte eine Hand auf den Teddy. Es war ein guter Augenblick, nichts erklären zu müssen.
 
 ## Eine laute Begegnung
 
@@ -197,7 +197,7 @@ Die Hürde des Tages gehörte nun ebenfalls zu seiner Karte. Eine gute Karte zei
 
 Als der Zug langsamer wurde, nahm Thadeo die Kopfhörer ab. Der Wind war draußen geblieben. Im Wagen hörte er wieder leise Gespräche, das Rascheln einer Zeitung und das Klacken einer Trinkflasche.
 
-Er löste Bobo vorsichtig aus der Trageschlaufe und setzte ihn auf seinen Schoß. Mit beiden Händen hielt er ihn sicher. Bobos runde Nase zeigte zum Fenster.
+Er hob Bobo vorsichtig aus dem Rucksack und setzte ihn auf seinen Schoß. Mit beiden Händen hielt er ihn sicher. Bobos runde Nase zeigte zum Fenster.
 
 „Bobo glaubt jetzt, jede Insel habe einen Teddy-Damm“, sagte Thadeo.
 
@@ -213,7 +213,7 @@ Sie hielten Ausschau nach einem Zeichen. Thadeo bemerkte zuerst, dass neben dem 
 
 „Jetzt“, sagte Thadeo. „Der Damm ist zu Ende.“
 
-Er setzte Bobo wieder in die Schlaufe. Sein Teddy war kein Messgerät und keine Landkarte. Aber während der vielen neuen Eindrücke war er etwas Vertrautes gewesen. Sein Fell fühlte sich noch genauso weich an wie vor der Reise.
+Er setzte Bobo wieder in den Rucksack. Sein Teddy war kein Messgerät und keine Landkarte. Aber während der vielen neuen Eindrücke war er etwas Vertrautes gewesen. Sein Fell fühlte sich noch genauso weich an wie vor der Reise.
 
 Thadeo atmete tief ein und aus. Sie waren auf Sylt.
 

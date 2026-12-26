@@ -23,7 +23,7 @@ Bobo bekam ein weißes Stoffband um den Bauch. „Noch ist es keine Spitze“, s
 
 ## Farben sind keine Einladung
 
-Schon am Anleger sah Thadeo Häuser in Rosa, Türkis, Orange, Grün und Blau. Manche Farbtöne waren frisch, andere von Sonne und Wetter sanfter geworden. Wäsche hing über kleinen Höfen. Ein Mann schob ein Fahrrad, eine Frau trug Einkaufstaschen, und ein Kind zog einen Roller hinter sich her.
+Schon am Anleger sah Thadeo Häuser in Rosa, Türkis, Orange, Grün und Blau. Manche Farbtöne waren frisch, andere von Sonne und Wetter sanfter geworden. Wäsche hing über kleinen Höfen. Ein Mann zog einen Einkaufswagen, eine Frau trug Taschen, und ein Kind fuhr auf einem kleinen Fahrrad vorbei.
 
 Mehrere Reisende stellten sich vor eine besonders farbige Tür. Eine Person lehnte sich für ein Foto an den Rahmen.
 
@@ -75,7 +75,7 @@ Eine Bewohnerin öffnete ein Fenster. Thadeo senkte die Kamera sofort. Er wollte
 
 Von seinen vielen Quadraten wählte er drei. Eins erinnerte an den ersten Blick, eins an die verwitterte Wand, eins an die Spiegelung. Die übrigen kamen zurück in den Umschlag. Sein Auftrag war nicht, Burano vollständig einzusammeln.
 
-Bobo bekam das Spiegelungsquadrat in seine Stoffschlaufe. „Du trägst heute nicht die lauteste Farbe“, sagte Thadeo. „Du trägst die, die nur da war, weil Wasser und Licht gemeinsam gearbeitet haben.“
+Thadeo steckte das Spiegelungsquadrat neben Bobo in den Rucksack. „Du trägst heute nicht die lauteste Farbe“, sagte er. „Du trägst die, die nur da war, weil Wasser und Licht gemeinsam gearbeitet haben.“
 
 ## Ein Museum in einer alten Schule
 

@@ -73,7 +73,7 @@ Thadeo schrieb auf sein Blatt: **Bühne macht Macht sichtbar. Sie erklärt nicht
 
 Auf einem Porträt trug Maria Theresia ein kostbares Kleid. Sie war eine Herrscherin des 18. Jahrhunderts, Mutter vieler Kinder und eine zentrale Gestalterin Schönbrunns.
 
-„War sie eine gute Kaiserin?“, fragte Thadeo.
+„War sie eine gute Herrscherin?“, fragte Thadeo.
 
 Mama antwortete nicht sofort. „Das Wort *gut* ist zu klein für eine ganze Regierungszeit. Sie veränderte Verwaltung und Bildung. Gleichzeitig führte ihr Staat Kriege, Menschen hatten sehr ungleiche Rechte, und jüdische sowie protestantische Menschen wurden durch ihre Politik diskriminiert und verfolgt.“
 

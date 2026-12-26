@@ -19,7 +19,7 @@ Thadeo zeichnete den Umriss eines Bootes auf ein Blatt. Innen blieb er leer. Sei
 
 Sein Auftrag war, fünf Spuren von Entscheidungen zu finden: am Holz, an der Form, an den Verbindungen, an der Oberfläche und bei der Reparatur.
 
-Bobo saß in einer Trageschlaufe. Thadeo hatte ihm keine Spielzeugwerkzeuge gegeben. „In einer echten Werkstatt braucht niemand einen Teddy, der so tut, als dürfte er die Sägen benutzen.“
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Thadeo hatte ihm keine Spielzeugwerkzeuge gegeben. „In einer echten Werkstatt braucht niemand einen Teddy, der so tut, als dürfte er die Sägen benutzen.“
 
 ## Ein Haus mit einer Rampe ins Wasser
 

@@ -16,7 +16,7 @@ Am nächsten Morgen war der Himmel leicht bewölkt, was Thadeo insgeheim ganz re
 
 „Ist das Museum groß?"
 
-„Es gilt sogar als das größte Meeresmuseum im ganzen Mittelmeerraum. Es wurde 2004 eröffnet, in dem Jahr, als Genua zur Europäischen Kulturhauptstadt ernannt wurde – eine besondere Auszeichnung, die jedes Jahr an eine andere europäische Stadt vergeben wird."
+„Es gilt sogar als das größte Meeresmuseum im ganzen Mittelmeerraum. Es wurde 2004 eröffnet, in dem Jahr, als Genua zur Europäischen Kulturhauptstadt ernannt wurde – eine besondere Auszeichnung, die jedes Jahr andere europäische Städte bekommen."
 
 „Was bedeutet das genau, Kulturhauptstadt zu sein?"
 
@@ -32,7 +32,7 @@ Sie betraten das moderne Museumsgebäude, und gleich im ersten großen Saal stan
 
 „Wie vielen?"
 
-„Auf manchen Galeeren saßen über 200 Ruderer, oft in mehreren Reihen übereinander. Das war extrem harte Arbeit, bei Hitze, ohne viel Pause."
+„Auf manchen Galeeren saßen über 200 Ruderer. Immer vier oder fünf Männer zogen zusammen an einem einzigen langen Ruder. Das war extrem harte Arbeit, bei Hitze, ohne viel Pause."
 
 Thadeo betrachtete die langen Ruder, die wie die Beine eines riesigen Insekts aus dem Schiffsrumpf ragten. „Wollte da überhaupt jemand freiwillig arbeiten?"
 
@@ -44,7 +44,7 @@ Thadeo betrachtete die langen Ruder, die wie die Beine eines riesigen Insekts au
 
 „Wie schnell konnte so eine Galeere überhaupt fahren?"
 
-„Mit guten Ruderern und ruhigem Wetter durchaus schnell, aber die Ruderer wurden natürlich müde, und bei Sturm waren die Schiffe kaum zu steuern. Deshalb hat man später, wie wir gleich noch sehen werden, auf Segel und schließlich auf Dampfmaschinen umgestellt – beides brauchte keine hunderte Ruderer mehr."
+„Mit guten Ruderern und ruhigem Wetter durchaus schnell, aber die Ruderer wurden natürlich müde, und bei Sturm waren die Schiffe kaum zu steuern. Deshalb hat man später, wie wir gleich noch sehen werden, auf große Segelschiffe und schließlich auf Dampfmaschinen umgestellt – beides brauchte keine hunderte Ruderer mehr."
 
 Thadeo ging einmal um das riesige Schiffsmodell herum und betrachtete die kunstvoll geschnitzten Verzierungen am Heck. „Es sieht fast aus wie ein schwimmender Palast, mit all den Verzierungen."
 
@@ -62,7 +62,7 @@ In einem angrenzenden Saal hingen alte Rüstungen, Helme und lange Reihen von Sc
 
 „Wer hat diese Karten damals überhaupt gezeichnet?"
 
-„Oft spezialisierte Kartografen, die nie selbst zur See gefahren sind, sondern die Berichte und Messungen vieler verschiedener Seefahrer zusammengetragen und daraus immer genauere Karten erstellt haben. Genua war für solche Kartenwerkstätten europaweit bekannt."
+„Oft spezialisierte Kartografen. Viele von ihnen sind gar nicht selbst zur See gefahren, sondern haben die Berichte und Messungen vieler verschiedener Seefahrer zusammengetragen und daraus immer genauere Karten gezeichnet. Genua war für solche Kartenwerkstätten europaweit bekannt."
 
 „Also haben viele verschiedene Menschen zusammengearbeitet, damit am Ende eine einzige gute Karte entsteht."
 
@@ -116,7 +116,7 @@ Draußen vor dem Museum, direkt am Kai, lag zudem ein echtes, graues U-Boot vor 
 
 „Wie lange war es im Einsatz?"
 
-„Es wurde 1976 gebaut und war viele Jahre lang für die italienische Marine unterwegs, bevor es der Stadt Genua übergeben wurde. Seit 2010 liegt es hier fest vor Anker, als schwimmender Teil des Museums."
+„Es lief 1976 vom Stapel und war viele Jahre lang für die italienische Marine unterwegs, bevor es der Stadt Genua übergeben wurde. Seit 2010 kann man es hier am Kai besichtigen, als schwimmenden Teil des Museums."
 
 „Können echte Menschen wirklich monatelang in so einem engen U-Boot leben?"
 
@@ -186,7 +186,7 @@ Weiter im Rundgang tauchten plötzlich knallbunte, aus Wellblech gebaute Hausfas
 
 Ein weiterer Teil der Ausstellung zeigte eine andere Umgebung: dichten grünen Wald, kleine Holzhütten, nachgebildete Szenen aus Brasilien.
 
-„Nicht alle Auswanderer sind in Städte gegangen", erklärte Mama. „Viele italienische Familien haben sich auch mitten im brasilianischen Regenwald niedergelassen, um dort Landwirtschaft zu betreiben, fernab von jeder großen Stadt."
+„Nicht alle Auswanderer sind in Städte gegangen", erklärte Mama. „Viele italienische Familien haben sich auch in den Wäldern Brasiliens niedergelassen, um dort Landwirtschaft zu betreiben, fernab von jeder großen Stadt."
 
 „Was haben die dort angebaut?"
 
@@ -198,7 +198,7 @@ Ein weiterer Teil der Ausstellung zeigte eine andere Umgebung: dichten grünen W
 
 ## Ellis Island – das Tor zu einem neuen Land
 
-Der Rundgang führte sie schließlich zu einem Bereich, der eine große, in Stein gehauene Statue und ein imposantes Backsteingebäude zeigte.
+Der Rundgang führte sie schließlich zu einem Bereich, der eine große Statue und ein imposantes Backsteingebäude zeigte.
 
 „Ellis Island", sagte Mama. „Für sehr viele europäische Auswanderer, nicht nur Italiener, war das die erste Anlaufstelle in den Vereinigten Staaten, direkt bei New York."
 

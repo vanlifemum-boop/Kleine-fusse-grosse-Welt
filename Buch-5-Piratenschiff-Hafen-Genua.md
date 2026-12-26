@@ -2,7 +2,7 @@
 
 Am nächsten Morgen ließen sie den Bus stehen. „Heute laufen wir", sagte Mama, während sie Thadeo die Schuhe zuband. „Der Hafen ist groß genug, dass wir zu Fuß viel mehr entdecken können, als wenn wir nur vorbeifahren."
 
-Thadeo schnallte Bobo in seine kleine Trageschlaufe, die er sich extra für Ausflüge zu Fuß ausgesucht hatte. „Dann kann Bobo heute alles aus der Nähe sehen."
+Thadeo setzte Bobo in seinen Rucksack, sodass nur der Kopf oben herausschaute, und prüfte selbst noch einmal, ob er fest saß. „Dann kann Bobo heute alles aus der Nähe sehen."
 
 Sie verließen das Hotel, als die Sonne noch tief stand und lange Schatten über die schmalen Gassen warf. Der Geruch von Kaffee zog aus einer kleinen Bar, in der bereits Hafenarbeiter in ihren orangefarbenen Westen einen Espresso im Stehen tranken, bevor ihre Schicht begann.
 
@@ -42,11 +42,11 @@ Sie erreichten eine breite Promenade, von der aus sie einen weiten Blick über d
 
 Thadeo betrachtete die gestapelten bunten Container in der Ferne, die aussahen wie riesige Legosteine. „Wie viele passen wohl auf so ein Schiff?"
 
-„Auf die größten Containerschiffe der Welt passen mehrere zehntausend Container. Genua hat übrigens einen der größten Häfen Italiens – er erstreckt sich über mehr als zwanzig Kilometer entlang der Küste. Von hier aus gehen Verbindungen zu über fünfhundert Häfen auf der ganzen Welt."
+„Auf die größten Containerschiffe der Welt passen mehr als zwanzigtausend Container. Genua hat übrigens einen der größten Häfen Italiens – er erstreckt sich über mehr als zwanzig Kilometer entlang der Küste. Von hier aus gehen Verbindungen zu über fünfhundert Häfen auf der ganzen Welt."
 
 „Fünfhundert? Das kann ich mir kaum vorstellen."
 
-„Ich auch nicht wirklich", gab Mama lachend zu. „Aber stell dir vor: Fast alles, was auf dem Seeweg nach Norditalien, in die Schweiz oder sogar bis nach Deutschland transportiert wird, kommt zuerst hier in Genua an."
+„Ich auch nicht wirklich", gab Mama lachend zu. „Aber stell dir vor: Viele Waren, die mit dem Schiff nach Norditalien oder in die Schweiz gebracht werden, kommen zuerst hier in Genua an, manche sogar für Süddeutschland."
 
 ## Kleine Boote zwischen den Riesen
 
@@ -54,7 +54,7 @@ Zwischen den großen Schiffen schaukelten viele kleine weiße Segelboote und Mot
 
 „Und die kleinen da?", fragte Thadeo.
 
-„Das sind private Segelboote und Yachten. Genua ist nämlich auch eine Stadt des Segelsports – hier findet jedes Jahr eine der wichtigsten Bootsmessen Europas statt, die Salone Nautico. Menschen aus der ganzen Welt kommen dann hierher, um die neuesten Schiffe und Boote anzusehen."
+„Das sind private Segelboote und Yachten. Genua ist nämlich auch eine Stadt des Segelsports – hier findet jedes Jahr eine der wichtigsten Bootsmessen Europas statt, der Salone Nautico. Menschen aus der ganzen Welt kommen dann hierher, um die neuesten Schiffe und Boote anzusehen."
 
 „Vielleicht können wir mal auf so einem kleinen Boot fahren."
 
@@ -82,19 +82,19 @@ Nach einer Weile erreichten sie den Anblick, auf den Thadeo schon gewartet hatte
 
 „Perfekt gemerkt. Heute schauen wir es uns aber viel genauer an, denn heute ist es unser Hauptthema."
 
-Sie gingen näher heran, bis sie fast direkt unter dem hoch aufragenden Bug standen. Eine geschnitzte Holzfigur blickte von dort majestätisch aufs Meer hinaus.
+Sie gingen näher heran, bis sie fast direkt unter dem hoch aufragenden Bug standen. Eine riesige Figur blickte von dort majestätisch aufs Meer hinaus.
 
 „Wer ist das da vorne, die Figur?"
 
 „Das ist eine sogenannte Galionsfigur, und sie stellt den Meeresgott Neptun dar – daher auch der Name des Schiffes. Früher hatten fast alle großen Segelschiffe so eine Figur am Bug. Man glaubte, sie würde dem Schiff Glück bringen und es vor Stürmen beschützen."
 
-„Und die ist extra für dieses Schiff geschnitzt worden?"
+„Und die ist extra für dieses Schiff gemacht worden?"
 
 „Ja, genau wie das ganze Schiff. Lass mich dir erzählen, wie es entstanden ist. Im Jahr 1984 begann ein Filmteam mit dem Bau dieses Schiffes, in einer Werft in Tunesien, einem Land in Nordafrika. Ein Jahr später, 1985, war es fertig – und zwar nicht als Kulisse aus Pappe, sondern als echtes, seetüchtiges Schiff."
 
 „Ein echtes Schiff, nur für einen Film?"
 
-„Ja, das war damals eine riesige Investition. Der Regisseur hieß Roman Polanski, und er wollte für seinen Film 'Piraten' ein Schiff, das komplett echt aussieht – mit echtem Holz, echten Segeln, und einem Rumpf, der wirklich aufs Meer hinausfahren kann."
+„Ja, das war damals eine riesige Investition. Der Regisseur hieß Roman Polanski, und er wollte für seinen Film 'Piraten' ein Schiff, das komplett echt aussieht – mit viel echtem Holz, echten Segeln, und einem Rumpf, der wirklich aufs Meer hinausfahren kann."
 
 „Warum baut man nicht einfach eine Kulisse, die nur von einer Seite echt aussieht? Das wäre doch viel billiger."
 
@@ -124,15 +124,15 @@ Sie gingen näher heran, bis sie fast direkt unter dem hoch aufragenden Bug stan
 
 Thadeo betrachtete das Schiff nun mit einem nüchternen, aber sichtlich beeindruckten Blick. „Es sieht gar nicht so schwer aus, wie es sich anhört."
 
-„Das liegt daran, dass Holz und die richtige Form eines Schiffsrumpfes dafür sorgen, dass so ein Gewicht trotzdem gut auf dem Wasser schwimmt. Das ist übrigens Physik, die schon vor Jahrhunderten von Schiffsbauern verstanden wurde, lange bevor es die Wissenschaft, wie wir sie heute kennen, überhaupt gab."
+„Das liegt an der Form. Der Rumpf ist innen hohl und schiebt sehr viel Wasser zur Seite. Das Wasser drückt dagegen und trägt das Schiff. Deshalb können sogar Schiffe aus Stahl schwimmen. Bei der Neptune ist der Teil unter Wasser übrigens auch aus Stahl, nur darüber ist sie aus Holz."
 
-„Aus was für Holz ist es überhaupt gebaut?"
+„Und was für Holz ist das da oben?"
 
-„Aus einer Holzart namens Iroko, die aus Westafrika stammt. Sie wird oft für Schiffsbau verwendet, weil sie sehr widerstandsfähig gegen Salzwasser und Feuchtigkeit ist – ähnlich wie Teakholz, nur etwas günstiger zu bekommen."
+„Eine Holzart namens Iroko, die aus Westafrika stammt. Sie wird oft für Schiffsbau verwendet, weil sie sehr widerstandsfähig gegen Salzwasser und Feuchtigkeit ist – ähnlich wie Teakholz, nur etwas günstiger zu bekommen."
 
 „Deshalb hält das Schiff schon so viele Jahre."
 
-„Genau. Auch wenn es zwischendurch mal repariert werden musste – vor einigen Jahren gab es sogar einen kleinen Brand an Bord, bei dem ein Teil des Bugs beschädigt wurde. Aber die Stadt hat das Schiff wieder vollständig restaurieren lassen, damit es weiterhin besichtigt werden kann."
+„Genau. Auch wenn es zwischendurch mal repariert werden musste – im Jahr 2011 gab es einen kleinen Brand an einer Laterne am Heck, und 2022 sind Teile vom Bug abgebrochen. Danach wurde das Schiff wieder hergerichtet, damit es weiterhin besichtigt werden kann."
 
 „Es hat also selbst schon ein kleines Abenteuer erlebt, ganz ohne Piraten."
 
@@ -164,17 +164,17 @@ Sie gingen einmal um das Schiff herum, vorbei an der tunesischen Flagge, die lei
 
 „Kann es denn noch richtig fahren?"
 
-„Es hat einen kleinen Hilfsmotor, mit dem es sich langsam bewegen kann, aber hauptsächlich ist es dafür gebaut, mit Segeln zu fahren. Heute bleibt es aber die meiste Zeit hier vor Anker, als schwimmendes Museum."
+„Es hat Segel und einen kleinen Hilfsmotor, mit dem es sich langsam bewegen kann. Heute bleibt es aber die meiste Zeit hier vor Anker, als schwimmendes Museum."
 
 „Verstehe ich das richtig: Viele Leute denken immer noch, das wäre ein Schiff von Kolumbus, obwohl es das gar nicht ist?"
 
-„Genau das passiert oft. Weil Genua die Geburtsstadt von Kolumbus ist, denken viele Besucher bei jedem alten Segelschiff automatisch an ihn. Aber wir haben ja neulich schon selbst nachgefragt und die Wahrheit herausgefunden – das Schiff ist über 150 Jahre jünger, als es aussieht, und wurde nie für echte Seefahrt im historischen Sinne gebaut, sondern für einen Film."
+„Genau das passiert oft. Weil Genua die Geburtsstadt von Kolumbus ist, denken viele Besucher bei jedem alten Segelschiff automatisch an ihn. Aber wir haben ja neulich schon selbst nachgefragt und die Wahrheit herausgefunden – das Schiff ist rund 300 Jahre jünger, als es aussieht. Es ist einem spanischen Schiff aus dem 17. Jahrhundert nachgebaut, entstand aber erst in den 1980er-Jahren, und zwar für einen Film. Und Kolumbus lebte noch viel früher, zu seiner Zeit gab es solche Schiffe noch gar nicht."
 
 „Ich finde es trotzdem nicht weniger cool, nur weil es kein echtes altes Schiff ist."
 
 „Das sehe ich genauso", sagte Mama und lächelte. „Manchmal ist eine gut gemachte Nachbildung genauso faszinierend wie das echte Original – man muss nur wissen, was man vor sich hat."
 
-🔎 *Wusstest du schon? Auf dem Schiff gibt es drei Decks, die man besichtigen kann, dazu jede Menge geschnitzte Holzfiguren an den Kanonenluken – jede von ihnen mit einem anderen Gesicht.*
+🔎 *Wusstest du schon? Auf dem Schiff gibt es drei Decks, die man besichtigen kann, dazu jede Menge Figuren und Verzierungen. Schau mal genau hin, welche Gesichter du entdeckst!*
 
 ## Weiter zum Frachthafen – wo die Container herkommen
 
@@ -222,21 +222,21 @@ Auf dem Rückweg kamen sie an einem alten, imposanten Gebäude vorbei, dessen Fa
 
 „Ja, das mit der Versicherung."
 
-„Genau. Dieses Gebäude hier war im 15. Jahrhundert der Sitz der Banco di San Giorgio – manche Historiker halten sie für die allererste richtige Bank der Welt. Hier wurden schon vor über 600 Jahren Geldgeschäfte gemacht, die den modernen Banken, wie wir sie heute kennen, sehr ähnlich waren."
+„Genau. Dieses Gebäude hier war ab dem 15. Jahrhundert der Sitz der Banco di San Giorgio – sie war eine der ältesten Banken der Welt. Hier wurden schon vor über 600 Jahren Geldgeschäfte gemacht, die den modernen Banken, wie wir sie heute kennen, sehr ähnlich waren."
 
-„Also ist Genua nicht nur wegen Kolumbus berühmt, sondern auch, weil hier das Bankwesen erfunden wurde?"
+„Also ist Genua nicht nur wegen Kolumbus berühmt, sondern auch, weil hier die Banken erfunden wurden?"
 
-„So kann man das durchaus sagen. Heute ist das Gebäude übrigens der Sitz der Hafenbehörde – also der Organisation, die den ganzen Hafen verwaltet, den wir heute besucht haben. Irgendwie schließt sich damit auch ein kleiner Kreis: ein Gebäude, das einst das Geld der Seefahrer verwaltete, verwaltet heute die Schiffe selbst."
+„Nicht ganz allein erfunden, auch in anderen italienischen Städten wie Florenz gab es früh Banken. Aber Genua hat ein großes Stück dazu beigetragen. Heute ist das Gebäude übrigens der Sitz der Hafenbehörde – also der Organisation, die den ganzen Hafen verwaltet, den wir heute besucht haben. Irgendwie schließt sich damit auch ein kleiner Kreis: ein Gebäude, das einst das Geld der Seefahrer verwaltete, verwaltet heute die Schiffe selbst."
 
 Thadeo blieb einen Moment stehen und betrachtete die bunten Fresken an der Fassade, bevor er weiterging.
 
 „Mama, wenn das schon vor 600 Jahren eine Bank war – gab es damals überhaupt schon richtiges Papiergeld, so wie heute?"
 
-„Nicht ganz so, wie wir es kennen. Die Genueser haben damals vor allem mit Wechseln gearbeitet – das waren Dokumente, auf denen stand, dass jemand einer anderen Person eine bestimmte Summe schuldete. Man musste also nicht immer schweres Gold oder Silber mit sich herumtragen, sondern konnte einfach ein Papier vorzeigen. Das war damals eine echte Erfindung, die den Handel viel einfacher gemacht hat."
+„Nicht ganz so, wie wir es kennen. Die Genueser haben damals vor allem mit Wechseln gearbeitet – das waren Dokumente, auf denen stand, dass jemand einer anderen Person eine bestimmte Summe schuldete. Man musste also nicht immer schweres Gold oder Silber mit sich herumtragen, sondern konnte einfach ein Papier vorzeigen. Das war damals eine ziemlich neue Idee, die den Handel viel einfacher gemacht hat."
 
 „Also fast wie eine Vorstufe zur Kreditkarte."
 
-„Das ist tatsächlich ein sehr guter Vergleich. Manche Historiker sagen sogar, dass ohne solche Erfindungen aus Genua der weltweite Handel, wie wir ihn heute kennen, ganz anders aussehen würde."
+„Das ist tatsächlich ein sehr guter Vergleich. Manche Historiker sagen sogar, dass ohne solche Ideen aus den italienischen Handelsstädten der weltweite Handel, wie wir ihn heute kennen, ganz anders aussehen würde."
 
 ## Der ruhige Weg zurück zum Hotel
 
@@ -244,7 +244,7 @@ Die Sonne stand inzwischen hoch am Himmel, und die Luft roch nach Salzwasser, So
 
 „Mama, was hat dir heute am besten gefallen?"
 
-„Ich glaube, die Geschichte von der ersten Bank der Welt, direkt am Hafen. Ich finde es spannend, wie viele verschiedene Dinge aus Genua kommen – nicht nur berühmte Menschen, sondern auch Ideen."
+„Ich glaube, die Geschichte von einer der ältesten Banken der Welt, direkt am Hafen. Ich finde es spannend, wie viele verschiedene Dinge aus Genua kommen – nicht nur berühmte Menschen, sondern auch Ideen."
 
 „Mir hat das Piratenschiff am besten gefallen. Auch wenn es kein echtes altes Schiff ist, finde ich die Geschichte drumherum noch spannender, weil man erst nachforschen musste, um die Wahrheit herauszufinden."
 

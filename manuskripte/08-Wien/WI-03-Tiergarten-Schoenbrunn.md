@@ -15,7 +15,7 @@ Mama reichte ihm drei runde Karten. Auf der ersten war ein Fußabdruck, auf der 
 
 „Fußabdruck für Bewegung, Auge für Beobachtung, Blatt für Lebensraum“, erklärte Thadeo. „Ich suche drei Tiere, aber nicht nur nach ihrem Namen.“
 
-Bobo saß in der Trageschlaufe. Für Fotos durfte er herauskommen, aber nie auf einer Absperrung oder nahe an ein Gehege gesetzt werden.
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Für Fotos durfte er herauskommen, aber nie auf einer Absperrung oder nahe an ein Gehege gesetzt werden.
 
 Thadeos Leitfrage war schwieriger als die am Schloss: **Kann ein Zoo Tiere zeigen und sie zugleich schützen?**
 
@@ -91,7 +91,7 @@ Am Gehege des Roten Pandas sah Thadeo zuerst nur Äste, Blätter und eine Plattf
 
 Thadeo suchte mit den Augen langsam von unten nach oben. Schließlich entdeckte er zwischen Blättern rotes Fell und einen buschigen Schwanz. Das Tier ruhte erhöht und bewegte nur kurz den Kopf.
 
-Thadeo jubelte nicht laut. Er zeigte Mama stumm die Stelle. Danach nahm er Bobo aus der Schlaufe und hielt ihn vor seiner eigenen Brust, weit von Glas und Pflanzen entfernt.
+Thadeo jubelte nicht laut. Er zeigte Mama stumm die Stelle. Danach nahm er Bobo aus dem Rucksack und hielt ihn vor seiner eigenen Brust, weit von Glas und Pflanzen entfernt.
 
 „Zwei rote Felltiere“, sagte Mama.
 
@@ -185,7 +185,7 @@ Thadeo schrieb nicht **es wollte allein sein**. Er notierte: **Rückzug genutzt;
 
 „Aber ehrlicher. Ich darf mich trotzdem dafür interessieren.“
 
-Bobo blickte aus der Schlaufe mit unveränderter Miene. Bei ihm konnte Thadeo spielerisch behaupten, was der Teddy dachte, weil Bobo kein lebendes Tier war und die erfundene Stimme Teil ihres Spiels blieb. Beim Elefanten war Genauigkeit ein Teil von Respekt.
+Bobo blickte aus dem Rucksack mit unveränderter Miene. Bei ihm konnte Thadeo spielerisch behaupten, was der Teddy dachte, weil Bobo kein lebendes Tier war und die erfundene Stimme Teil ihres Spiels blieb. Beim Elefanten war Genauigkeit ein Teil von Respekt.
 
 Thadeo ergänzte deshalb eine Regel für sich selbst: **Ich trenne Beobachtung, Deutung und gesichertes Wissen.**
 

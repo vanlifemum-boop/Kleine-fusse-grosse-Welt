@@ -23,7 +23,7 @@ Auf der anderen verlief eine lange Wellenlinie.
 
 „Vielleicht. Ich entscheide erst, wenn ich ihn höre.“
 
-Bobo saß in der Trageschlaufe vor Thadeos Brust. Seine weichen Ohren waren heute besonders nützlich, fand Thadeo.
+Bobo saß im Rucksack, und sein Kopf schaute oben heraus. Seine weichen Ohren waren heute besonders nützlich, fand Thadeo.
 
 „Bobo sammelt die Geräusche, die man nicht aufschreiben kann.“
 
@@ -303,7 +303,7 @@ Am Fleet blieb Thadeo kurz stehen. Die Elbphilharmonie spiegelte sich zwischen d
 
 „Meiner war dein Satz über den Wind, der das Gebäude spielt.“
 
-Thadeo drehte Bobo in der Trageschlaufe so, dass der Teddy noch einmal zum Wellendach sehen konnte.
+Thadeo drehte sich mit dem Rucksack so, dass Bobo noch einmal zum Wellendach sehen konnte.
 
 „Und Bobo mochte, dass weiche Dinge auch wichtig sind.“
 

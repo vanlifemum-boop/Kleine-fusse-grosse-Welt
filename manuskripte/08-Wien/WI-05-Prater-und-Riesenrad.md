@@ -65,13 +65,13 @@ Bobo durfte aus Abstand neben einem Hinweisschild posieren. Thadeo achtete darau
 
 ## Ein Rad aus dem Jahr 1897
 
-Das Wiener Riesenrad wurde 1897 errichtet. Anlass war das fünfzigjährige Thronjubiläum Kaiser Franz Josephs I. Es war Unterhaltung, technische Leistung und ein öffentlich sichtbares Zeichen seiner Zeit.
+Das Wiener Riesenrad wurde 1897 errichtet. Anlass war das bevorstehende fünfzigjährige Thronjubiläum Kaiser Franz Josephs I. Es war Unterhaltung, technische Leistung und ein öffentlich sichtbares Zeichen seiner Zeit.
 
 „Also wieder Monarchie“, sagte Thadeo.
 
 „Ja. Aber gebaut und betrieben wurde es von Ingenieuren, Facharbeitern und einem Unternehmen. Der Kaiser hat es nicht selbst zusammengeschraubt.“
 
-Thadeo sah zu den Speichen. Die Konstruktion erinnerte ihn an ein riesiges Fahrrad, war technisch aber anders aufgebaut. Stahlteile, Achse, Speichen, Antrieb und Fundamente arbeiteten zusammen.
+Thadeo sah zu den Speichen. Die Konstruktion erinnerte ihn an das Rad eines riesigen Fahrrads, und tatsächlich waren auch hier die Speichen gespannt. Stahlteile, Achse, Speichen, Antrieb und Fundamente arbeiteten zusammen.
 
 Im Zweiten Weltkrieg wurde das Riesenrad durch Feuer schwer beschädigt. Die Stahlkonstruktion blieb erhalten. Der Wiederaufbau begann 1945, und 1947 fuhr es wieder – mit fünfzehn statt der ursprünglich dreißig Waggons.
 

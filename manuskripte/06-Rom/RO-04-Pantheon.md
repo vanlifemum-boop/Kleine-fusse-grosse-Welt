@@ -15,7 +15,7 @@ Thadeo schnitt kein Loch hinein. Er zeichnete in die Mitte einen Kreis und schri
 
 Sein Auftrag hatte drei Teile. Er wollte beobachten, wie der runde Raum aufgebaut war, wohin das Licht fiel und was mit Regenwasser geschah. Weil das Pantheon bis heute eine katholische Kirche war, ergänzte Mama eine vierte Aufgabe: Sie wollten darauf achten, wann sie ein historisches Bauwerk besuchten und wann sie zugleich Gäste an einem Glaubensort waren.
 
-Bobo kam in die Trageschlaufe. Auf seinen Kopf setzte Thadeo keinen Pappring. „Ein Oculus ist kein Teddyhut“, sagte er. „Außerdem muss er beim Hochschauen nicht herunterfallen.“
+Bobo kam in den Rucksack, nur sein Kopf schaute heraus. Einen Pappring setzte Thadeo ihm nicht auf. „Ein Oculus ist kein Teddyhut“, sagte er. „Außerdem muss er beim Hochschauen nicht herunterfallen.“
 
 ## Sechzehn Säulen und eine verborgene Rundung
 
@@ -149,7 +149,7 @@ Mama bot drei Möglichkeiten an: eine Bank suchen, den Blick nur auf den Boden r
 
 Thadeo prüfte seinen Auftrag. Raumform, Licht und Regenwasser hatte er untersucht. „Ich brauche keine vierte Runde. Ich gehe nach draußen und suche dort den Kreis.“
 
-Auf der Piazza fanden sie eine Stelle am Brunnenrand, an der sie niemanden behinderten. Thadeo legte sich nicht hin. Er lehnte den Rücken an Mama und schaute eine Weile nur auf den kleinen Obelisken über dem Brunnen. Bobo lag auf seinem Bauch.
+Auf der Piazza fanden sie eine Stelle abseits des Brunnens, an der sie niemanden behinderten. Thadeo legte sich nicht hin. Er lehnte den Rücken an Mama und schaute eine Weile nur auf den kleinen Obelisken über dem Brunnen. Bobo hielt er vor seinem Bauch.
 
 „Drinnen war alles rund“, sagte er. „Draußen brauche ich eine gerade Blicklinie.“
 

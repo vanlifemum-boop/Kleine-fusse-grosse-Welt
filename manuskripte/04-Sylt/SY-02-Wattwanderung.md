@@ -25,7 +25,7 @@ Mama zeigte ihm ein Bild des Weges. „Dein Entdeckerauftrag lautet: Finde drei 
 
 „Und meine Frage ist: Wohin verschwindet das Meer bei Ebbe – und woher weiß es, wann es zurückkommen soll?“
 
-Auf dem Weg zum Treffpunkt sah Thadeo aus dem Busfenster. An der Westseite der Insel hatte er gestern Wellen gehört. Die Wattseite wirkte sanfter. Doch Mama erinnerte ihn daran, dass ruhig aussehendes Wasser nicht ungefährlich sein musste.
+Auf dem Weg zum Treffpunkt sah Thadeo aus dem Busfenster. An der Westseite der Insel rollte die offene Nordsee an den Strand. Die Wattseite wirkte sanfter. Doch Mama erinnerte ihn daran, dass ruhig aussehendes Wasser nicht ungefährlich sein musste.
 
 „Ruhig ist nicht dasselbe wie harmlos“, sagte Thadeo und steckte die Karte mit den Gezeiten in seine Jackentasche.
 

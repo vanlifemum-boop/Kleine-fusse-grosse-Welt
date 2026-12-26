@@ -77,7 +77,7 @@ Thadeo mochte diese Antwort. Respekt bedeutete weder Mitmachen noch Ablehnen. Es
 
 Er schrieb neben seinen Lichtfleck: **Ein Gebäude kann verschieden gelesen werden, ohne dass jeder Blick gleich viel weiß.**
 
-## Das Dach wie ein Teppich aus Stein
+## Das Dach wie ein Teppich aus Ziegeln
 
 An einem Modell erkannte Thadeo das steile Dach besser als vom Platz. Farbige Ziegel bildeten Muster und Wappen. Jeder Ziegel war klein verglichen mit der Fläche, aber fehlende oder beschädigte Teile konnten Schutz und Muster beeinträchtigen.
 

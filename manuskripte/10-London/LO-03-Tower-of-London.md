@@ -17,7 +17,7 @@ Thadeo stellte Bobo mitten zwischen die Schachteln. „Dann lautet meine Frage: 
 
 Für seinen Entdeckerauftrag nahm er fünf Karten. An jeder Station sollte eine Karte in die passende Schachtel. Wenn mehrere Aufgaben passten, durfte die Karte quer über zwei Schachteln liegen.
 
-Sie planten keinen vollständigen Besuch. Kronjuwelen, White Tower, ein Ort der Gefangenschaft und die Raben sollten genügen. Schwierige Geschichten über Hinrichtungen und Gewalt durfte Thadeo jederzeit beenden. Bobo blieb als Ruheanker in der Trageschlaufe.
+Sie planten keinen vollständigen Besuch. Kronjuwelen, White Tower, ein Ort der Gefangenschaft und die Raben sollten genügen. Schwierige Geschichten über Hinrichtungen und Gewalt durfte Thadeo jederzeit beenden. Bobo kam als Ruheanker in den Rucksack, nur sein Kopf schaute heraus.
 
 „Legenden schreibe ich mit einer gestrichelten Linie“, sagte Thadeo. „Belegte Geschichte bekommt eine durchgezogene.“
 
@@ -115,7 +115,7 @@ Mama las, dass Flugfedern gelegentlich fachgerecht gekürzt wurden, um die Tiere
 
 „Ein Tier muss nicht die Aufgabe haben, ein Königreich zu retten“, sagte Thadeo. „Es braucht Futter, Platz und passende Betreuung.“
 
-Bobo blieb in der Trageschlaufe, während der Rabe über den Rasen hüpfte. Thadeo machte kein gemeinsames Nahfoto. Sein stiller Moment bestand darin, drei Bewegungen zu beobachten: Kopfneigen, Hüpfen, Flügelschlag.
+Bobo schaute aus dem Rucksack, während der Rabe über den Rasen hüpfte. Thadeo machte kein gemeinsames Nahfoto. Sein stiller Moment bestand darin, drei Bewegungen zu beobachten: Kopfneigen, Hüpfen, Flügelschlag.
 
 Die Karte legte er halb zu **Arbeitsort**, halb außerhalb aller Schachteln. Ein lebendes Tier war keine Gebäudefunktion.
 

@@ -47,7 +47,7 @@ Das Gebäude war nach Plänen des Architekten Paul Wallot errichtet und 1894 fer
 
 „Nach der Vereinigung Deutschlands wurde es für den Bundestag umgebaut“, erklärte Mama. „Der Architekt Norman Foster plante den Umbau. Die neue Kuppel gehört zu diesem erneuerten Haus.“
 
-Thadeo sah an einer erhaltenen Wand Schriftspuren aus der Kriegszeit. Er ging nicht dicht heran. „Warum wurden sie nicht überstrichen?“
+In einem Faltblatt sah Thadeo ein Foto von einer Wand im Reichstag. Darauf waren Schriftspuren sowjetischer Soldaten aus dem Frühjahr 1945. Die Wände selbst sah man meist nur bei einer Führung. „Warum wurden sie nicht überstrichen?“
 
 „Weil auch unbequeme Spuren zur Geschichte gehören“, sagte Mama. „Sie werden geschützt und eingeordnet. Das bedeutet nicht, Krieg gutzuheißen.“
 
@@ -161,7 +161,7 @@ Sein Tempo war keine Abstimmung. Darüber durfte er allein entscheiden.
 
 ## Berlin als gemeinsame Aufgabe
 
-Auf der ruhigeren Seite der Spirale öffnete sich der Blick weit über Berlin. Thadeo erkannte zuerst das Brandenburger Tor. Von oben sah es nicht wie eine Wand aus, sondern wie ein heller Querstrich mit kleinen Öffnungen. Dahinter lagen Bäume des Tiergartens.
+Auf der ruhigeren Seite der Spirale öffnete sich der Blick weit über Berlin. Thadeo erkannte zuerst das Brandenburger Tor. Von hier sah er es schräg von der Seite. Darum wirkte es schmal, und die Durchgänge waren kaum zu erkennen. Rechts daneben lagen Bäume des Tiergartens.
 
 Dann fand er den Fernsehturm, die silbrige Kugel vom ersten Busausflug. Die Spree erschien zwischen Gebäuden. Manche Straßen wirkten gerade, andere verschwanden in Baumkronen.
 

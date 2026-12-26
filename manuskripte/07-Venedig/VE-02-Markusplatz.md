@@ -21,7 +21,7 @@ Das wurde seine Leitfrage: **Wie kann ein einziger Platz zugleich Kirche, Uhr, R
 
 Sein Entdeckerauftrag bestand aus vier Blickrichtungen. Er wollte in jeder Richtung etwas finden, das eine andere Aufgabe des Platzes zeigte. Dafür teilte er sein Blatt durch ein Kreuz in vier Felder.
 
-Bobo kam in die Trageschlaufe. „Du schaust nach hinten“, sagte Thadeo zu ihm. „Dann übersehe ich die vierte Richtung nicht.“
+Bobo kam in den Rucksack, nur sein Kopf schaute heraus. „Du schaust nach hinten“, sagte Thadeo zu ihm. „Dann übersehe ich die vierte Richtung nicht.“
 
 ## Ein Raum aus hellem Stein
 
@@ -57,7 +57,7 @@ Die Torre dell’Orologio stand über dem Eingang zur Merceria, einer alten Verb
 
 „Die Uhr verbindet Zeitmessung mit Darstellungen des Himmels“, sagte Mama. „Den genauen Mechanismus müssten wir in der offiziellen Beschreibung nachsehen.“
 
-Thadeo zog keine schnelle Schlussfolgerung. Er beobachtete, wie die Zeiger und Zeichen angeordnet waren. Dann wartete er auf den Glockenschlag. Als er kam, hob sich Bobos Ohr durch Thadeos Atem an der Trageschlaufe ein wenig.
+Thadeo zog keine schnelle Schlussfolgerung. Er beobachtete, wie die Zeiger und Zeichen angeordnet waren. Dann wartete er auf den Glockenschlag. Als er kam, kitzelte Bobos weiches Ohr ihn im Nacken.
 
 „Die Glocke sagt die Zeit auch Menschen, die nicht hochschauen“, sagte Thadeo.
 
@@ -95,7 +95,7 @@ Thadeo hielt sein Blatt fest. Eine Taube flatterte dicht neben ihm auf, und glei
 
 „Unter die Arkaden“, sagte er. „Ich brauche weniger offene Richtungen.“
 
-Mama ging mit ihm an den Rand. Dort war es nicht still, aber eine Wand lag hinter seinem Rücken. Thadeo setzte sich nicht auf eine Stufe, die als Zugang gebraucht wurde. Sie fanden eine erlaubte Bank in einem ruhigeren Abschnitt und tranken Wasser.
+Mama ging mit ihm an den Rand. Dort war es nicht still, aber eine Wand lag hinter seinem Rücken. Auf die Stufen durfte man sich hier nicht setzen. Darum gingen sie ein kurzes Stück weiter in die Königlichen Gärten, setzten sich dort auf eine Bank und tranken Wasser.
 
 Bobo saß zwischen ihnen. Thadeo legte eine Hand auf seinen runden Bauch und beobachtete nur die Schuhe der Vorübergehenden. Sandalen, Arbeitsschuhe, kleine Turnschuhe, glänzende Schuhe eines Kellners. Niemand musste dafür als ganze Person in sein Blickfeld treten.
 

@@ -17,7 +17,7 @@ Thadeo sah zu den Stufen. Vom Arc de Triomphe am Vortag waren seine Beine noch e
 
 „Mit der Bahn hinauf“, entschied er. „Dann habe ich oben Kraft zum Entdecken. Hinunter können wir später einen anderen Weg nehmen.“
 
-Bobo saß in der Trageschlaufe. Thadeo hatte außerdem ein kleines Skizzenheft eingepackt. Sein Auftrag lautete, drei verschiedene Ausblicke zu zeichnen: den weiten Paris-Blick, einen Künstlerblick und einen stillen Blick, den nicht alle sofort bemerkten.
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Thadeo hatte außerdem ein kleines Skizzenheft eingepackt. Sein Auftrag lautete, drei verschiedene Ausblicke zu zeichnen: den weiten Paris-Blick, einen Künstlerblick und einen stillen Blick, den nicht alle sofort bemerkten.
 
 „Meine Frage ist: Gibt es hier oben einen besten Blick?“, sagte er.
 
@@ -75,7 +75,7 @@ Diese Entdeckung gehörte nicht zu seinen drei Ausblicken. Sie war der Rahmen f�
 
 ## Ein Platz voller Bilder
 
-Hinter Sacré-Cœur führten gepflasterte Gassen zur Place du Tertre. Staffeleien standen dicht nebeneinander. Auf einigen Leinwänden sah Thadeo Paris in schnellen schwarzen Linien, auf anderen in kräftigen Farben. Künstler zeichneten Porträts von Besuchern. Pinsel klackten in Gläsern, Papier raschelte, jemand spitzte einen Kohlestift.
+Neben Sacré-Cœur führten gepflasterte Gassen zur Place du Tertre. Staffeleien standen dicht nebeneinander. Auf einigen Leinwänden sah Thadeo Paris in schnellen schwarzen Linien, auf anderen in kräftigen Farben. Künstler zeichneten Porträts von Besuchern. Pinsel klackten in Gläsern, Papier raschelte, jemand spitzte einen Kohlestift.
 
 „Hier arbeiteten und arbeiten Künstler“, sagte Mama. „Montmartre zog besonders im späten 19. und frühen 20. Jahrhundert viele von ihnen an. Mieten und Ateliers waren zeitweise günstiger als in anderen Teilen der Stadt. Cafés, Werkstätten und gemeinsame Ideen prägten das Viertel.“
 
@@ -107,7 +107,7 @@ Sie gingen nicht hastig. Thadeo hielt sich am Rand und wartete einmal, bis eine 
 
 Hier standen kleinere Häuser mit Fensterläden. Pflanzen wuchsen in Töpfen, und an einer Mauer lehnte ein Fahrrad. Das Pflaster war uneben. Thadeo setzte seine Füße bewusst auf die flacheren Steine.
 
-Bobo kam aus der Trageschlaufe und kurz auf Thadeos Arm. Sein weiches Fell war ein vertrauter Gegensatz zu all den rauen Mauern und Steinen.
+Bobo kam aus dem Rucksack und kurz auf Thadeos Arm. Sein weiches Fell war ein vertrauter Gegensatz zu all den rauen Mauern und Steinen.
 
 „Ich wollte auf dem Künstlerplatz etwas Besonderes erleben“, sagte Thadeo. „Aber meine Zeichnung wird nicht besser, wenn ich meine Pause ignoriere.“
 
@@ -241,7 +241,7 @@ Unten angekommen, sah er zur Standseilbahn. Eine Kabine glitt hinauf, während s
 
 Thadeo schloss sein Skizzenheft. „Montmartre hat mir nicht den einen besten Blick gegeben“, sagte er. „Es hat mir gezeigt, dass ich den Weg und die Frage passend wählen kann.“
 
-Bobo saß wieder sicher in der Schlaufe. Über ihnen lagen Kuppeln, Künstlerplatz, Gassen und Reben – nicht in einer geraden Reihe, sondern verteilt auf einem Hügel, den man auf viele gute Arten entdecken konnte.
+Bobo saß wieder sicher im Rucksack. Über ihnen lagen Kuppeln, Künstlerplatz, Gassen und Reben – nicht in einer geraden Reihe, sondern verteilt auf einem Hügel, den man auf viele gute Arten entdecken konnte.
 
 💬 **Bobo fragt dich:** Würdest du lieber eine weite Aussicht, einen belebten Künstlerplatz oder einen stillen Garten zeichnen – und warum?
 

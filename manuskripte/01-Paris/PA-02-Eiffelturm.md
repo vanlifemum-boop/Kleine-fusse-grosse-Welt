@@ -17,7 +17,7 @@ Am Tag zuvor hatte der Turm aus dem offenen Bus beinahe durchsichtig gewirkt. Nu
 
 „Das dritte kannst nur du selbst beantworten“, sagte Mama.
 
-Bobo saß fest in der Trageschlaufe. Thadeo zog vorsichtig am Gurt, prüfte die Schnalle und nickte. Dann ging er langsam auf den ersten Turmfuß zu.
+Bobo saß fest im Rucksack, nur sein Kopf schaute heraus. Thadeo zog vorsichtig am Gurt, prüfte die Schnalle und nickte. Dann ging er langsam auf den ersten Turmfuß zu.
 
 Von Nahem bestanden die Streben nicht aus dünnen Linien. Es waren kräftige Eisenteile mit Reihen aus runden Köpfen. Manche verliefen waagerecht, andere schräg. Zusammen bildeten sie Dreiecke und Vierecke.
 
@@ -79,7 +79,7 @@ Thadeo zeichnete ein Viereck auf die Rückseite seiner Karte und drückte mit zw
 
 Mama half ihm, aus zwei Eintrittsflyern und einem Bleistift eine kleine Dreiecksform zu halten. Sie war erstaunlich stabil.
 
-Bobo sah aus der Schlaufe auf das Papiermodell. „Bobo sagt, ein Dreieck ist für ihn auch ein gutes Zeltdach“, meinte Thadeo. „Aber nur ohne Regen.“
+Bobo sah aus dem Rucksack auf das Papiermodell. „Bobo sagt, ein Dreieck ist für ihn auch ein gutes Zeltdach“, meinte Thadeo. „Aber nur ohne Regen.“
 
 ## Warum der Wind hindurchdarf
 
@@ -125,13 +125,13 @@ Thadeo hörte Menschen reden, Türen öffnen und schließen, Schritte über Meta
 
 Der Aufzug fuhr schräg in einem Turmbein nach oben. Thadeo stand so, dass er einen festen Griff erreichen konnte. Die Eisenstreben glitten am Fenster vorbei. Häuserdächer wurden sichtbar, dann Baumkronen. Sein Magen fühlte sich an, als käme er einen winzigen Augenblick später hinterher.
 
-Er drückte Bobo nicht fest zusammen, denn der Teddy saß sicher in der Schlaufe. Stattdessen legte er zwei Finger auf die vertraute weiche Pfote.
+Er drückte Bobo nicht fest zusammen, denn der Teddy saß sicher im Rucksack. Stattdessen griff er nach hinten und legte zwei Finger auf das vertraute weiche Ohr.
 
 „Ist es zu viel?“, fragte Mama.
 
 Thadeo prüfte. „Es ist viel. Aber noch nicht zu viel.“
 
-Auf der ersten Ebene stiegen sie aus. Der Boden war fest, das Geländer hoch und der Weg klar begrenzt. Trotzdem blieb Thadeo zunächst nahe bei Mama.
+Auf der zweiten Ebene stiegen sie aus. Der Boden war fest, das Geländer hoch und der Weg klar begrenzt. Trotzdem blieb Thadeo zunächst nahe bei Mama.
 
 „Erst ankommen“, sagte er. „Dann schauen.“
 
@@ -153,7 +153,7 @@ Mama ließ ihn selbst vergleichen. Thadeo drehte den Plan, bis Flusskurve und St
 
 Der Wind war hier deutlicher zu hören. Er summte an Metallteilen und zupfte an Jacken. Thadeo erinnerte sich: Bewegung war mitgedacht. Das Geräusch bedeutete nicht automatisch Gefahr.
 
-Ein paar Schritte weiter blieb er stehen. „Ich möchte noch zur zweiten Ebene“, entschied er. „Aber danach nicht zur Spitze.“
+Ein paar Schritte weiter blieb er stehen. „Ich möchte auf dem Rückweg noch zur ersten Ebene“, entschied er. „Aber nicht zur Spitze.“
 
 „Woran merkst du das?“
 
@@ -161,7 +161,7 @@ Ein paar Schritte weiter blieb er stehen. „Ich möchte noch zur zweiten Ebene�
 
 ## Ein sicherer Platz für Bobo
 
-Vor der nächsten Fahrt prüfte Thadeo Bobos Schlaufe erneut. Ein Gurt hatte sich unter der Jacke verdreht. Er zog ihn nicht hastig heraus, sondern bat Mama um Hilfe. Gemeinsam richteten sie ihn, bis Bobo wieder gerade saß.
+Vor der nächsten Fahrt prüfte Thadeo den Rucksack mit Bobo erneut. Ein Gurt hatte sich unter der Jacke verdreht. Er zog ihn nicht hastig heraus, sondern bat Mama um Hilfe. Gemeinsam richteten sie ihn, bis Bobo wieder gerade saß.
 
 „Jetzt kann er nicht auf die Idee kommen, allein vorauszufliegen“, sagte Thadeo.
 
@@ -169,15 +169,15 @@ Vor der nächsten Fahrt prüfte Thadeo Bobos Schlaufe erneut. Ein Gurt hatte sic
 
 „Natürlich nicht. Bobo hat großen Respekt vor Sicherheitsregeln.“
 
-Auf der zweiten Ebene war die Stadt noch weiter unter ihnen. Menschen auf dem Boden waren kaum zu erkennen. Thadeo trat nicht sofort an den äußeren Bereich. Er suchte zuerst eine Stelle, an der eine Wand seinen Rücken schützte.
+Auf der ersten Ebene war die Stadt wieder näher. Menschen auf dem Boden waren nun besser zu erkennen. Trotzdem trat Thadeo nicht sofort an den äußeren Bereich. Er suchte zuerst eine Stelle, an der eine Wand seinen Rücken schützte.
 
-Dort nahm er Bobo kurz aus der Schlaufe und hielt ihn mit beiden Händen für ein Foto. Hinter dem Teddy kreuzten sich Eisenstreben; weit darunter lag Paris.
+Dort nahm er Bobo kurz aus dem Rucksack und hielt ihn mit beiden Händen für ein Foto. Hinter dem Teddy kreuzten sich Eisenstreben; weit darunter lag Paris.
 
 „Bobo sieht mutig aus“, sagte Mama.
 
 Thadeo schüttelte den Kopf. „Man sieht auf einem Foto nicht, ob jemand mutig ist. Man sieht nur, wo er gerade ist.“
 
-Er dachte kurz nach. „Mut war bei mir schon unten. Als ich gesagt habe: erst eine Ebene. Und noch einmal, als ich die zweite gewählt habe. Aber auch Nein zur Spitze gehört dazu.“
+Er dachte kurz nach. „Mut war bei mir schon unten. Als ich gesagt habe: erst nur ein Teil. Und noch einmal, als ich oben hinausgeschaut habe. Aber auch Nein zur Spitze gehört dazu.“
 
 Sie setzten sich auf eine Bank. Bobo blieb auf Thadeos Schoß. Der Wind, die Stimmen und die Weite durften eine Weile einfach da sein, ohne dass Mama etwas erklärte.
 
@@ -243,7 +243,7 @@ Sie setzten sich mit einem kleinen Gebäck auf eine Bank im Park. Von hier aus s
 
 „Welche Aussicht war deine liebste?“, fragte Mama.
 
-„Die von der ersten Ebene auf den Fluss“, sagte Thadeo. „Dort wurde Paris zu meiner Karte. Aber meine wichtigste Entdeckung war unten.“
+„Die von der zweiten Ebene auf den Fluss“, sagte Thadeo. „Dort wurde Paris zu meiner Karte. Aber meine wichtigste Entdeckung war unten.“
 
 Mama wählte den Augenblick, in dem Thadeo seine Grenze für den Tag bestimmt hatte. Für Bobo entschied Thadeo sich für das Foto vor den Eisenstreben. „Obwohl es nicht beweist, dass er mutig ist“, ergänzte er.
 

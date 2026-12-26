@@ -15,7 +15,7 @@ Auf der Karte sah der Norden von Sylt aus wie ein angewinkelter Arm. Eine schmal
 
 Thadeo legte seinen echten Ellenbogen daneben. „Die Form passt ungefähr. Aber die Insel hat keine Finger.“
 
-Der Morgen war klar und kühl. Sie fuhren bis List und gingen von dort auf der geplanten, erlaubten Route weiter. Mama hatte eine kurze, familiengeeignete Strecke gewählt. Die große Umrundung wäre für diesen Tag zu lang gewesen. Windfeste Jacken, Wasser und eine Pause gehörten zum Plan.
+Der Morgen war klar und kühl. Sie fuhren bis zum Eingang des Ellenbogens und gingen von dort auf der geplanten, erlaubten Route weiter. Die große Umrundung wäre für diesen Tag zu lang gewesen. Auch so war der Weg weit, darum hatten sie den ganzen Tag Zeit. Windfeste Jacken, Wasser und eine Pause gehörten zum Plan.
 
 Bobo saß im Rucksack. An seinem Reißverschluss hing nichts, was sich in Gras oder Zäunen verfangen konnte.
 
@@ -23,7 +23,7 @@ Bobo saß im Rucksack. An seinem Reißverschluss hing nichts, was sich in Gras o
 
 Das wurde seine große Frage: Was bedeutete **nördlichster Punkt**, wenn die Welt dort nicht aufhörte?
 
-Sein Entdeckerauftrag hatte vier Zeichen: den weißen Leuchtturm List-West, den rot-weißen Leuchtturm List-Ost, das Schild am nördlichsten Punkt und eine sichere Stelle, von der aus er Nordsee und Wattenmeer unterscheiden konnte.
+Sein Entdeckerauftrag hatte vier Zeichen: den weißen Leuchtturm List-West, den Leuchtturm List-Ost mit dem roten Band, das Schild am nördlichsten Punkt und eine sichere Stelle, von der aus er Nordsee und Wattenmeer unterscheiden konnte.
 
 Schon am Beginn der Route las Thadeo die wichtigsten Hinweise. Baden war am Ellenbogen wegen starker Strömungen lebensgefährlich und verboten. Dünen durften nur auf ausgewiesenen Wegen betreten werden. Schafe liefen frei, und Hunde mussten angeleint bleiben.
 
@@ -31,7 +31,7 @@ Thadeo zeichnete ein blaues Feld in sein Heft und strich eine rote Linie hindurc
 
 ## Der weiße Wächter
 
-Der erste Turm war klein, weiß und stand zwischen Dünen. List-West wirkte weniger hoch als der Leuchtturm von Hörnum. Trotzdem erkannte Thadeo sofort die Laterne an der Spitze.
+Der erste Turm war klein und weiß, hatte einen roten Kopf und stand zwischen Dünen. List-West wirkte weniger hoch als der Leuchtturm von Hörnum. Trotzdem erkannte Thadeo sofort die Laterne an der Spitze.
 
 „Das ist unser erstes Zeichen“, sagte er und setzte einen Haken auf seiner Liste.
 
@@ -41,7 +41,7 @@ Der Turm durfte nicht bestiegen werden. Thadeo blieb auf dem vorgesehenen Weg un
 
 „Ja“, sagte Mama. „Wie in Hörnum hat jedes Leuchtfeuer eine Kennung. Die genauen aktuellen Signale müssten wir in einem amtlichen Verzeichnis nachsehen.“
 
-Thadeo erfand diesmal keinen Rhythmus. Stattdessen verglich er die Tageszeichen: List-West war weiß, List-Ost sollte rot-weiß gestreift sein. Schon ohne Licht konnten Seeleute und Spaziergänger die Türme am Tag unterscheiden.
+Thadeo erfand diesmal keinen Rhythmus. Stattdessen verglich er die Tageszeichen: List-West war weiß mit rotem Kopf, List-Ost sollte zusätzlich ein breites rotes Band tragen. Schon ohne Licht konnten Seeleute und Spaziergänger die Türme am Tag unterscheiden.
 
 Er hielt seinen Kompass waagerecht. Die rote Nadel beruhigte sich. Der Turm lag westlich von ihnen, passend zu seinem Namen.
 
@@ -165,9 +165,9 @@ Thadeo änderte den Satz. „Zwischen zwei Gesichtern des Wassers.“
 
 Eine Weile hörten sie nur den Wind. Der weite Himmel machte die Pause groß, obwohl sie an derselben Stelle saßen.
 
-## Der rot-weiße zweite Turm
+## Der zweite Turm mit dem roten Band
 
-List-Ost erschien zuerst als dünner Streifen zwischen den Dünen. Je näher sie auf dem erlaubten Weg kamen, desto deutlicher wurden seine roten und weißen Ringe.
+List-Ost erschien zuerst als dünner Streifen zwischen den Dünen. Je näher sie auf dem erlaubten Weg kamen, desto deutlicher wurde das rote Band um seinen weißen Turm.
 
 „Zweites Turmzeichen“, sagte Thadeo und setzte den Haken.
 
@@ -175,7 +175,7 @@ Der Leuchtturm war 1857 in der Zeit errichtet worden, als dieser Teil der Region
 
 „Drei Türme können verwandt gebaut sein und trotzdem anders aussehen“, sagte er.
 
-List-Ost war nicht für Besucher geöffnet. Thadeo betrachtete ihn aus der erlaubten Entfernung. Er zeichnete abwechselnd rote und weiße Felder. Dann suchte er mit dem Kompass die Richtung zum weißen List-West.
+List-Ost war nicht für Besucher geöffnet. Thadeo betrachtete ihn aus der erlaubten Entfernung. Er zeichnete einen weißen Turm mit einem roten Band und einem roten Kopf. Dann suchte er mit dem Kompass die Richtung zum weißen List-West.
 
 „Jetzt habe ich zwei feste Punkte“, sagte er. „Wenn ich einen Turm erkenne und weiß, wo der andere liegt, kann ich die Küste besser ordnen.“
 
@@ -213,7 +213,7 @@ Als sie wieder List erreichten, sah Thadeo in der Ferne hohe helle Sandformen. M
 
 ## Thadeos Antwort
 
-Am Abend zeichnete Thadeo den Ellenbogen noch einmal als Arm. Auf die eine Seite setzte er den weißen, auf die andere den rot-weißen Leuchtturm. An die Spitze kam das Holzschild.
+Am Abend zeichnete Thadeo den Ellenbogen noch einmal als Arm. Auf die eine Seite setzte er den weißen, auf die andere den Leuchtturm mit dem roten Band. An die Spitze kam das Holzschild.
 
 „Was bedeutet nördlichster Punkt?“, fragte Mama.
 

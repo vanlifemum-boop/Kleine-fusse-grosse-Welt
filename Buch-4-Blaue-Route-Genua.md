@@ -14,7 +14,7 @@ Am Hafen angekommen, stiegen sie wieder in den roten Doppeldeckerbus, diesmal au
 
 „Dann kannst du mir ja erzählen, was du dir davon am besten gemerkt hast."
 
-Thadeo überlegte kurz. „Dass die Genueser Bankgeschäfte erfunden haben, damit niemand allein pleitegeht, wenn ein Schiff sinkt. Und dass der Doge nur zwei Jahre regieren durfte."
+Thadeo überlegte kurz. „Dass die Genueser Kaufleute sich das Risiko geteilt haben, damit niemand allein pleitegeht, wenn ein Schiff sinkt. Und dass der Doge nur zwei Jahre regieren durfte."
 
 „Perfekt gemerkt", sagte Mama stolz. „Ab jetzt kommen neue Stationen, die wir beide noch nicht kennen."
 
@@ -34,11 +34,11 @@ Der Bus hielt an einem sehr großen, offenen Platz, an dessen Ende ein gewaltige
 
 „Wofür ist der gebaut worden?"
 
-„Zur Erinnerung an die Genuesen, die im Ersten Weltkrieg gestorben sind, zwischen 1915 und 1918. Der Bau begann 1923, und der Bogen wurde erst 1931 feierlich eröffnet, im Beisein des damaligen italienischen Königs."
+„Zur Erinnerung an die Genuesen, die im Ersten Weltkrieg gestorben sind, zwischen 1915 und 1918. Die Planung begann 1923, und der Bogen wurde erst 1931 feierlich eröffnet, im Beisein des damaligen italienischen Königs."
 
 „Das hat auch wieder lange gedauert."
 
-„Ja, aber nicht so lange wie die Basilika von Carignano, die wir gestern gesehen haben", sagte Mama schmunzelnd. „Der Bogen ist übrigens 27 Meter hoch und komplett aus istrischem Stein gebaut, einem besonders hellen, hochwertigen Kalkstein. Im Inneren gibt es sogar eine unterirdische Krypta, einen stillen Raum zum Gedenken an die gefallenen Soldaten."
+„Ja, aber nicht so lange wie die Basilika von Carignano, die wir gestern gesehen haben", sagte Mama schmunzelnd. „Der Bogen ist übrigens 27 Meter hoch und außen ganz mit hellem Stein verkleidet. Im Inneren gibt es sogar eine unterirdische Krypta, einen stillen Raum zum Gedenken an die gefallenen Soldaten."
 
 Thadeo blickte auf den gepflegten Rasen, der sich vor dem Bogen ausbreitete, und stutzte. „Mama, schau mal da im Gras – das sehen aus wie Schiffe!"
 
@@ -120,11 +120,11 @@ Der Bus fuhr weiter an der Küste entlang, und die Landschaft veränderte sich: 
 
 „Was hat er hier gebaut?"
 
-„Parks, Ausstellungsflächen und Gebäude, die wie Schiffsrümpfe geformt sind – schau, siehst du die runden Formen dort drüben? Manche sehen aus wie umgedrehte Boote. Hier finden auch große Blumenausstellungen statt, bei denen sogar schwimmende Gärten mitten im Hafenbecken aufgebaut werden."
+„Parks, Ausstellungsflächen und Gebäude, die wie Schiffsrümpfe geformt sind – schau, siehst du die runden Formen dort drüben? Manche sehen aus wie umgedrehte Boote. Im Jahr 2025 war hier auch eine große Blumenausstellung, sogar mit schwimmenden Gärten auf dem Wasser."
 
 „Schwimmende Gärten? Wie geht das denn?"
 
-„Auf großen Plattformen, die auf dem Wasser schwimmen, werden Blumenbeete angelegt – man kann dann mit dem Boot daran vorbeifahren und die Blumen vom Wasser aus bewundern. Das nennt man Euroflora, und es ist eine der größten Blumenausstellungen Europas."
+„Die Pflanzen stehen auf Plattformen, die auf dem Wasser schwimmen. Die Ausstellung heißt Euroflora, sie findet nur alle paar Jahre statt und ist eine der größten Blumenausstellungen Europas."
 
 Thadeo drückte Bobo an sich und schaute auf das glitzernde Wasser hinaus, wo tatsächlich ein paar kleine Boote zwischen den modernen Gebäuden hindurchfuhren. „Genua kann also auch ganz modern sein, nicht nur alt."
 
@@ -144,7 +144,7 @@ Der Bus fuhr eine Weile an der neuen Promenade entlang, vorbei an Joggern, Famil
 
 Zurück im Zentrum fuhr der Bus wieder durch die belebte Einkaufsstraße, die sie schon von der roten Route kannten.
 
-„Via XX Settembre, kenn ich schon", sagte Thadeo. „Da war die Brücke mit der traurigen Geschichte von der Bombe."
+„Via XX Settembre, kenn ich schon", sagte Thadeo. „Da war die Brücke mit der traurigen Geschichte aus dem Krieg."
 
 „Richtig gemerkt. Heute schauen wir uns aber etwas Fröhlicheres an." Der Bus hielt in der Nähe einer eleganten, überdachten Passage aus Glas und Eisen. „Das ist die Galleria Mazzini, eine Einkaufspassage aus dem 19. Jahrhundert. Schau mal nach oben, wenn wir aussteigen."
 

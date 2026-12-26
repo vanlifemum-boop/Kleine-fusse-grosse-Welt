@@ -125,7 +125,7 @@ Seine Karte vom Haus der Musik wechselte auf Gelb. Nicht wegen Lautstärke allei
 
 Thadeo sah zum Himmel, prüfte den Rückweg und entschied: „Umkehren. Den Schutzauftrag haben wir verstanden. Natur muss nicht beweisen, dass ich meinen Plan fertig bekomme.“
 
-Sie gingen zu einer windgeschützteren Bank. Thadeo zog Bobo aus dem Rucksack und prüfte, ob dessen Schlaufe trocken und fest geblieben war.
+Sie gingen zu einer windgeschützteren Bank. Thadeo zog Bobo aus dem Rucksack und prüfte, ob dessen Fell trocken geblieben war.
 
 Eine Weile hörten sie Wasser gegen Steine schlagen. Es war kein gleichmäßiger Klang. Große und kleine Wellen setzten unterschiedliche Pausen.
 

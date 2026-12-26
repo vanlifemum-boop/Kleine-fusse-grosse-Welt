@@ -15,7 +15,7 @@ Auf dem Frühstückstisch lag kein Rundfahrtplan. Mama hatte die offizielle Fahr
 
 Er zeichnete Kreise und Striche auf eine Karte. Kreise bedeuteten Haltestellen, Striche die Verbindungen. Seine Leitfrage lautete: **Wie wird aus vielen einzelnen Wegen ein Netz, in dem ich mich nicht verliere?**
 
-Sein Entdeckerauftrag hatte vier Knoten: ein Buszeichen, eine sichere Straßenquerung, Big Ben als Orientierungspunkt und ein Ort, zu dem sie am nächsten Tag zurückkehren würden. Bobo bekam einen breiten Gurt um den Bauch. Im Bus sollte er weder auf einer Treppe sitzen noch einen Sitz für Fahrgäste blockieren.
+Sein Entdeckerauftrag hatte vier Knoten: ein Buszeichen, eine sichere Straßenquerung, Big Ben als Orientierungspunkt und ein Ort, zu dem sie am nächsten Tag zurückkehren würden. Bobo kam in den Rucksack, sodass nur sein Kopf herausschaute. Im Bus sollte er weder auf einer Treppe sitzen noch einen Sitz für Fahrgäste blockieren.
 
 „Wir prüfen Störungen kurz vor der Abfahrt“, sagte Mama.
 
@@ -41,7 +41,7 @@ Auf seine erste Karte zeichnete er ein Haltestellenschild mit drei leeren Felder
 
 ## Die Treppe entscheidet mit
 
-Nach einigen Haltestellen wurde der Bus leerer. Thadeo wollte nach oben, doch er prüfte zuerst, ob die Fahrt ruhig genug war und beide Hände frei blieben. Mama nahm den Rucksack. Bobo blieb fest an Thadeos Brust.
+Nach einigen Haltestellen wurde der Bus leerer. Thadeo wollte nach oben, doch er prüfte zuerst, ob die Fahrt ruhig genug war und beide Hände frei blieben. Den Rucksack mit Bobo trug er fest auf dem Rücken.
 
 „Auf der Treppe stehe ich nicht zum Schauen“, sagte er.
 
@@ -55,7 +55,7 @@ Als der Bus anfuhr, schoben sich Fassaden, Baumkronen und Schilder übereinander
 
 Manche Übergänge trugen Hinweise auf dem Asphalt, aus welcher Richtung Verkehr kommen konnte. Thadeo wollte sie später nicht als allgemeine Garantie behandeln. Radfahrende, abbiegende Fahrzeuge oder Baustellen konnten eine Situation verändern.
 
-Bobo saß im Gurt an Thadeos Brust und schaute zum Fenster. Thadeo ließ ihn nicht gegen die Scheibe lehnen. „Er sieht links, ich prüfe beide Seiten“, sagte er.
+Der Rucksack stand jetzt auf Thadeos Schoß, und Bobo schaute heraus zum Fenster. Thadeo ließ ihn nicht gegen die Scheibe lehnen. „Er sieht links, ich prüfe beide Seiten“, sagte er.
 
 ## Ein Netz hat Knoten und Zwischenräume
 

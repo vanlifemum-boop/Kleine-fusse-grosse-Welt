@@ -25,7 +25,7 @@ Sein Entdeckerauftrag bestand aus drei Fragen:
 2. Warum gibt es zwei Röhren?
 3. Woran merkt man unten noch, dass über einem die Elbe fließt?
 
-Bobo saß heute eng in der Trageschlaufe. Im Tunnel sollte nichts lose getragen werden.
+Bobo saß heute fest im Rucksack, nur sein Kopf schaute heraus. Im Tunnel sollte nichts lose getragen werden.
 
 ## Erst einmal nach unten
 
@@ -75,7 +75,7 @@ Heute galten aktuelle Nutzungsregeln, die Besucher beachten mussten. Thadeo und 
 
 Die Wände waren mit hellen Fliesen verkleidet. Regelmäßig erschienen kleine Keramikbilder: Fische, Muscheln, Krebse und andere Motive aus der Elbe.
 
-Die hellen Flächen spiegelten das elektrische Licht. Manche Fliesen glänzten, andere wirkten ein wenig matter. Thadeo stellte sich vor, wie wichtig eine gut zu reinigende, helle Wand in einem langen Tunnel sein konnte. Ohne die Lampen wäre hier kein Tageslicht gewesen, und ohne die Rundung hätte das Erdreich viel schwerer auf der Decke gelegen.
+Die hellen Flächen spiegelten das elektrische Licht. Manche Fliesen glänzten, andere wirkten ein wenig matter. Thadeo stellte sich vor, wie wichtig eine gut zu reinigende, helle Wand in einem langen Tunnel sein konnte. Ohne die Lampen wäre es hier dunkel gewesen, und die runde Form half, den Druck von Erde und Wasser gleichmäßiger zu verteilen.
 
 „Zwei Röhren sind außerdem praktisch, wenn an einer gearbeitet werden muss“, überlegte er.
 
@@ -105,7 +105,7 @@ Thadeo sah nach vorn. Die Röhre wirkte sehr lang. Dann blickte er auf das näch
 
 Am nächsten Motiv prüfte er erneut. Dann wählte er das übernächste. So wurde der Tunnel nicht zu einer einzigen langen Strecke, sondern zu vielen kleinen sicheren Abschnitten.
 
-Bobo lag weich an seiner Brust. Wenn eine Stimme besonders laut widerhallte, legte Thadeo kurz die Hand über Bobos Ohr und sein eigenes.
+Thadeo hatte den Rucksack nach vorn genommen, damit Bobo nah bei ihm war. Wenn eine Stimme besonders laut widerhallte, legte Thadeo kurz die Hand über Bobos Ohr und sein eigenes.
 
 „Wir machen das zusammen“, flüsterte er.
 
@@ -255,7 +255,7 @@ Beim Rückweg zählte Thadeo nicht mehr jedes Tier. Stattdessen suchte er nach E
 
 „Auch. Und weil andere Menschen darin sind.“
 
-Als das Echo wieder anwuchs, hob er die Hand. Mama blieb sofort stehen. Thadeo wartete drei Atemzüge, rückte Bobos Schlaufe zurecht und ging weiter. Es war keine heimliche Pause mehr. Er hatte sie selbst gewählt und musste sich dafür nicht entschuldigen.
+Als das Echo wieder anwuchs, hob er die Hand. Mama blieb sofort stehen. Thadeo wartete drei Atemzüge, rückte den Rucksack mit Bobo zurecht und ging weiter. Es war keine heimliche Pause mehr. Er hatte sie selbst gewählt und musste sich dafür nicht entschuldigen.
 
 ## Der Michel zeigt den nächsten Weg
 

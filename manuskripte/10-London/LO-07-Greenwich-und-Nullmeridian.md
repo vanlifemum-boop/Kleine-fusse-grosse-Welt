@@ -13,7 +13,7 @@ Mama zeigte zwei mögliche Routen. Eine war kürzer und steiler. Die andere mach
 
 „Der Nullmeridian läuft angeblich gerade“, sagte Thadeo. „Unser Weg dorthin nicht.“
 
-Er wählte die längere Route. Bobo saß im Rucksack. An seiner Schlaufe hing die senkrechte Linie, die Thadeo am Ende der Undergroundfahrt gezeichnet hatte.
+Er wählte die längere Route. Bobo saß im Rucksack. Außen daran hing die senkrechte Linie, die Thadeo am Ende der Undergroundfahrt gezeichnet hatte.
 
 Oben auf dem Hügel öffnete sich der Blick über Park, Queen’s House, National Maritime Museum, Themse und die hohen Gebäude weiter hinten. Doch Thadeo drehte sich zuerst zum Observatorium.
 

@@ -129,7 +129,7 @@ Der Umweg war länger und enthielt eine schmale Brücke. Dort wartete Thadeo, bi
 
 „Planänderung eins“, sagte er. „Nicht dramatisch, aber sinnvoll.“
 
-An einer ruhigeren Stelle setzten sie sich oberhalb der nassen Fläche. Thadeo holte Bobo nicht heraus, weil Spritzwasser möglich war. Er legte nur die Hand auf den Rucksack.
+An einer ruhigeren Stelle setzten sie sich auf eine Bank oberhalb der nassen Fläche. Thadeo holte Bobo nicht heraus, weil Spritzwasser möglich war. Er legte nur die Hand auf den Rucksack.
 
 Das Wasser stieg nicht sichtbar wie in einer Badewanne. Es erschien in Fugen, verband kleine Pfützen und zog sich langsam weiter. Thadeo markierte mit den Augen eine Steinkante. Nach einigen Minuten lag der Wasserrand näher daran.
 
@@ -207,7 +207,7 @@ Er formulierte seine Antwort: „*Acqua alta* entsteht, wenn Gezeiten und Wetter
 
 Am Nachmittag fuhren sie zum Bahnhof. Der Weg war wieder trocken, doch Thadeo sah nun jede niedrige Türschwelle anders. Im Vaporetto legte er seine acht Venedig-Karten nebeneinander: Wasserbus, Platz, Palast, Markt, Holz, Glas, Spitze und Wasserstand.
 
-Bobo saß angeschnallt daneben. Thadeo gab ihm das weiße Band vom Burano-Tag und steckte die Museumskarte von Murano dahinter.
+Bobo schaute daneben aus dem Rucksack. Thadeo gab ihm das weiße Band vom Burano-Tag und steckte die Museumskarte von Murano dahinter.
 
 „Venedig ist nicht auf Wasser gebaut, damit es märchenhaft aussieht“, sagte er. „Menschen haben über sehr lange Zeit mit der Lagune gebaut, gearbeitet und gestritten. Jetzt müssen sie mit neuen Veränderungen umgehen.“
 

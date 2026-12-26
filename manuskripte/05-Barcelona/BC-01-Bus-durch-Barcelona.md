@@ -141,7 +141,7 @@ Er erwartete, dass eine berühmte Kirche fertig und unverändert dastand. Stattd
 
 Seine zweite Frage schrieb er besonders sorgfältig:
 
-**Wie baut man an einem Werk weiter, wenn der erste Architekt nicht mehr lebt?**
+**Wie baut man an einem Werk weiter, wenn der berühmte Architekt nicht mehr lebt?**
 
 „Die Antwort braucht einen ganzen Tag“, sagte Mama.
 
@@ -165,9 +165,9 @@ An der nächsten Kreuzung verdeckten Bäume und Häuser die Kirche wieder. Eine 
 
 ## Ein Drache zwischen Bäumen
 
-Die Route stieg durch ein hügeliges Viertel an. Mauern und Wege passten sich dem Gelände an. Am Eingang des Park Güell sah Thadeo Gebäude, die wie Häuser aus einer Fantasiegeschichte wirkten.
+Die Route stieg durch ein hügeliges Viertel an. Mauern und Wege passten sich dem Gelände an. An der Haltestelle für den Park Güell war der Eingang noch nicht zu sehen. Dorthin musste man etwa eine Viertelstunde bergauf laufen.
 
-Auf einem Bild im Busplan erkannte er einen bunten Mosaikdrachen.
+Auf Bildern im Busplan erkannte er Häuser wie aus einer Fantasiegeschichte und einen bunten Mosaikdrachen.
 
 „Dritte Frage: Besteht er aus absichtlich zerbrochenen Teilen?“
 
@@ -183,7 +183,7 @@ Damit waren seine drei Wörter vollständig.
 
 „Genau das kannst du im Park genauer untersuchen.“
 
-Thadeo verglich das Bild des Mosaikdrachen mit den Häusern, die zwischen den Bäumen auftauchten. Auf dem kleinen Foto bestand die Oberfläche aus vielen Farben. Aus der Entfernung konnte er nicht erkennen, wo ein Stück endete und das nächste begann.
+Thadeo betrachtete das Bild des Mosaikdrachen noch einmal genauer. Auf dem kleinen Foto bestand die Oberfläche aus vielen Farben. Er konnte aber nicht erkennen, wo ein Stück endete und das nächste begann.
 
 „Wenn jedes Teil anders ist, muss jemand entscheiden, welches danebenpasst“, sagte er.
 
@@ -245,7 +245,7 @@ Thadeo zeigte nichts sofort. Erst als alle drei Bilder gesammelt waren, erzählt
 
 ## Alte Gassen und neue Fragen
 
-Später näherten sie sich dem historischen Zentrum. Vom Bus aus sah Thadeo enge Gassen, steinerne Fassaden und Plätze, die sich zwischen den Häusern öffneten.
+Später näherte sich der Bus wieder der Plaça de Catalunya. Ganz in der Nähe begann das historische Zentrum. Auf einem Bild im Busplan sah Thadeo enge Gassen, steinerne Fassaden und Plätze, die sich zwischen den Häusern öffneten.
 
 „Barri Gòtic“, las er.
 

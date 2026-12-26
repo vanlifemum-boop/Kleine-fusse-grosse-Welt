@@ -9,7 +9,7 @@
 
 Noch bevor Thadeo die Augen öffnete, hörte er eine Kirchenglocke. Kurz darauf brummte ein Motorroller durch die Straße, ein Lieferwagen piepte beim Rückwärtsfahren, und irgendwo klapperten Tassen. Rom begann nicht mit einem einzigen Geräusch. Die Stadt setzte viele kleine Töne übereinander.
 
-Auf dem Frühstückstisch lag ein Stadtplan. Mama hatte nichts markiert. Daneben standen zwei Scheiben Brot, Aprikosenmarmelade und ein Teller mit Birnenspalten. Bobo saß an die Zuckerdose gelehnt und trug seine Reiseschlaufe bereits um den Bauch.
+Auf dem Frühstückstisch lag ein Stadtplan. Mama hatte nichts markiert. Daneben standen zwei Scheiben Brot, Aprikosenmarmelade und ein Teller mit Birnenspalten. Bobo saß an die Zuckerdose gelehnt. Der Rucksack, aus dem er heute herausschauen sollte, stand schon bereit.
 
 „Rom wird die Ewige Stadt genannt“, sagte Mama. „Was möchtest du an unserem ersten Tag herausfinden?“
 
@@ -105,7 +105,7 @@ Eine lange Schlange zog sich über den Platz. Der Innenraum hätte zu ihrer Leit
 
 „Dann kommen wir an einem anderen Morgen wieder“, sagte Mama sofort.
 
-Sie setzten sich an den Rand eines Brunnens, ohne die Füße ins Wasser zu halten. Bobo lehnte an Thadeos Bauch. Eine Taube untersuchte den Abstand zu einem Brotkrümel, die Kuppel blieb hinter der Front fast verborgen, und auf dem hellen Stein bewegten sich Schatten.
+Sie blieben neben dem Brunnen stehen. Auf den Rand setzten sie sich nicht, denn das war an Roms alten Brunnen verboten. Thadeo hielt Bobo vor seinem Bauch. Eine Taube untersuchte den Abstand zu einem Brotkrümel, die Kuppel blieb hinter der Front fast verborgen, und auf dem hellen Stein bewegten sich Schatten.
 
 Thadeo merkte: Auch Nicht-Hineingehen konnte eine aktive Entscheidung sein.
 
@@ -121,7 +121,7 @@ Mama bot drei Möglichkeiten an: im Oberdeck bleiben und die Kopfhörer abnehmen
 
 Thadeo prüfte seinen Körper. Seine Stirn war heiß, und selbst Bobos weiches Fell fühlte sich kratzig an. „Unten. Wasser. Drei Haltestellen keine neuen Karten.“
 
-Im Unterdeck brummte der Motor deutlicher, aber die Sonne blendete nicht. Mama gab ihm die Flasche. Thadeo schob die vier Karten in Bobos Trageschlaufe. Der Teddy hielt sie nicht wirklich fest; die enge Stoffkante tat es. Trotzdem sah es aus, als bewache Bobo ihre Entdeckungen.
+Im Unterdeck brummte der Motor deutlicher, aber die Sonne blendete nicht. Mama gab ihm die Flasche. Thadeo schob die vier Karten neben Bobo in den Rucksack. Der Teddy hielt sie nicht wirklich fest; die enge Stoffkante tat es. Trotzdem sah es aus, als bewache Bobo ihre Entdeckungen.
 
 Thadeo beobachtete nur noch Farben: ockerfarbene Wände, grüne Fensterläden, weiße Zebrastreifen, blaue Straßenschilder. Nach der dritten Haltestelle konnte er die Ortsnamen wieder auseinanderhalten.
 
@@ -202,7 +202,7 @@ Thadeo drehte den Bleistift zwischen den Fingern. „Rom ist nicht fertig. Aber 
 
 „Die Kuppel, die dreimal verschwunden ist. Dadurch wusste ich, dass ein Stadtplan nicht zeigt, was Häuser verdecken.“
 
-Mama mochte die Entscheidung vor dem Pantheon am liebsten. Bobo bekam den Platz zwischen den vier Karten, weil seine Schlaufe sie in der Pause sicher aufbewahrt hatte.
+Mama mochte die Entscheidung vor dem Pantheon am liebsten. Bobo bekam den Platz zwischen den vier Karten, weil er sie in der Pause im Rucksack bewacht hatte.
 
 Thadeo wählte für morgen das Kolosseum. Seine Frage nach den Menschen in der Arena war noch offen. Danach würden sie das Forum zu Fuß erkunden, das Pantheon an einem ruhigen Morgen besuchen und später den weiteren Spuren folgen.
 

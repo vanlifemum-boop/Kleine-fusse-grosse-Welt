@@ -17,7 +17,7 @@ Thadeo zeichnete eine blaue Linie, darüber eine zweite gestrichelte. Seine Leit
 
 Für seinen Auftrag wählte er vier Flussknoten: Pier, Brücke, Arbeitsboot und Gezeitenspur. Sie wollten keinen reinen Ausflugsdampfer nehmen, sondern einen River Bus, den auch Pendler nutzten. Route, Einstieg und Zugänglichkeit prüften sie aktuell.
 
-Bobo bekam einen Platz in der geschlossenen Schlaufe. Auf dem Außendeck sollte Thadeo beide Hände für Geländer und eigene Balance frei haben. Ein Fluss war kein Abenteuerbecken; Sicherheitsanweisungen der Crew hatten Vorrang vor jeder Suchkarte.
+Bobo bekam seinen Platz im Rucksack, nur sein Kopf schaute heraus. Auf dem Außendeck sollte Thadeo beide Hände für Geländer und eigene Balance frei haben. Ein Fluss war kein Abenteuerbecken; Sicherheitsanweisungen der Crew hatten Vorrang vor jeder Suchkarte.
 
 ## Ein Pier bewegt sich mit
 
@@ -59,7 +59,7 @@ Die heutige London Bridge war nicht die mittelalterliche Brücke mit Häusern, d
 
 „Ein Knoten kann seinen Namen behalten, obwohl das Bauwerk ersetzt wird“, sagte Thadeo.
 
-An der Millennium Bridge erkannte er eine niedrige Fußgängerbrücke. Weiter östlich wartete Tower Bridge mit beweglicher Mitte. Nicht jedes Schiff passte unter jede Brücke bei jedem Wasserstand gleich. Schiffsführende brauchten aktuelle Höhen, Tide und freigegebene Durchfahrt.
+Schon davor, an der Millennium Bridge, hatte er eine niedrige Fußgängerbrücke erkannt. Weiter östlich wartete Tower Bridge mit beweglicher Mitte. Nicht jedes Schiff passte unter jede Brücke bei jedem Wasserstand gleich. Schiffsführende brauchten aktuelle Höhen, Tide und freigegebene Durchfahrt.
 
 Thadeo schrieb: **Eine Brücke verbindet über dem Wasser und ordnet zugleich den Weg darunter.** Das war sein zweiter Flussknoten.
 
@@ -75,7 +75,7 @@ Thadeo zeichnete eine Uhr, aber keine exakte Abfahrtszeit. Er beobachtete stattd
 
 „Routine ist nicht automatisch einfach“, sagte er. „Sie muss jedes Mal sicher ausgeführt werden.“
 
-Bobo schaute aus der Schlaufe, als ein Crewmitglied freundlich den Weg zeigte. Thadeo machte kein Foto von der Person ohne Einwilligung.
+Bobo schaute aus dem Rucksack, als ein Crewmitglied freundlich den Weg zeigte. Thadeo machte kein Foto von der Person ohne Einwilligung.
 
 ## Ebbe zeigt, was Flut verdeckt
 
@@ -159,7 +159,7 @@ Thadeo wollte den schwimmenden Gegenstand nicht vom Pier aus angeln. Das wäre g
 
 Für ein späteres Suchbild entwarf er vier achtsame Aufgaben: Finde ein Arbeitsboot, einen sicheren Abfallbehälter, eine Gezeitenspur und ein Tier mit genügend Abstand. Tiere sollten nicht mit Brot gefüttert oder für Fotos verfolgt werden.
 
-Bobo schaute aus der Schlaufe aufs Wasser. „Er entdeckt kein seltenes Tier, das wir gar nicht sicher bestimmt haben“, sagte Thadeo. „Ein Vogel darf einfach Vogel bleiben, bis eine Fachperson oder ein gutes Bestimmungsmerkmal mehr zeigt.“
+Bobo schaute aus dem Rucksack aufs Wasser. „Er entdeckt kein seltenes Tier, das wir gar nicht sicher bestimmt haben“, sagte Thadeo. „Ein Vogel darf einfach Vogel bleiben, bis eine Fachperson oder ein gutes Bestimmungsmerkmal mehr zeigt.“
 
 Der Lebensraum ergänzte seine Leitfrage. Eine funktionierende Wasserstraße musste nicht nur Fahrgäste und Schiffe verbinden, sondern auch die lebendige Umgebung berücksichtigen, durch die sie führte.
 

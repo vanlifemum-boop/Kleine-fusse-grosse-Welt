@@ -25,7 +25,7 @@ Thadeo holte den Linienplan hervor. Viele Namen standen darauf. Einige Haltestel
 
 Mama gab ihm drei schmale Karten. Auf die erste zeichnete Thadeo ein Boot, auf die zweite eine Brücke und auf die dritte eine Tür direkt am Wasser. Sein Auftrag lautete: herausfinden, wie Menschen, Wege und Häuser miteinander verbunden waren.
 
-Bobo saß in der Trageschlaufe. Thadeo prüfte den Verschluss zweimal. „Ein Wasserbus braucht für Teddys dieselbe Regel wie ein Landbus“, sagte er. „Sicher sitzen.“
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Thadeo prüfte den Verschluss zweimal. „Ein Wasserbus braucht für Teddys dieselbe Regel wie ein Landbus“, sagte er. „Sicher sitzen.“
 
 ## Eine Haltestelle, die schwimmt
 
@@ -81,9 +81,9 @@ Vor ihnen spannte sich eine steinerne Brücke über den Kanal. Auf ihrem Bogen g
 
 „Wir fahren unter einer Brücke durch, statt an einer Ampel zu halten“, sagte Thadeo.
 
-Er begann zu zählen. Manche Brücken waren groß und überquerten den Canal Grande. In kleineren Seitenkanälen sah er kurze Bögen mit Stufen. Jeder verband zwei Wege für Fußgänger. Unter jedem blieb Platz für Boote.
+Er begann zu zählen. Über den ganzen Canal Grande führten nur vier Brücken. In kleineren Seitenkanälen sah er kurze Bögen mit Stufen. Jeder verband zwei Wege für Fußgänger. Unter jedem blieb Platz für Boote.
 
-Als sie sich einer niedriger wirkenden Brücke näherten, prüfte Thadeo mit den Augen den Abstand zum Dach des Vaporettos. Er wusste, dass die Fahrerin oder der Fahrer die Strecke kannte. Trotzdem fühlte es sich gut an, die Form zu verstehen.
+Als sie unter der Brücke hindurchfuhren, prüfte Thadeo mit den Augen den Abstand zum Dach des Vaporettos. Er wusste, dass die Fahrerin oder der Fahrer die Strecke kannte. Trotzdem fühlte es sich gut an, die Form zu verstehen.
 
 „Eine Brücke löst zwei Aufgaben“, sagte er. „Oben gehen Menschen. Unten fahren Boote.“
 
@@ -207,7 +207,7 @@ Auf festem Boden blieb er einen Moment stehen. Seine Knie glaubten noch an das S
 
 „Erst Pause am Rand. Dann erster Blick.“
 
-Sie setzten sich dort, wo sie niemanden behinderten. Thadeo trank Wasser. Bobo lehnte an seinem Rucksack und schaute mit ihm über das Becken. Möwen riefen, Taue knarrten, und die Vaporetti kamen und gingen. Der Markusplatz lag noch hinter den Gebäuden verborgen.
+Sie setzten sich auf eine Bank in den Königlichen Gärten, ganz in der Nähe der Anlegestelle. Thadeo trank Wasser. Bobo lehnte an seinem Rucksack und schaute mit ihm über das Becken. Möwen riefen, Taue knarrten, und die Vaporetti kamen und gingen. Der Markusplatz lag noch hinter den Gebäuden verborgen.
 
 Thadeo legte seine drei Karten nebeneinander. Seine Antwort lautete nun: „Venedig findet Wege, weil Menschen Wasser wie eine Straße lesen. Sie bauen Anleger, verbinden Ufer mit Brücken und geben Booten verschiedene Aufgaben. Aber das Wasser bleibt beweglich. Darum müssen alle genauer aufeinander achten.“
 

@@ -28,7 +28,7 @@ Als sie um die letzte Ecke bogen, tauchte das Aquarium vor ihnen auf – ein lan
 
 „Der aus Genua."
 
-„Genau der. Zusammen mit einem amerikanischen Architekten namens Peter Chermayeff hat er dieses Gebäude entworfen, extra für das Jahr 1992."
+„Genau der. Zusammen mit einem amerikanischen Architekten namens Peter Chermayeff, der die Becken und Räume innen geplant hat, hat er dieses Aquarium entworfen, extra für das Jahr 1992."
 
 „Warum genau 1992?"
 
@@ -42,7 +42,7 @@ Sie kauften ihre Tickets an einem der Automaten und reihten sich in die Schlange
 
 „Kommen viele Menschen hierher?"
 
-„Über eine Million jedes Jahr. Das Aquarium von Genua ist nach dem Aquarium von Valencia in Spanien das zweitgrößte in ganz Europa."
+„Über eine Million jedes Jahr. Das Aquarium von Genua ist das größte in Italien und eines der größten in ganz Europa."
 
 ## Der blaue Planet
 
@@ -62,11 +62,11 @@ Der erste große Höhepunkt war ein riesiges Becken, an dem sich schon viele Bes
 
 „Haie", sagte Thadeo, ruhig, aber mit einem aufmerksamen Blick, der keine Sekunde vom Becken abließ.
 
-„Sandtigerhaie, um genau zu sein. Sie sehen gefährlich aus, mit ihren vielen spitzen Zähnen, sind Menschen gegenüber aber eigentlich eher zurückhaltend."
+„Die grauen dort heißen Sandbankhaie. Sie sehen gefährlich aus, mit ihren vielen spitzen Zähnen, sind Menschen gegenüber aber eigentlich eher zurückhaltend."
 
 „Warum haben die dann so viele Zähne, wenn sie gar nicht so gefährlich sind?"
 
-„Ihre Zähne sind vor allem für Fische gemacht, nicht für große Beute. Und weißt du was Interessantes? Haie verlieren ständig Zähne und bekommen ständig neue nach – ein Sandtigerhai kann im Laufe seines Lebens tausende Zähne verbrauchen."
+„Ihre Zähne sind vor allem für Fische gemacht, nicht für große Beute. Und weißt du was Interessantes? Haie verlieren ständig Zähne und bekommen ständig neue nach – ein Hai kann im Laufe seines Lebens tausende Zähne verbrauchen."
 
 „Tausende? Das wäre bei mir aber ein Problem beim Zahnarzt."
 
@@ -124,15 +124,15 @@ Zweimal am Tag, erklärte ein Schild neben der Scheibe, konnten Besucher sogar d
 
 Ein anderer Delfin schwamm in diesem Moment auf dem Rücken vorbei, als würde er extra für die Besucher eine kleine Vorführung geben, und Thadeo folgte ihm mit dem Blick, bis er hinter einem Felsen im Becken verschwand.
 
-## Die Pinguine und die Antarktis
+## Die Pinguine aus dem kalten Süden
 
 Der Rundgang führte sie weiter zu einem kühleren Bereich, in dem hinter einer Glasscheibe mehrere Pinguine watschelten, manche sprangen elegant ins Wasser und schossen darin wie kleine Torpedos umher.
 
-„Das ist unsere Antarktis-Abteilung", sagte Mama. „Etwas ganz Besonderes, denn kein anderes Museum in ganz Europa zeigt einen ähnlichen Lebensraum für diese speziellen Pinguinarten."
+„Hier leben zwei Arten, Eselspinguine und Magellanpinguine", sagte Mama. „Das Becken sieht aus wie eine felsige Küste auf den Falklandinseln. Die liegen weit im Süden, vor Südamerika."
 
 „Warum ist es hier so kühl?"
 
-„Weil die Temperatur genau nachgebildet wird, wie sie in der Antarktis herrscht – das ist wichtig, damit sich die Pinguine hier wohlfühlen, obwohl wir eigentlich in einer warmen Stadt in Italien sind."
+„Weil es dort, wo diese Pinguine herkommen, viel kühler ist als bei uns. Das ist wichtig, damit sie sich hier wohlfühlen, obwohl wir eigentlich in einer warmen Stadt in Italien sind."
 
 Thadeo beobachtete, wie ein Pinguin ungeschickt über Land watschelte, dann aber, sobald er ins Wasser sprang, blitzschnell und geschickt wurde. „An Land sind sie lustig tollpatschig, aber im Wasser total elegant."
 
@@ -152,7 +152,7 @@ In einem ruhigeren, dämmrigen Becken schwamm ein rundliches, graues Tier gemäc
 
 „Meerjungfrauen? Aber die sehen doch überhaupt nicht wie Meerjungfrauen aus."
 
-„Aus der Nähe natürlich nicht, aber stell dir vor: ein müder Seemann, vielleicht bei schlechtem Licht, sieht von Weitem einen runden Kopf und einen langen, schuppigen Schwanz aus dem Wasser ragen. Aus dieser Fantasie sind wahrscheinlich viele der alten Meerjungfrauen-Legenden entstanden."
+„Aus der Nähe natürlich nicht, aber stell dir vor: ein müder Seemann, vielleicht bei schlechtem Licht, sieht von Weitem einen runden Kopf und einen breiten, runden Schwanz aus dem Wasser ragen. Den Fischschwanz mit den Schuppen hat sich dann die Fantasie dazugedacht. So sind vielleicht manche der alten Meerjungfrauen-Geschichten entstanden."
 
 „Also war die ganze Meerjungfrauen-Geschichte am Ende einfach nur ein müder Seemann, der sich getäuscht hat?"
 
@@ -206,7 +206,7 @@ Nach einer kurzen Pause – Thadeo trank etwas Wasser, während Bobo aus dem Ruc
 
 Ein leuchtend blauer Schmetterling flatterte knapp über Thadeos Kopf hinweg, und er verfolgte ihn mit den Augen, ohne sich hastig zu bewegen. „Der ist wunderschön."
 
-„Das ist ein Morphofalter, der kommt ursprünglich aus Südamerika. Seine Flügel glänzen so blau, weil das Licht auf eine ganz bestimmte Weise von winzigen Schuppen auf den Flügeln reflektiert wird – es ist also gar keine richtige blaue Farbe, sondern ein optischer Trick der Natur."
+„Das könnte ein Morphofalter sein, die leben eigentlich in Mittel- und Südamerika. Seine Flügel glänzen so blau, weil das Licht auf eine ganz bestimmte Weise von winzigen Schuppen auf den Flügeln reflektiert wird – es ist also gar keine richtige blaue Farbe, sondern ein optischer Trick der Natur."
 
 „Ein Trick, der aber wunderschön aussieht."
 
@@ -216,27 +216,27 @@ Ein leuchtend blauer Schmetterling flatterte knapp über Thadeos Kopf hinweg, un
 
 „Leben die Vögel und Schmetterlinge immer hier drin, das ganze Jahr über?"
 
-„Ja, die Biosphäre ist so gebaut, dass drinnen immer ein warmes, feuchtes tropisches Klima herrscht, egal wie kalt oder windig es draußen gerade ist. Für die Tiere ist das wie ein kleines Stück Südamerika mitten in Genua."
+„Ja, die Biosphäre ist so gebaut, dass drinnen immer ein warmes, feuchtes tropisches Klima herrscht, egal wie kalt oder windig es draußen gerade ist. Für die Tiere ist das wie ein kleines Stück Tropen mitten in Genua."
 
 „Ein kleines Stück Dschungel unter einer Glaskuppel."
 
 „Ein sehr schöner Weg, es zu beschreiben."
 
-## Das blaue Schiff – Regenwald und Streichelbecken
+## Das blaue Schiff – ein Wald wie auf Madagaskar
 
-Der letzte große Teil des Rundgangs führte sie über einen kleinen Steg zu einem angebauten Schiffsrumpf.
+Der letzte große Teil des Rundgangs führte sie über einen kleinen Steg zu einem großen blauen Schiff.
 
-„Das war früher tatsächlich der Rumpf eines echten Schiffes", sagte Mama. „Man hat ihn an das Hauptgebäude angebaut, um noch mehr Lebensräume zu zeigen – hier drin ist zum Beispiel ein Stück tropischer Regenwald nachgebildet."
+„Das ist tatsächlich ein echtes Schiff", sagte Mama. „Seit 1998 gehört es zum Aquarium, um noch mehr Lebensräume zu zeigen – hier drin ist zum Beispiel ein Stück Wald von der Insel Madagaskar nachgebildet."
 
-Sie betraten den Schiffsrumpf, in dem es noch feuchter und wärmer war als in der Biosphäre. Wasser plätscherte von kleinen Wasserfällen, und zwischen den Pflanzen bewegten sich bunte Frösche.
+Sie betraten das Schiff, in dem es warm und feucht war. Wasser plätscherte, und die Pflanzen standen so dicht, dass Thadeo kaum hindurchsehen konnte.
 
 „Ist das jetzt Amerika oder Afrika?", fragte Thadeo.
 
-„Ein bisschen von beidem, vermischt zu einer allgemeinen Regenwaldlandschaft. Hier leben zum Beispiel südamerikanische Piranhas, aber auch Tiere aus anderen tropischen Regionen der Welt."
+„Fast Afrika. Madagaskar ist eine riesige Insel im Indischen Ozean, vor der Küste von Afrika. Viele Tiere und Pflanzen dort gibt es sonst nirgendwo auf der Welt."
 
-Thadeo blieb vor einem Becken mit kleinen, silbrig glänzenden Fischen stehen. „Sind das die Piranhas, vor denen alle solche Angst haben?"
+Thadeo blieb am Wasser stehen, in dem kleine, silbrig glänzende Fische schwammen. „Sind das Piranhas, vor denen alle solche Angst haben?"
 
-„Genau die. In Wirklichkeit sind sie aber nicht annähernd so gefährlich, wie es in manchen Filmen dargestellt wird – die meisten Piranha-Arten ernähren sich eher von kleinen Fischen, Insekten und Pflanzen."
+„Nein, Piranhas leben in Südamerika. Aber auch die sind in Wirklichkeit nicht annähernd so gefährlich, wie es in manchen Filmen dargestellt wird – viele Piranha-Arten ernähren sich eher von kleinen Fischen, Insekten und Pflanzen."
 
 „Also noch so eine Geschichte, die übertrieben wurde, wie bei den Haien."
 
@@ -266,7 +266,7 @@ Als sie das Aquarium schließlich verließen, stand die Sonne schon tiefer, und 
 
 „Das war wirklich ein besonderer Tag", sagte Thadeo, während sie langsam Richtung Hotel gingen.
 
-„Das finde ich auch. Weißt du, was mir noch aufgefallen ist? Wir haben heute so viele verschiedene Orte der Welt gesehen, ohne die Stadt zu verlassen – die Antarktis, die Tropen, das offene Meer."
+„Das finde ich auch. Weißt du, was mir noch aufgefallen ist? Wir haben heute so viele verschiedene Orte der Welt gesehen, ohne die Stadt zu verlassen – den kalten Süden, die Tropen, das offene Meer."
 
 „Genua bringt einem die ganze Welt an einen einzigen Ort."
 
@@ -288,4 +288,8 @@ Vor dem Hoteleingang blieb Mama noch einen Moment stehen und schaute zurück zum
 
 „Und die Meerjungfrauen-Geschichte."
 
-„Die auch", sagte Thadeo lächelnd, während er Bobo ein letztes Mal zurechtrückte, bevor sie gemeinsam die Treppe zum Zimmer hinaufgingen, müde, zufrieden, und mit dem Kopf noch voller Bilder von Haien, Delfinen und einem kleinen blauen Schmetterling.
+„Die auch", sagte Thadeo. Er rückte Bobo im Rucksack noch einmal zurecht, sodass der Teddy freie Sicht auf den Hafen hatte.
+
+Eine Weile sagte keiner etwas. Drüben am Wasser ging ein Licht nach dem anderen an.
+
+„Gute Nacht, Delfine", sagte Thadeo leise. Dann hielt er Mama die Tür auf.

@@ -7,7 +7,7 @@
 - **Hauptort:** Kolosseum
 - **Themen:** antike Unterhaltung, Freiheit und Zwang, Architektur, Quellenkritik, Erinnerung
 
-Thadeo wachte vor dem Wecker auf. Auf dem Stuhl lagen sein Sonnenhut und Bobos Trageschlaufe. Daneben hatte Mama die Eintrittsbestätigung bereitgelegt. Die Besuchszeit stand fest, doch davor blieb genug Raum für ein langsames Frühstück.
+Thadeo wachte vor dem Wecker auf. Auf dem Stuhl lagen sein Sonnenhut und der Rucksack für Bobo. Daneben hatte Mama die Eintrittsbestätigung bereitgelegt. Die Besuchszeit stand fest, doch davor blieb genug Raum für ein langsames Frühstück.
 
 „Gestern sah das Kolosseum von außen wie ein Ring mit Lücken aus“, sagte Thadeo. „Heute möchte ich wissen, wessen Stimmen in den Geschichten fehlen.“
 
@@ -17,7 +17,7 @@ Mama legte den Löffel ab. „Das ist eine große Frage.“
 
 Er teilte eine Karte in vier Felder: Bauleute, Zuschauer, Menschen in der Arena und Tiere. Sein Entdeckerauftrag lautete, in jedem Feld mindestens eine Spur zu finden. Eine Spur durfte ein Stein, ein Gang, ein Schild oder auch eine Lücke im Wissen sein.
 
-Vor dem Aufbruch besprachen sie die Besuchsregeln. Bobo blieb in der geschlossenen Trageschlaufe. Thadeo nahm nur einen weichen Stift mit. Wenn Gedränge oder schwere Geschichten zu viel wurden, wollte er die Hand flach auf die Karte legen. Das war ihr Pausenzeichen.
+Vor dem Aufbruch besprachen sie die Besuchsregeln. Bobo blieb im Rucksack, nur sein Kopf schaute heraus. Thadeo nahm nur einen weichen Stift mit. Wenn Gedränge oder schwere Geschichten zu viel wurden, wollte er die Hand flach auf die Karte legen. Das war ihr Pausenzeichen.
 
 „Und wenn ich eine Antwort nicht hören möchte?“
 
@@ -55,7 +55,7 @@ Thadeo suchte drei Wegzeichen: eine Treppe nach oben, einen ringförmigen Gang u
 
 „Also war gute Orientierung nicht automatisch gerecht“, stellte er fest. „Man konnte schnell zu einem Platz geführt werden und trotzdem weniger Rechte haben.“
 
-Von einem Aussichtspunkt blickte er über die Reste der Sitzstufen. Mächtige und privilegierte Menschen saßen anders als ärmere Besucher; Frauen wurden in späterer Zeit bestimmten Bereichen zugeordnet. Versklavte Menschen konnten im Gebäude arbeiten oder Teil der vorgeführten Gewalt sein, ohne frei über ihr Leben bestimmen zu können.
+Von einem Aussichtspunkt blickte er über die Reste der Sitzstufen. Mächtige und privilegierte Menschen saßen anders als ärmere Besucher; Frauen mussten meist auf den obersten Plätzen sitzen. Versklavte Menschen konnten im Gebäude arbeiten oder Teil der vorgeführten Gewalt sein, ohne frei über ihr Leben bestimmen zu können.
 
 Eine Reisegruppe drängte näher. Thadeo spürte einen Rucksack an seinem Arm. Er wich nicht über eine Absperrung aus. Stattdessen deutete er auf eine ruhigere Nische am vorgesehenen Weg.
 
@@ -203,7 +203,7 @@ Draußen zeigte ein Wegweiser zum Forum Romanum und zum Palatin. Hinter Zäunen 
 
 Thadeo faltete seine Karte so, dass alle vier Überschriften sichtbar blieben. „Dann suche ich wieder nach Menschen mit verschiedenen Rechten. Aber auch nach einem ganz normalen Alltag.“
 
-Auf dem Rückweg kaufte Mama zwei Pfirsiche. Thadeo hielt die Papiertüte, während Bobo sicher in der Schlaufe saß. Ein gewöhnlicher Einkauf nach einem schweren Ort fühlte sich nicht respektlos an. Er erinnerte daran, dass Fürsorge in der Gegenwart möglich war.
+Auf dem Rückweg kaufte Mama zwei Pfirsiche. Thadeo hielt die Papiertüte, während Bobo sicher im Rucksack saß. Ein gewöhnlicher Einkauf nach einem schweren Ort fühlte sich nicht respektlos an. Er erinnerte daran, dass Fürsorge in der Gegenwart möglich war.
 
 🔎 *Wusstest du schon? Unter dem heute teilweise fehlenden Arenaboden liegt das Hypogäum mit Gängen und Räumen. Technische Vorrichtungen ermöglichten Auftritte aus dem Untergeschoss – beeindruckende Baukunst, die für gewaltsame Spektakel eingesetzt wurde.*
 

@@ -15,7 +15,7 @@ Mama strich ein Wort auf ihrer Notiz an: **kann**. „Im Petersdom finden Gottes
 
 Thadeo änderte seine Frage: **Welche Stellen helfen Menschen, in einem großen, besuchten Glaubensort aufmerksam zu werden?**
 
-Sein Entdeckerauftrag bestand aus vier Maßstäben: ein Detail nah an seiner Hand, ein Kunstwerk in Menschengröße, ein Bauteil größer als ein Zimmer und die ganze Raumwirkung. Bobo blieb in der Trageschlaufe. Vorher prüften sie aktuelle Kleidungsvorgaben, Sicherheitsregeln und mögliche Einschränkungen durch Feiern. Eine Kirche war kein Ausstellungsraum, der sich immer nach Reiseplänen richtete.
+Sein Entdeckerauftrag bestand aus vier Maßstäben: ein Detail nah an seiner Hand, ein Kunstwerk in Menschengröße, ein Bauteil größer als ein Zimmer und die ganze Raumwirkung. Bobo blieb im Rucksack, nur sein Kopf schaute heraus. Vorher prüften sie aktuelle Kleidungsvorgaben, Sicherheitsregeln und mögliche Einschränkungen durch Feiern. Eine Kirche war kein Ausstellungsraum, der sich immer nach Reiseplänen richtete.
 
 ## Eine Grenze mitten in der Stadt
 
@@ -103,7 +103,7 @@ Thadeo fragte: „Muss ich glauben, dass hier alles genau so ist, um mich richti
 
 „Nein“, sagte Mama. „Du kannst anerkennen, was der Ort anderen bedeutet, Regeln beachten und deine eigenen Fragen behalten.“
 
-Er sah Wappen und reiche Materialien. Solche Kunstwerke entstanden nicht ohne Macht, Geld, Auftraggeber und Arbeit. Päpste und einflussreiche Familien prägten das barocke Rom. Handwerker, Gießer, Steinmetze, Mosaizistinnen und viele weitere Menschen setzten Entwürfe um; ihre Namen waren nicht alle so bekannt wie die der großen Künstler.
+Er sah Wappen und reiche Materialien. Solche Kunstwerke entstanden nicht ohne Macht, Geld, Auftraggeber und Arbeit. Päpste und einflussreiche Familien prägten das barocke Rom. Handwerker, Gießer, Steinmetze, Glaserinnen und viele weitere Menschen setzten Entwürfe um; ihre Namen waren nicht alle so bekannt wie die der großen Künstler.
 
 „Dann frage ich auch hier nach den vielen Händen“, sagte Thadeo. „Schönheit macht Macht nicht unsichtbar.“
 
@@ -161,7 +161,7 @@ An einer digitalen Ansicht sah er Details, die vom Boden aus kaum erkennbar ware
 
 Thadeo ergänzte zu seinen vier Größenmaßstäben einen fünften: **Zeitmaßstab**. Ein Handgriff konnte wenige Minuten dauern, eine Restaurierung Monate, der Bau Generationen und die Pflege niemals endgültig abgeschlossen sein.
 
-Bobo bekam eine erfundene Stellenbezeichnung: „Beobachter für lose Teddyfäden“. Thadeo entdeckte tatsächlich einen Faden an Bobos Schlaufe. Er zog nicht daran, sondern bat Mama später um eine kleine Schere und einen sicheren Stich. Pflege begann manchmal bei Dingen, die in eine Hand passten.
+Bobo bekam eine erfundene Stellenbezeichnung: „Beobachter für lose Teddyfäden“. Thadeo entdeckte tatsächlich einen Faden an Bobos Naht. Er zog nicht daran, sondern bat Mama später um eine kleine Schere und einen sicheren Stich. Pflege begann manchmal bei Dingen, die in eine Hand passten.
 
 Thadeo suchte noch eine Spur der heutigen Gemeinschaft. An einem Informationspunkt lagen Hinweise für Gottesdienste, Pilger und Besucher in mehreren Sprachen. Nicht jede Information richtete sich an dieselbe Gruppe. Ein Mensch, der beten wollte, brauchte anderes als eine Familie, die eine barrierearme Route suchte, oder jemand, der ein Mosaik erforschte.
 
@@ -175,7 +175,7 @@ Er fragte einen Mitarbeiter höflich, wo der nächste Ausgang ohne zusätzliche 
 
 „Aufmerksamkeit bedeutet auch, rechtzeitig den passenden Weg zu fragen“, stellte er fest.
 
-Vor der Tür blieb er kurz stehen, damit seine Augen sich an das helle Licht gewöhnten. Hinter ihm lag ein Raum aus Jahrhunderten, vor ihm der heutige Platz. Der Übergang brauchte nur wenige Schritte und war trotzdem eine eigene Station. Thadeo atmete tief ein, prüfte Bobos Schlaufe und ging erst weiter, als er wieder alle Richtungen unterscheiden konnte.
+Vor der Tür blieb er kurz stehen, damit seine Augen sich an das helle Licht gewöhnten. Hinter ihm lag ein Raum aus Jahrhunderten, vor ihm der heutige Platz. Der Übergang brauchte nur wenige Schritte und war trotzdem eine eigene Station. Thadeo atmete tief ein, prüfte den Rucksack mit Bobo und ging erst weiter, als er wieder alle Richtungen unterscheiden konnte.
 
 ## Vier Maßstäbe auf dem Petersplatz
 

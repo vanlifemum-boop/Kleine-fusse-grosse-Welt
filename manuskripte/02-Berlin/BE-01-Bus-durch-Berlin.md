@@ -25,7 +25,7 @@ Thadeo strich mit dem Finger über das dichte Gewirr aus Straßen und Bahnlinien
 
 Thadeo dachte nach. Er mochte die Vorstellung. Eine große Stadt musste dann kein unordentlicher Haufen sein. Sie konnte zu einer Kette aus Orten werden.
 
-Er setzte Bobo in den Rucksack. Der Teddykopf schaute oben heraus, und Thadeo prüfte zweimal, ob die kleine Schlaufe geschlossen war. Dann steckte er die Stifte und das leere Blatt in die vordere Tasche.
+Er setzte Bobo in den Rucksack. Der Teddykopf schaute oben heraus, und Thadeo prüfte zweimal, ob der Rucksack gut geschlossen war. Dann steckte er die Stifte und das leere Blatt in die vordere Tasche.
 
 „Mein Auftrag ist also, einen Faden durch Berlin zu finden“, sagte er.
 
@@ -69,7 +69,7 @@ Zwischen den Häusern tauchte eine silbrige Kugel auf. Erst schien sie auf einem
 
 „Den erkenne ich wieder“, sagte er. Er hatte ihn schon auf Bildern gesehen. „Wenn die Kugel dort oben ist, kann sie mein erster Kreis sein.“
 
-Er zeichnete in den linken Kreis einen senkrechten Strich mit einer Kugel. Daneben schrieb er **Osten**.
+Er zeichnete in den rechten Kreis einen senkrechten Strich mit einer Kugel. Daneben schrieb er **Osten**.
 
 „Der Turm wurde in der Zeit gebaut, als Berlin geteilt war“, sagte Mama. „Er stand im östlichen Teil der Stadt. Von dort wurden Fernseh- und Radiosignale ausgesendet.“
 
@@ -193,7 +193,7 @@ Eine Weile sagten beide nichts. Thadeo hörte einen Spatz im Gebüsch und das gl
 
 „Auf meinem Plan fehlt ein Zeichen für Pause“, sagte er schließlich.
 
-Er malte ein grünes Blatt zwischen Reichstag und den rechten Kreis.
+Er malte ein grünes Blatt zwischen Reichstag und den linken Kreis.
 
 „Das ist vielleicht das wichtigste Zeichen“, meinte Mama.
 
@@ -211,7 +211,7 @@ Thadeo zeichnete keine Explosion und kein Flugzeug. Er malte einen abgebrochenen
 
 „Alt und neu bleiben zusammen“, sagte er.
 
-Am Bahnhof Zoologischer Garten wurde es wieder lebhaft. Doch diesmal wusste Thadeo, dass sie bald aussteigen würden. Er entdeckte ein Schild zum Zoo und zeichnete in den rechten Kreis eine kleine Tatze.
+Am Bahnhof Zoologischer Garten wurde es wieder lebhaft. Doch diesmal wusste Thadeo, dass sie bald aussteigen würden. Er entdeckte ein Schild zum Zoo und zeichnete in den linken Kreis eine kleine Tatze.
 
 „Jetzt weiß ich, was der zweite Kreis ist“, sagte er. „Der Zoo liegt auf unserer heutigen westlichen Seite.“
 

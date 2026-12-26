@@ -15,7 +15,7 @@ Am Nachmittag legte Thadeo drei Farbkarten nebeneinander: sandgelb, rostbraun un
 
 „Vielleicht alle“, sagte Thadeo. „Fotos sehen je nach Licht anders aus.“
 
-Der Bus brachte sie nach Kampen. Bobo saß in seiner Trageschlaufe und trug keine lose Mütze. Der Wind war kräftig genug, um kleine Dinge fortzuwehen. Mama hatte Wetter und Gezeiten geprüft. Sie wollten nur ausgewiesene Holzstege, Aussichtspunkte und einen freigegebenen Strandzugang benutzen.
+Der Bus brachte sie nach Kampen. Bobo saß im Rucksack, nur sein Kopf schaute heraus, und er trug keine lose Mütze. Der Wind war kräftig genug, um kleine Dinge fortzuwehen. Mama hatte Wetter und Gezeiten geprüft. Sie wollten nur ausgewiesene Holzstege, Aussichtspunkte und einen freigegebenen Strandzugang benutzen.
 
 „Kein Klettern am Kliff und kein Abkürzen durch die Dünen“, sagte Thadeo.
 
@@ -89,7 +89,7 @@ Thadeo ordnete die Karten vom hellsten zum dunkelsten Ton und prüfte die Reihen
 
 Er schrieb Uhrzeit und Wetter neben seine Skizze. Wenn das Kliff später auf einem Foto anders wirkte, wusste er, unter welchem Licht seine heutige Beobachtung entstanden war.
 
-Bobo schaute aus der Trageschlaufe. Thadeo hielt keine Farbkarte direkt an den Teddy. Der Wind hätte sie ihm aus der Hand reißen können. Er klemmte sie sicher unter das Gummiband seines Heftes.
+Bobo schaute aus dem Rucksack. Thadeo hielt keine Farbkarte direkt an den Teddy. Der Wind hätte sie ihm aus der Hand reißen können. Er klemmte sie sicher unter das Gummiband seines Heftes.
 
 ## Schichten aus einer langen Geschichte
 
@@ -147,7 +147,7 @@ Thadeo fotografierte den Kiesel an seinem neuen Platz. Dann gingen sie weiter au
 
 Am Himmel schob sich eine dunklere Wolke vor die Sonne. Der Wind wurde stärker. Sand strich flach über den Strand und prasselte gegen Thadeos Hosenbeine.
 
-Er drehte den Kopf weg und hielt Bobos Trageschlaufe mit einer Hand fest. Bobo war sicher, doch Thadeos Augen begannen zu tränen.
+Er drehte den Kopf weg und hielt den Gurt seines Rucksacks mit einer Hand fest. Bobo war sicher, doch Thadeos Augen begannen zu tränen.
 
 „Zu viel Sand“, sagte er.
 
@@ -159,7 +159,7 @@ Thadeo sah zur dunklen Wolke. Ein längerer Weg würde nicht mehr Farbe zeigen, 
 
 Sie drehten nicht quer durch die Düne ab. Sie folgten dem Strand bis zur markierten Treppe und stiegen langsam hinauf. Oben fanden sie einen geschützten Platz hinter einer festen Abtrennung.
 
-Thadeo schüttete keinen Sand aus Bobos Fell, denn der Teddy war in der Schlaufe sauber geblieben. Er strich nur über seine Pfote.
+Thadeo schüttete keinen Sand aus Bobos Fell, denn der Teddy war im Rucksack sauber geblieben. Er strich nur über sein Ohr.
 
 „Bobo hätte unten gern weitergeguckt“, sagte er. „Aber er hat keine tränenden Augen. Deshalb darf er nicht entscheiden.“
 
@@ -201,7 +201,7 @@ Zuerst passte Rostbraun. Dann leuchtete ein Vorsprung plötzlich warm und dunkel
 
 „Alle drei Karten gewinnen“, sagte Thadeo. „Aber nie überall gleichzeitig.“
 
-Mama machte kein Foto von Thadeo an der Kante. Sie fotografierte ihn auf dem gesicherten Aussichtspunkt, Bobo fest in der Schlaufe und das Kliff weit im Hintergrund.
+Mama machte kein Foto von Thadeo an der Kante. Sie fotografierte ihn auf dem gesicherten Aussichtspunkt, Bobo fest im Rucksack und das Kliff weit im Hintergrund.
 
 Danach steckte Thadeo die Karten weg. Er wollte den nächsten Lichtwechsel mit freien Händen sehen.
 

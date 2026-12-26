@@ -73,7 +73,7 @@ Mama zeigte auf die Kennzeichnung. „Ein Museum sollte erklären, welche Teile 
 
 Thadeo zeichnete drei Linienarten: durchgezogen für Fossil, gepunktet für Ergänzung und wellig für unsicher. Er durfte nicht selbst festlegen, welches Teil wozu gehörte; dafür brauchte er die Museumsinformation.
 
-Dinosaurier lebten in unterschiedlichen Erdzeitaltern. Mehr als tausend Arten waren wissenschaftlich beschrieben worden, und Forschung veränderte Vorstellungen über Haltung, Bewegung, Federn und Verwandtschaft.
+Dinosaurier lebten in unterschiedlichen Abschnitten des Erdmittelalters. Mehr als tausend Arten waren wissenschaftlich beschrieben worden, und Forschung veränderte Vorstellungen über Haltung, Bewegung, Federn und Verwandtschaft.
 
 „Ein altes Museum zeigt nicht automatisch altes Wissen“, sagte Thadeo. „Es muss seine Ausstellung erneuern können.“
 

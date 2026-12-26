@@ -17,7 +17,7 @@ Mama legte einen Löffel so unter das Lineal, dass es wippen konnte. Am kurzen E
 
 Thadeos Leitfrage lautete: **Wie kann eine schwere Brücke Platz machen, ohne ihre Aufgabe als Verbindung zu verlieren?**
 
-Sein Auftrag bestand aus vier Bewegungsbildern: Gelenk, Gegengewicht, Energie und sichere Entscheidung. Den Glasboden setzte er nicht auf die Pflichtliste. Bobo kam in die geschlossene Trageschlaufe; Glasflächen, Treppen und Maschinenräume waren kein Ort für einen frei sitzenden Teddy.
+Sein Auftrag bestand aus vier Bewegungsbildern: Gelenk, Gegengewicht, Energie und sichere Entscheidung. Den Glasboden setzte er nicht auf die Pflichtliste. Bobo kam in den Rucksack, sodass nur sein Kopf herausschaute; Glasflächen, Treppen und Maschinenräume waren kein Ort für einen frei sitzenden Teddy.
 
 Sie prüften Besuchsweg, Sicherheitsregeln, Aufzüge und mögliche Brückenöffnungen. Ein Lift war ein betrieblicher Vorgang für den Schiffsverkehr, keine Schau, die zu jeder Besuchszeit garantiert stattfand.
 
@@ -53,7 +53,7 @@ An einer Wand folgte er der Baugeschichte. Viele Arbeiter hatten Fundamente, Sta
 
 Er zeichnete keine gefährliche Heldenszene auf einem Träger.
 
-Bobo blieb an seiner Brust. Thadeo tippte auf dessen Gurt. „Unser Sicherheitsdetail ist klein, aber es arbeitet.“
+Bobo blieb im Rucksack. Thadeo tippte auf den Rucksackgurt. „Unser Sicherheitsdetail ist klein, aber es arbeitet.“
 
 ## Der Glasboden ist eine Möglichkeit
 
@@ -105,7 +105,7 @@ Bobo bekam einen Fotomoment vor einer Absperrung, sicher in Thadeos Armen. „Er
 
 ## Das Gegengewicht im verborgenen Raum
 
-Eine Darstellung zeigte die Bascule Chambers unter den Zufahrten. Dort bewegten sich die riesigen Gegengewichte, wenn die Brücke öffnete. Diese Räume waren nicht Teil jedes normalen Besuchs und konnten nur unter besonderen Bedingungen zugänglich sein.
+Eine Darstellung zeigte die Bascule Chambers tief in den Brückenpfeilern. Dort bewegten sich die riesigen Gegengewichte, wenn die Brücke öffnete. Diese Räume waren nicht Teil jedes normalen Besuchs und konnten nur unter besonderen Bedingungen zugänglich sein.
 
 Thadeo dachte an seinen Radiergummi am Lineal. „Das Gegengewicht macht die Brücke nicht leicht. Es gleicht einen Teil aus, damit weniger Kraft nötig ist.“
 
@@ -125,7 +125,7 @@ Wieder draußen suchten sie einen ausgewiesenen Beobachtungsplatz. Die angekünd
 
 Signale änderten sich. Schranken schlossen. Fahrzeuge warteten. Dann hoben sich die beiden Brückenblätter langsam. Zwischen ihnen erschien ein Dreieck aus Himmel, das größer wurde. Das Schiff näherte sich auf der Themse.
 
-Thadeo filmte nicht. Er verfolgte mit beiden Händen die Bewegung: Handflächen zuerst waagerecht, dann schräg nach oben. Bobo blieb in der Trageschlaufe, damit Thadeos Hände frei waren.
+Thadeo filmte nicht. Er verfolgte mit beiden Händen die Bewegung: Handflächen zuerst waagerecht, dann schräg nach oben. Bobo blieb im Rucksack, damit Thadeos Hände frei waren.
 
 „Die Straße ist für einen Moment unterbrochen“, sagte er. „Aber der Flussweg wird verbunden.“
 
@@ -141,7 +141,7 @@ Die City Bridge Foundation verwaltete und unterhielt Tower Bridge zusammen mit w
 
 „Wenn eine Brücke nur dann Aufmerksamkeit bekommt, wenn sie klemmt, ist es zu spät“, sagte Thadeo.
 
-Mama verglich vorbeugende Wartung mit Bobos Gurt. Vor jeder Fahrt zog Thadeo kurz daran. Er wartete nicht, bis Bobo rutschte. Bei einer großen Brücke waren Prüfungen natürlich viel genauer, dokumentiert und von Fachpersonen ausgeführt.
+Mama verglich vorbeugende Wartung mit den Gurten an Bobos Rucksack. Vor jeder Fahrt zog Thadeo kurz daran. Er wartete nicht, bis etwas rutschte. Bei einer großen Brücke waren Prüfungen natürlich viel genauer, dokumentiert und von Fachpersonen ausgeführt.
 
 Thadeo zeichnete eine Schraube. Dann strich er sie durch und malte stattdessen mehrere Verbindungstypen. „Ich weiß nicht, ob genau diese Stelle eine Schraube, einen Bolzen oder etwas anderes braucht.“
 
@@ -163,7 +163,7 @@ Mama fragte, was geschehen würde, wenn eine Prüfung ein Problem zeigte. „Dan
 
 Manchmal konnte eine Spur sofort beobachtet, aber erst nach Messung verstanden werden. Temperatur ließ Metall sich ausdehnen und zusammenziehen. Verkehr erzeugte wiederholte Belastungen. Wasser und feuchte Luft griffen Oberflächen an. Farbe war an Stahlteilen deshalb nicht nur Dekoration, sondern konnte auch Schutzfunktion haben.
 
-Thadeo suchte zwei Blautöne an der Brücke. Er wollte nicht behaupten, jede sichtbare Schicht stamme aus derselben Zeit. Tower Bridge hatte im Lauf ihrer Geschichte unterschiedliche Farbfassungen getragen und war neu gestrichen worden. Für eine historische Doppelseite mussten Farbzeitpunkt und Anlass belegt sein.
+Thadeo suchte Blau und Weiß an der Brücke. Er wollte nicht behaupten, jede sichtbare Schicht stamme aus derselben Zeit. Tower Bridge hatte im Lauf ihrer Geschichte unterschiedliche Farbfassungen getragen und war neu gestrichen worden. Für eine historische Doppelseite mussten Farbzeitpunkt und Anlass belegt sein.
 
 „Pflege verändert manchmal, was Besucher sehen“, sagte er. „Aber sie soll nicht heimlich eine falsche Vergangenheit erfinden.“
 

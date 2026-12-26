@@ -110,7 +110,7 @@ Er legte die Karte mit dem Zirkelkreis neben die Baumzeichnung. „Diese Karte g
 
 Sie setzten sich auf eine Bank. Das farbige Licht lag nicht still. Mit dem Stand der Sonne veränderten sich Helligkeit und Richtung.
 
-Thadeo hielt seine Hand in einen blauen Lichtfleck. Seine Haut sah plötzlich anders aus. Dann wanderte er einen Schritt weiter in warmes Orange.
+Thadeo hielt seine Hand in einen blauen Lichtfleck. Seine Haut sah plötzlich anders aus. Später ging er auf die andere Seite der Kirche, in warmes Orange.
 
 „Die Fenster malen, ohne die Wand anzufassen.“
 

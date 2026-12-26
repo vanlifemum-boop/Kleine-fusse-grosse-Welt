@@ -221,7 +221,7 @@ Mama faltete den Plan mit ihm. „Unsere nächste Reise beginnt wieder mit einer
 
 „Hamburg“, sagte Thadeo. „Dann suche ich auf dem Stadtplan zuerst den Wasserfaden. Vielleicht erklärt er mir, wie Hafen, Speicher und Innenstadt zusammengehören.“
 
-Bobo kam in den Rucksack. Thadeo prüfte die Schlaufe. Hinter ihnen rief ein Tier, doch er drehte sich nicht noch einmal um. Ein guter Abschied brauchte keine letzte Vorstellung.
+Bobo kam in den Rucksack. Thadeo prüfte den Verschluss. Hinter ihnen rief ein Tier, doch er drehte sich nicht noch einmal um. Ein guter Abschied brauchte keine letzte Vorstellung.
 
 🔎 **Wusstest du schon?**
 

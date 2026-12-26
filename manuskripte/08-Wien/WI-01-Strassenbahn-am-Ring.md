@@ -15,7 +15,7 @@ Am Morgen zeichnete Thadeo einen Kreis auf eine Karte von Wien. Zumindest wollte
 
 Mama stellte die Wasserflasche neben seine Karte. „Die Ringstraße umschließt einen großen Teil der Innenstadt. Aber sie ist keine mit dem Zirkel gezogene Kreislinie.“
 
-Vor dem Haus klingelte eine Straßenbahn. Die Wiener nannten sie auch **Bim** – ein Wort, das an das helle Warnsignal erinnerte, das man an manchen Stellen hörte. Bobo saß in seiner Trageschlaufe. Thadeo hatte ihm eine kleine Papierkarte zugesteckt, auf der nur drei Zeichen standen: ein Auge, ein Ohr und ein Pfeil.
+Vor dem Haus klingelte eine Straßenbahn. Die Wiener nannten sie auch **Bim** – ein Wort, das an das helle Warnsignal erinnerte, das man an manchen Stellen hörte. Bobo saß im Rucksack, nur sein Kopf schaute heraus. Thadeo hatte ihm eine kleine Papierkarte zugesteckt, auf der nur drei Zeichen standen: ein Auge, ein Ohr und ein Pfeil.
 
 „Heute prüfe ich, ob eine Straßenbahn eine Stadtkarte zeichnen kann“, erklärte Thadeo. „Mit dem Auge suche ich Gebäude. Mit dem Ohr höre ich Haltestellen. Und der Pfeil zeigt, wann wir aussteigen.“
 
@@ -35,7 +35,7 @@ Als die Straßenbahn hielt, öffneten sich mehrere Türen. Thadeo trat zur Seite
 
 „Erst Platz machen, dann hineingehen“, sagte Thadeo.
 
-Sie fanden zwei Sitze, doch Thadeo setzte sich nicht sofort ans Fenster. Er prüfte, ob jemand den Platz dringender brauchte, und stellte den Rucksack so zwischen seine Füße, dass kein Gang versperrt war. Bobo blieb angeschnallt in der Schlaufe.
+Sie fanden zwei Sitze, doch Thadeo setzte sich nicht sofort ans Fenster. Er prüfte, ob jemand den Platz dringender brauchte, und stellte den Rucksack so zwischen seine Füße, dass kein Gang versperrt war. Bobo blieb darin sitzen und schaute oben heraus.
 
 Die Türen schlossen. Ein Ton erklang, der Wagen setzte sich ruckfrei in Bewegung, und die Schienen antworteten mit einem leisen Singen in der Kurve.
 
@@ -139,7 +139,7 @@ Thadeo bedankte sich. Als die Bim später klingelnd weiterfuhr, winkte er nicht 
 
 Im Park klang der Verkehr gedämpfter. Blätter bewegten sich über einer Bank, Kies knirschte unter Schuhen, und von der Ringstraße kam nur noch ein fernes Rollen.
 
-Thadeo holte Bobo aus der Schlaufe. Auf dessen Papierkarte war der Pfeil während der Fahrt umgeknickt.
+Thadeo holte Bobo aus dem Rucksack. Auf dessen Papierkarte war der Pfeil während der Fahrt umgeknickt.
 
 „Bobo wollte offenbar schon früher aussteigen“, sagte Mama.
 

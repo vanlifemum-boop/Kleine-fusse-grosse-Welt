@@ -15,7 +15,7 @@ Thadeo stellte sich nicht direkt unter den Turm. Er ging erst so weit zurück, b
 
 „Wenn ich den ganzen Turm zeichne, wird Bobo nur ein Punkt“, sagte er.
 
-Der Teddy saß in der Trageschlaufe. Thadeo hielt ihn kurz neben das Blatt. Im Vergleich zum Turm war nicht nur Bobo winzig. Auch die Menschen am Eingang sahen aus der Entfernung wie bunte Striche aus.
+Der Teddy schaute aus dem Rucksack. Thadeo hielt das Blatt kurz neben ihn. Im Vergleich zum Turm war nicht nur Bobo winzig. Auch die Menschen am Eingang sahen aus der Entfernung wie bunte Striche aus.
 
 „Heute geht es genau darum“, sagte Mama. „Wie verändert Entfernung das, was wir sehen?“
 
@@ -51,7 +51,7 @@ Er malte keine hundert Bauteile. Ein Kreis mit sechs Segmentlinien genügte.
 
 „Turmgeheimnis Nummer eins“, sagte er. „Die Kugel sieht von unten leicht aus, wurde aber Stück für Stück in großer Höhe montiert.“
 
-Bobo bekam auf dem Blatt eine winzige Bauarbeiterkappe. In Wirklichkeit blieb sein Kopf natürlich unbedeckt und sicher in der Schlaufe.
+Bobo bekam auf dem Blatt eine winzige Bauarbeiterkappe. In Wirklichkeit blieb sein Kopf natürlich unbedeckt und schaute sicher aus dem Rucksack.
 
 ## Dreihundertachtundsechzig Meter
 
@@ -61,7 +61,7 @@ Thadeo schrieb die Turmhöhe auf sein Blatt: **368 Meter**. Die Zahl war genau, 
 
 Mama zeigte nicht sofort einen fertigen Vergleich. „Welche Höhe kennst du aus den letzten Tagen?“
 
-Thadeo dachte an die Reichstagskuppel. Sie war ungefähr 23 Meter hoch. Er rundete vorsichtig und rechnete nicht im Kopf bis auf die letzte Stelle. „Der ganze Fernsehturm ist deutlich mehr als fünfzehn solcher Kuppelhöhen“, sagte er. „Aber die Formen kann man nicht wirklich aufeinanderstapeln.“
+Thadeo dachte an die Reichstagskuppel. Sie war ungefähr 23 Meter hoch. Er rundete vorsichtig und rechnete nicht im Kopf bis auf die letzte Stelle. „Der ganze Fernsehturm ist ungefähr so hoch wie sechzehn solcher Kuppeln“, sagte er. „Aber die Formen kann man nicht wirklich aufeinanderstapeln.“
 
 „Genau. Ein Vergleich hilft bei der Vorstellung, bleibt aber ein Vergleich.“
 
@@ -101,7 +101,7 @@ Im Aufzug gab es kein Fenster nach draußen. Das gefiel ihm. Als die Fahrt began
 
 Die Fahrt dauerte nur kurz. Thadeo zählte nicht die Sekunden, denn technische Angaben wie Fahrzeiten konnten sich ändern. Wichtiger war das Gefühl: Der Boden summte, seine Knie wurden leicht, dann bremste die Kabine.
 
-Oben trat Thadeo nicht sofort an ein Fenster. Er ging zuerst zu einer inneren Wand, stellte beide Füße fest hin und atmete. Bobo kam in den Rucksack, damit Thadeo die Hände frei hatte.
+Oben trat Thadeo nicht sofort an ein Fenster. Er ging zuerst zu einer inneren Wand, stellte beide Füße fest hin und atmete. Bobo blieb im Rucksack, damit Thadeo die Hände frei hatte.
 
 „Von hier sehe ich noch gar nichts“, sagte Mama.
 
@@ -147,7 +147,7 @@ Das Brandenburger Tor war schwieriger. Von oben ragte es nicht hoch über die Um
 
 Er setzte fünf kleine Lücken in den dritten Kreis.
 
-Hinter dem Tor lag die gläserne Kuppel des Reichstagsgebäudes. Sie spiegelte das Licht anders als die Steinbauten ringsum. Thadeo legte die Finger nicht an die Scheibe, sondern zeichnete die Form in die Luft nach. Der vierte Kreis bekam eine Spirale.
+Rechts vom Tor lag die gläserne Kuppel des Reichstagsgebäudes. Sie spiegelte das Licht anders als die Steinbauten ringsum. Thadeo legte die Finger nicht an die Scheibe, sondern zeichnete die Form in die Luft nach. Der vierte Kreis bekam eine Spirale.
 
 Den Tiergarten erkannte er nicht an einem einzelnen Baum. Von oben wurde aus vielen Kronen eine große grüne Fläche. Das war sein fünfter Kreis.
 

@@ -57,7 +57,7 @@ Thadeo hielt seinen Papierrahmen vor die Vitrine, ohne das Glas zu berühren. Er
 
 „Ich beginne mit der Küche.“
 
-Er zählte Gefäße, betrachtete Oberflächen und suchte nach Spuren von Arbeit. Das Haus war gegen Ende des 17. Jahrhunderts für eine wohlhabende Amsterdamerin zusammengestellt worden. Es war kein Kinderzimmer-Spielzeug, sondern eine teure Darstellung eines idealen Haushalts.
+Er zählte Gefäße, betrachtete Oberflächen und suchte nach Spuren von Arbeit. Das Haus war ab dem Ende des 17. Jahrhunderts für eine wohlhabende Amsterdamerin zusammengestellt worden. Es war kein Kinderzimmer-Spielzeug, sondern eine teure Darstellung eines idealen Haushalts.
 
 „Ideal für wen?“, fragte Thadeo.
 

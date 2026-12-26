@@ -38,7 +38,7 @@ Thadeo schüttelte den Kopf.
 
 Mama lächelte. „Genau wie eine Versicherung, nur vor über 500 Jahren erfunden. Genua war überhaupt einer der ersten Orte, an denen so etwas wie moderne Bankgeschäfte entstanden sind."
 
-Der Bus fuhr an einem besonders großen, rosafarbenen Palast vorbei.
+Der Bus fuhr an einem besonders großen, roten Palast vorbei.
 
 „Das ist der Palazzo Rosso, der Rote Palast, benannt nach seiner Fassadenfarbe. Direkt daneben steht der Palazzo Bianco, der Weiße Palast. Beide gehörten einst der Familie Brignole-Sale und sind heute Museen, in denen man Gemälde von berühmten Künstlern wie Rubens oder Van Dyck ansehen kann."
 
@@ -60,7 +60,7 @@ Der Bus rollte langsam weiter, vorbei an schmalen Seitengassen, in denen Wäsche
 
 Wenig später erreichten sie den großen runden Platz mit dem Brunnen, den Thadeo schon kannte.
 
-„Piazza De Ferrari", sagte er. „Und da drüben ist das Opernhaus, wo Paganini und Verdi gespielt haben."
+„Piazza De Ferrari", sagte er. „Und da drüben ist das Opernhaus, wo die Opern von Verdi gespielt werden."
 
 „Sehr gut gemerkt. Aber schau mal genauer auf das riesige Gebäude mit den Bögen daneben."
 
@@ -70,15 +70,15 @@ Wenig später erreichten sie den großen runden Platz mit dem Brunnen, den Thade
 
 „Wie denn?"
 
-„Der Doge, so nannte man den Herrscher, wurde von einem Rat aus wichtigen Bürgern gewählt – nicht vererbt. Er durfte nur zwei Jahre im Amt bleiben, dann musste ein neuer gewählt werden. Das sollte verhindern, dass eine einzelne Familie zu mächtig wird."
+„Der Doge, so nannte man den Herrscher, wurde von einem Rat aus wichtigen Bürgern gewählt – nicht vererbt. Seit dem Jahr 1528 durfte er nur zwei Jahre im Amt bleiben, dann musste ein neuer gewählt werden. Das sollte verhindern, dass eine einzelne Familie zu mächtig wird."
 
 „Das klingt schon fast wie bei uns, wo Präsidenten gewählt werden."
 
-„Ein bisschen, ja! Genua war damals seiner Zeit voraus. Insgesamt gab es über 180 Dogen in der Geschichte der Republik."
+„Ein bisschen, ja! Allerdings durften damals nur Männer aus reichen, vornehmen Familien mitbestimmen, nicht alle Menschen. Insgesamt gab es über 180 Dogen in der Geschichte der Republik."
 
 „180? Das sind ja viele Männer für so ein kleines Land."
 
-„Genua war zwar klein, aber sehr mächtig – und weil jeder Doge nur zwei Jahre regieren durfte, kommen über mehrere hundert Jahre natürlich viele verschiedene Männer zusammen. Manche waren beliebt, manche weniger. Manche haben Kriege gewonnen, andere haben die Stadt fast in den Ruin getrieben."
+„Genua war zwar klein, aber sehr mächtig – und weil jeder Doge in den letzten rund 270 Jahren der Republik nur zwei Jahre regieren durfte, kommen natürlich viele verschiedene Männer zusammen. Manche waren beliebt, manche weniger. Manche haben Kriege gewonnen, andere haben die Stadt fast in den Ruin getrieben."
 
 „Was ist mit dem allerletzten passiert?"
 
@@ -86,7 +86,7 @@ Wenig später erreichten sie den großen runden Platz mit dem Brunnen, den Thade
 
 „Napoleon hat also Genua erobert?"
 
-„So ähnlich. Er hat viele Republiken in Europa damals verändert oder aufgelöst. Für Genua bedeutete das das Ende von über 700 Jahren Unabhängigkeit als eigener Staat."
+„So ähnlich. Er hat viele Republiken in Europa damals verändert oder aufgelöst. Für Genua bedeutete das das Ende von rund 700 Jahren Unabhängigkeit als eigener Staat."
 
 Thadeo blickte auf den Palast, während der Bus langsam weiterfuhr. „700 Jahre ist eine sehr lange Zeit."
 
@@ -96,7 +96,7 @@ Thadeo blickte auf den Palast, während der Bus langsam weiterfuhr. „700 Jahre
 
 Nach einigen Minuten Fahrt durch belebte Straßen hielt der Bus vor einem großen, geschäftigen Gebäude, aus dem ständig Menschen mit Koffern strömten.
 
-„Das ist Genova Brignole, einer der beiden großen Bahnhöfe der Stadt", erklärte Mama. „Er wurde im 19. Jahrhundert gebaut, als das Reisen mit dem Zug in ganz Europa immer wichtiger wurde."
+„Das ist Genova Brignole, einer der beiden großen Bahnhöfe der Stadt", erklärte Mama. „Den ersten Bahnhof gab es hier schon 1868. Das Gebäude, das du heute siehst, ist von 1905. Damals wurde das Reisen mit dem Zug in ganz Europa immer wichtiger."
 
 „Wohin fahren die Züge von hier?"
 
@@ -120,15 +120,15 @@ Der Bus bog nun in eine breite Straße mit hohen Arkaden ein, unter denen sich u
 
 „Die mit den Bögen?"
 
-„Das ist die Ponte Monumentale. Im Zweiten Weltkrieg, 1943, fiel während eines Luftangriffs eine Bombe genau in der Nähe dieser Brücke. Viele Häuser wurden zerstört, und leider sind auch Menschen gestorben, die in einem Luftschutzkeller Schutz gesucht hatten."
+„Das ist die Ponte Monumentale, sie ist schon über hundert Jahre alt. Im Zweiten Weltkrieg haben Flugzeuge immer wieder Bomben auf Genua geworfen. Besonders schlimm war eine Nacht im August 1943. Auch eine Kirche an dieser Straße wurde getroffen, viele Häuser in der Stadt wurden zerstört, und leider sind auch Menschen gestorben. Unter den Bögen der Brücke stehen heute die Namen von Menschen, die damals für die Freiheit gekämpft haben."
 
 Thadeo wurde still. „Das ist traurig."
 
-„Es ist wirklich traurig", sagte Mama ruhig. „Aber die Stadt hat die Straße nach dem Krieg wieder aufgebaut, mit den schönen Arkaden, die du heute siehst. Das zeigt auch etwas Wichtiges: Städte können nach schweren Zeiten wieder aufblühen."
+„Es ist wirklich traurig", sagte Mama ruhig. „Aber die Menschen haben ihre Stadt nach dem Krieg wieder aufgebaut. Die schönen Arkaden, die du hier siehst, sind sogar noch älter als der Krieg. Das zeigt auch etwas Wichtiges: Städte können nach schweren Zeiten wieder aufblühen."
 
 Sie fuhren eine Weile schweigend weiter, bis Thadeo auf ein Gebäude mit einer runden Kuppel zeigte. „Was ist das da?"
 
-„Das ist der Mercato Orientale, die 'östliche Markthalle'. Dort verkaufen die Genuesen seit über hundert Jahren Obst, Gemüse, Fisch und Käse. Der Name kommt daher, dass an dieser Stelle früher ein Kloster stand, das dem Heiligen Anton von Padua gewidmet war und Verbindungen zum Orient hatte."
+„Das ist der Mercato Orientale, die 'östliche Markthalle'. Dort verkaufen die Genuesen seit über hundert Jahren Obst, Gemüse, Fisch und Käse. Der Name verrät, wo die Halle steht: im Osten der alten Innenstadt. Eröffnet wurde sie 1899, und zwar im Kreuzgang eines Klosters, der nie ganz fertig geworden war."
 
 „Können wir da mal Focaccia kaufen?"
 
@@ -162,11 +162,11 @@ Als der Bus die Kuppe erreichte, ragte eine riesige, kuppelgekrönte Basilika vo
 
 „Wow", sagte Thadeo, dann korrigierte er sich sofort mit einem kleinen Grinsen. „Also, das ist wirklich groß."
 
-„Das ist die Basilika Santa Maria Assunta di Carignano. Ein reicher Kaufmann namens Bendinelli Sauli wollte im Jahr 1481 zeigen, wie mächtig und wohlhabend seine Familie war – also beauftragte er den Bau einer Kirche, die genauso beeindruckend sein sollte wie der Petersdom in Rom."
+„Das ist die Basilika Santa Maria Assunta di Carignano. Ein reicher Kaufmann namens Bendinelli Sauli wollte, dass man seine Familie nie vergisst. Im Jahr 1481 schrieb er deshalb in seinen letzten Willen, dass von seinem Geld eine Kirche gebaut werden soll."
 
 „Hat er das geschafft?"
 
-„Der Architekt, ein Mann namens Galeazzo Alessi, begann erst 1552 mit dem eigentlichen Bau. Und es dauerte über 50 Jahre, bis die Kuppel im Jahr 1602 fertig war."
+„Ja, aber er selbst hat sie nie gesehen. Erst viele Jahre später suchten seine Nachkommen einen Architekten aus, Galeazzo Alessi, und 1552 begann der Bau. Und dann dauerte es noch einmal rund 50 Jahre, bis um 1602 die große Kuppel fertig war."
 
 „50 Jahre – das ist noch länger als beim Opernhaus, das wieder aufgebaut wurde."
 
@@ -190,9 +190,9 @@ Der Bus rollte zurück Richtung Zentrum und hielt an einem belebten Platz mit ei
 
 „Einen echten Wasserfall?"
 
-„Einen von Menschen gebauten, ja, mit Teichen und kleinen Brücken. Als Di Negro 1859 starb, hat seine Familie den Park der Stadt geschenkt, damit alle Menschen ihn genießen können, nicht nur reiche Leute."
+„Einen von Menschen gebauten, ja, mit Teichen und kleinen Brücken. Den hat die Stadt später anlegen lassen. Di Negro starb 1857, und ein paar Jahre danach hat die Stadt seinen Garten gekauft, damit alle Menschen ihn genießen können, nicht nur reiche Leute."
 
-„Das war nett von ihnen."
+„Das war nett von der Stadt."
 
 „Das finde ich auch. Oben auf der Treppe steht übrigens eine Statue von Giuseppe Mazzini – einem der wichtigsten Männer, die dafür gekämpft haben, dass Italien ein einziges, vereintes Land wird, so wie wir es vorhin bei der Straße Via XX Settembre schon besprochen haben."
 
@@ -202,7 +202,7 @@ Der Bus rollte zurück Richtung Zentrum und hielt an einem belebten Platz mit ei
 
 „Er durfte nicht nach Hause?"
 
-„Lange nicht, nein. Aber er hat trotzdem weitergekämpft, mit Worten und Ideen statt mit Waffen. Deshalb steht heute überall in Italien eine Statue oder eine Straße, die nach ihm benannt ist – die Menschen erinnern sich noch heute daran, wie wichtig seine Ideen waren."
+„Lange nicht, nein. Aber er hat trotzdem weitergekämpft, vor allem mit Worten und Ideen, manchmal aber auch mit Aufständen. Deshalb steht heute überall in Italien eine Statue oder eine Straße, die nach ihm benannt ist – die Menschen erinnern sich noch heute daran, wie wichtig seine Ideen waren."
 
 Im Park hörte man das leise Plätschern des kleinen Wasserfalls, und ein paar Kinder liefen kichernd über die kleinen Steinbrücken, während ihre Eltern auf einer Bank in der Sonne saßen.
 
@@ -210,11 +210,11 @@ Im Park hörte man das leise Plätschern des kleinen Wasserfalls, und ein paar K
 
 Der Bus hielt kurz an einem unscheinbaren Gebäude, aus dem Menschen ein- und ausgingen.
 
-„Hier ist der Eingang zu einem der berühmtesten Aufzüge der Stadt", sagte Mama. „Er bringt die Menschen seit 1910 hinauf zur Spianata Castelletto, einer großen, flachen Aussichtsterrasse."
+„Hier ist der Eingang zu einem der berühmtesten Aufzüge der Stadt", sagte Mama. „Er bringt die Menschen seit 1909 hinauf zur Spianata Castelletto, einer großen, flachen Aussichtsterrasse."
 
 „Warum ist die Terrasse so flach und leer?"
 
-„Weil dort früher eine Festung stand. Doch die Genueser hatten Angst, dass diese Festung eines Tages gegen die eigene Stadt benutzt werden könnte, falls Feinde sie einnehmen. Also haben sie sie 1848 selbst abgerissen."
+„Weil dort früher eine Festung stand. Doch die Genueser hatten Angst, dass diese Festung eines Tages gegen die eigene Stadt benutzt werden könnte. Also haben sie sie 1849, während eines Aufstands, selbst abgerissen."
 
 „Ihre eigene Festung?"
 
@@ -256,7 +256,7 @@ Der Bus fuhr weiter, näher zum Hafen, und hielt vor einem zweiten, ebenfalls se
 
 „Genau das macht einen guten Anführer manchmal aus – nicht nur Mut, sondern auch die richtigen Entscheidungen zur richtigen Zeit."
 
-Thadeo drückte Bobo an sich und schaute aus dem Fenster auf die vielen Reisenden, die mit ihren Koffern zum Bahnhof eilten. „Genua hat wirklich viele wichtige Männer hervorgebracht. Kolumbus, Paganini, Verdi, jetzt dieser Admiral."
+Thadeo drückte Bobo an sich und schaute aus dem Fenster auf die vielen Reisenden, die mit ihren Koffern zum Bahnhof eilten. „Genua hat wirklich viele wichtige Männer hervorgebracht. Kolumbus, Paganini, Mazzini, jetzt dieser Admiral."
 
 „Das stimmt. Genua nennt sich selbst manchmal 'La Superba' – die Stolze oder die Überlegene. Und wenn man sich anschaut, wie viele berühmte Menschen von hier kamen, versteht man auch, warum."
 
@@ -266,7 +266,7 @@ Die letzte Station der roten Route führte sie wieder zurück zum Hafen, vorbei 
 
 „Wir sind wieder da, wo wir gestartet sind", sagte Mama. „Der Kreis schließt sich."
 
-Thadeo lehnte sich zurück und ließ den Tag noch einmal Revue passieren: die Paläste der Via Garibaldi, der Dogenpalast mit seiner besonderen Geschichte, der Bahnhof Brignole, die Bombenspuren an der Via XX Settembre, die riesige Kuppel von Carignano, der versteckte Wasserfall im Park, der alte Aufzug, der zweite Bahnhof mit der Geschichte von Andrea Doria.
+Thadeo lehnte sich zurück und ließ den Tag noch einmal Revue passieren: die Paläste der Via Garibaldi, der Dogenpalast mit seiner besonderen Geschichte, der Bahnhof Brignole, die traurige Geschichte an der Via XX Settembre, die riesige Kuppel von Carignano, der versteckte Wasserfall im Park, der alte Aufzug, der zweite Bahnhof mit der Geschichte von Andrea Doria.
 
 „Mama, ich glaube, ich könnte noch tagelang durch diese Stadt fahren und würde immer noch etwas Neues lernen."
 

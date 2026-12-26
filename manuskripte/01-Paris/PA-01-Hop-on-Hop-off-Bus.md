@@ -33,7 +33,7 @@ Er zog eine kleine Karteikarte aus seinem Reiserucksack. „Ich suche heute vier
 
 Mama reichte ihm einen Bleistift. „Das ist dein Paris-Auftrag.“
 
-Bobo kam in die Trageschlaufe. Sein Kopf schaute heraus, und Thadeo prüfte den Verschluss selbst. Dann faltete er den großen Plan nicht ganz ordentlich, aber sorgfältig genug zusammen.
+Bobo kam in den Rucksack. Sein Kopf schaute oben heraus, und Thadeo prüfte den Verschluss selbst. Dann faltete er den großen Plan nicht ganz ordentlich, aber sorgfältig genug zusammen.
 
 ## Oben im roten Bus
 
@@ -43,7 +43,7 @@ An der Haltestelle stand ein Bus mit zwei Stockwerken. Von unten wirkte das ober
 
 Thadeo betrachtete die Treppe. „Oben. Aber nicht ganz vorne. Dort schauen alle gleichzeitig hin.“
 
-Sie fanden zwei Plätze an der Seite. Thadeo setzte sich innen, Mama außen. Bobo blieb fest in der Schlaufe. Der Bus ruckelte an, und plötzlich glitt die Stadt an ihnen vorbei. Balkone mit schwarzen Geländern zogen fast auf Augenhöhe vorüber. Unter ihnen warteten Motorroller an einer Ampel. Ein Hund saß so ernst in einem Fahrradkorb, als müsse er den Weg kontrollieren.
+Sie fanden zwei Plätze an der Seite. Thadeo setzte sich innen, Mama außen. Bobo blieb im Rucksack auf Thadeos Schoß. Der Bus ruckelte an, und plötzlich glitt die Stadt an ihnen vorbei. Balkone mit schwarzen Geländern zogen fast auf Augenhöhe vorüber. Unter ihnen warteten Motorroller an einer Ampel. Ein Hund saß so ernst in einem Fahrradkorb, als müsse er den Weg kontrollieren.
 
 Thadeo legte die Karteikarte auf seine Knie. Er zeichnete vier leere Kästchen. In das erste malte er zwei schräge Linien, die sich oben trafen. Im zweiten entstand ein Dreieck. Das dritte bekam zwei Türme, das vierte eine Wellenlinie.
 
@@ -113,7 +113,7 @@ Thadeo dachte nach. „Nicht alles suchen. Drei Kunstwerke reichen. Eines mit Fl
 
 Er schrieb eine kleine Drei neben die Pyramide. Damit war auch für den Louvre-Tag eine Regel entstanden: genau sehen statt alles sehen.
 
-Bobo schaute aus der Schlaufe zur Karte. „Bobo findet drei bestimmt sehr vernünftig“, sagte Thadeo. „Er kann ja nicht einmal blinzeln, wenn es zu viel wird.“
+Bobo schaute aus dem Rucksack zur Karte. „Bobo findet drei bestimmt sehr vernünftig“, sagte Thadeo. „Er kann ja nicht einmal blinzeln, wenn es zu viel wird.“
 
 ## Der große Bogen im Straßenstern
 
@@ -189,7 +189,7 @@ Mama bemerkte es. „Möchtest du unten sitzen, aussteigen oder erst einmal die 
 
 Thadeo brauchte einen Moment. Dann sagte er deutlich: „Aussteigen. Nicht noch einen Ort. Nur eine ruhige Bank.“
 
-Sie stiegen an der nächsten geeigneten Haltestelle aus und gingen auf einen kleinen Platz mit Bäumen. Das Laub dämpfte die Straßengeräusche. Thadeo setzte sich, zog Bobo aus der Schlaufe und legte ihn auf seinen Schoß.
+Sie stiegen an der nächsten geeigneten Haltestelle aus und gingen auf einen kleinen Platz mit Bäumen. Das Laub dämpfte die Straßengeräusche. Thadeo setzte sich, zog Bobo aus dem Rucksack und legte ihn auf seinen Schoß.
 
 „Ich habe alle vier Zeichen gefunden“, sagte er nach einer Weile. „Trotzdem fühlt es sich an, als hätte ich hundert Dinge gesehen.“
 

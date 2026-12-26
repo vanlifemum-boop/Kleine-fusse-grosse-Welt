@@ -19,7 +19,7 @@ Thadeo hielt eine längliche Karte in der Hand. Darauf hatte er fünf Brückenb�
 
 „Eine Form, eine Farbe, eine Figur, ein Geräusch oder eine Aussicht.“
 
-Bobo saß heute in der Trageschlaufe. Thadeo hatte außerdem eine dünne Regenhülle für den Rucksack eingepackt. Auf einem Boot konnte Wind schnell kühler werden als an Land.
+Bobo saß heute im Rucksack, nur sein Kopf schaute heraus. Thadeo hatte außerdem eine dünne Regenhülle für den Rucksack eingepackt. Auf einem Boot konnte Wind schnell kühler werden als an Land.
 
 Sie gingen über die sichere Gangway an Bord und suchten draußen zwei Plätze an der Seite. Von dort konnte Thadeo Ufer und Brücken sehen, ohne ständig den Kopf drehen zu müssen.
 
@@ -45,7 +45,7 @@ Thadeo stellte beide Füße parallel und tat so, als wäre er selbst ein Tropfen
 
 Als das Boot eine Kurve nahm, prüfte er erneut. Nicht seine Sitzseite entschied, sondern die Flussrichtung.
 
-„Das ist wie bei einer Bühne“, sagte er. „Bühnenlinks gehört zu der Person auf der Bühne, nicht zu den Zuschauern.“
+„Das ist wie bei meinem Pullover“, sagte er. „Der linke Ärmel bleibt der linke, egal, von wo mich jemand anschaut.“
 
 Mama nickte. „Eine feste Blickrichtung verhindert Missverständnisse.“
 
@@ -103,7 +103,7 @@ Etwas später glitt das Boot unter einer leichter wirkenden Brücke hindurch. Ih
 
 „Pont des Arts“, las Thadeo.
 
-Diese Brücke war als Fußgängerbrücke gedacht. Keine Reihe von Autos verdeckte die Menschen. Von unten sah Thadeo Schuhe, Kinderbeine und einen kleinen Hund zwischen den Stäben des Geländers vorbeiziehen.
+Diese Brücke war als Fußgängerbrücke gedacht. Keine Reihe von Autos verdeckte die Menschen. Von unten sah Thadeo Schuhe, Kinderbeine und einen kleinen Hund hinter den Glasscheiben des Geländers vorbeiziehen.
 
 „Mein Merkzeichen ist: langsame Wege“, entschied er.
 

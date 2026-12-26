@@ -17,7 +17,7 @@ Heute trug er ein kleines Klemmbrett bei sich. Darauf hatte er fünf leere Käst
 
 „Nein“, sagte Thadeo. „Gestern habe ich fünf Durchgänge gesehen. Ich möchte prüfen, ob es wirklich fünf sind. In jedes Kästchen kommt eine Entdeckung.“
 
-Bobo saß in der Trageschlaufe vor Thadeos Bauch. So konnte der Teddy nach vorn zum Tor schauen, statt rückwärts aus dem Rucksack.
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Thadeo trug den Rucksack heute vorn, damit der Teddy zum Tor schauen konnte.
 
 Sie kamen mit der Bahn. Als sie die Station verließen, hörte Thadeo zuerst Straßenmusik und viele Schritte. Dann öffnete sich vor ihnen der Pariser Platz. Heller Stein lag unter einem blassen Vormittagshimmel. Menschen blieben stehen, fotografierten, gingen weiter oder warteten aufeinander.
 
@@ -63,7 +63,7 @@ Unter dem Tor war die Figurengruppe auf dem Dach nicht zu sehen. Deshalb gingen 
 
 „Quadriga bedeutet ein Wagen, der von vier Pferden nebeneinander gezogen wird“, sagte Mama. „Der Bildhauer Johann Gottfried Schadow schuf die Figurengruppe.“
 
-Thadeo stellte Bobo vorsichtig auf das Klemmbrett und hob beides nur so hoch, dass der Teddy im Foto unter den Pferden saß. Mama machte das Bild. Danach kam Bobo sofort wieder in die Schlaufe.
+Thadeo stellte Bobo vorsichtig auf das Klemmbrett und hob beides nur so hoch, dass der Teddy im Foto unter den Pferden saß. Mama machte das Bild. Danach kam Bobo sofort wieder in den Rucksack.
 
 „Bobo denkt, die Pferde fahren jeden Abend vom Dach herunter“, sagte Thadeo.
 
@@ -173,7 +173,7 @@ Auf der westlichen Seite blieb er stehen und blickte zurück durch mehrere Säul
 
 ## Eine Pause mit Durchblick
 
-Am Rand des Tiergartens fanden sie eine Bank unter Bäumen. Der Wind roch nach feuchter Erde. Thadeo nahm Bobo aus der Schlaufe und setzte ihn neben sich. Zwischen zwei Baumstämmen blieb das Brandenburger Tor sichtbar, aber die Stimmen vom Platz klangen nur noch wie ein fernes Murmeln.
+Am Rand des Tiergartens fanden sie eine Bank unter Bäumen. Der Wind roch nach feuchter Erde. Thadeo nahm Bobo aus dem Rucksack und setzte ihn neben sich. Zwischen zwei Baumstämmen blieb das Brandenburger Tor sichtbar, aber die Stimmen vom Platz klangen nur noch wie ein fernes Murmeln.
 
 Mama reichte Thadeo Apfelschnitze. Er aß langsam und sah durch die Blätter zum hellen Tor.
 

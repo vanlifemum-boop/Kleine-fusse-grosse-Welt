@@ -33,7 +33,7 @@ Thadeo brauchte einen Moment. Dann nahm er den roten Stift und zog ein Kreuz dur
 
 Sein neuer Entdeckerauftrag bekam vier Felder: Warnung lesen, sicheren Ort wählen, Veränderungen beobachten und erst nach offizieller Entwarnung neu entscheiden.
 
-Bobo blieb nicht in der Trageschlaufe. Thadeo setzte ihn in die Mitte des Bettes, weit weg vom geöffneten Fenster.
+Bobo blieb nicht im Rucksack. Thadeo setzte ihn in die Mitte des Bettes, weit weg vom geöffneten Fenster.
 
 „Heute braucht er keinen Sandschutz“, sagte er. „Heute braucht er einen Drinnenplatz.“
 
@@ -245,7 +245,7 @@ Danach sollte ihre Reise viel weiter nach Süden führen, nach Barcelona. Mama h
 
 „Auf Sylt hat oft die Natur entschieden, welchen Weg wir nehmen“, sagte Thadeo. „In Barcelona darf ich zwischen zwei Linien wählen. Ich beginne wieder mit einer, nicht mit der ganzen Stadt.“
 
-Er steckte Bobo sicher in die Trageschlaufe. Neben die letzte Sylt-Seite legte er zwei lose Fäden, einen roten und einen blauen, für den ersten Morgen in Barcelona.
+Er steckte Bobo sicher in den Rucksack, sodass der Kopf herausschaute. Neben die letzte Sylt-Seite legte er zwei lose Fäden, einen roten und einen blauen, für den ersten Morgen in Barcelona.
 
 Er schloss das Heft, nahm Mama an die Hand und ging mit ihr auf dem freigegebenen Weg zurück. Hinter ihnen rauschte das Meer. Vor ihnen wartete der Bahnhof.
 

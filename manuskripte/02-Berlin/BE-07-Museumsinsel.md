@@ -99,7 +99,7 @@ Er legte den ersten glatten Stein in die rechte Tasche. Dort stieß er leise geg
 
 ## Ein Gesicht und viele Fragen
 
-Für das zweite Objekt gingen sie in den Bereich des alten Ägypten. Thadeo wählte die Büste der Königin Nofretete. Sie stand frei sichtbar, doch Regeln schützten den Raum und das empfindliche Werk. Thadeo blieb in dem vorgesehenen Abstand.
+Für das zweite Objekt gingen sie in den Bereich des alten Ägypten. Thadeo wählte die Büste der Königin Nofretete. Sie stand allein in einer hohen Vitrine, und Regeln schützten den Raum und das empfindliche Werk. Thadeo blieb in dem vorgesehenen Abstand.
 
 Das Gesicht wirkte ruhig. Eine hohe blaue Krone ragte über der Stirn auf. Farben lagen noch auf der Oberfläche, obwohl die Büste mehr als dreitausend Jahre alt war. Ein Auge war ausgearbeitet, im anderen fehlte die Einlage.
 

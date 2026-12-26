@@ -83,7 +83,7 @@ Thadeo hatte auf Schildern und Postkarten drei verschiedene Ausdrücke entdeckt:
 
 „Wenn die Mauer gefallen ist, warum steht sie dann hier noch?“, fragte er.
 
-Mama schlug vor, die Wörter nacheinander zu prüfen. Grenzöffnung bedeutete, dass die Übergänge passierbar wurden. Mit **Mauerfall** bezeichneten Menschen die politische Wende und das Ende der trennenden Grenzanlage. Die Betonmauer war aber nicht überall im selben Augenblick umgekippt. Viele Teile wurden später abgebaut, zerlegt oder als Erinnerungsstücke bewahrt.
+Mama schlug vor, die Wörter nacheinander zu prüfen. Grenzöffnung bedeutete, dass die Übergänge passierbar wurden. Mit **Mauerfall** meinten Menschen vor allem den 9. November 1989, als die Mauer ihre trennende Macht verlor. Die Betonmauer war aber nicht überall im selben Augenblick umgekippt. Viele Teile wurden später abgebaut, zerlegt oder als Erinnerungsstücke bewahrt.
 
 „Ein Wort kann also einen großen Vorgang zusammenfassen“, sagte Thadeo. „Es ist nicht wie ein einzelner Bauklotz, der umfällt.“
 

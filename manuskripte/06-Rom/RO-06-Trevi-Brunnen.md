@@ -39,7 +39,7 @@ Auf seinen Streifen schrieb Thadeo bei **ankommen**: **Das Leitungswasser bekomm
 
 ## Ein Aquädukt unter der Erzählung
 
-An einer seitlichen Stelle lasen sie die offizielle Erklärung. Die Aqua Virgo war in der Antike unter Agrippa angelegt worden, um Wasser in das Marsfeld zu führen. Über viele Jahrhunderte wurde das System verändert und erhalten. Der barocke Trevi-Brunnen entstand viel später; Nicola Salvi gewann im achtzehnten Jahrhundert den Wettbewerb für den Entwurf, und Giuseppe Pannini führte die Arbeiten zum Abschluss.
+An einer seitlichen Stelle lasen sie die offizielle Erklärung. Die Aqua Virgo war in der Antike unter Agrippa angelegt worden, um Wasser in das Marsfeld zu führen. Über viele Jahrhunderte wurde das System verändert und erhalten. Der barocke Trevi-Brunnen entstand viel später; Nicola Salvis Entwurf wurde im achtzehnten Jahrhundert ausgewählt, und Giuseppe Pannini führte die Arbeiten zum Abschluss.
 
 „Also ist die Wasserleitung antik, aber der Brunnen sieht nicht antik aus“, sagte Thadeo.
 

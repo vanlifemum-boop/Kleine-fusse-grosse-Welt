@@ -17,7 +17,7 @@ Thadeo malte drei blaue Linien auf Transparentpapier: Fluss damals, Küste damal
 
 Er wollte fünf Alltagsspuren sammeln: Wohnen, Essen, Arbeiten, Begegnen und Transportieren. Keine musste vollständig erhalten sein. Ein Mosaik, eine Treppe, ein Straßenbelag oder ein Lagerraum konnte genügen.
 
-Bobo saß in der Trageschlaufe. Thadeo befestigte einen winzigen Papierbeutel daran. „Für eine Hafenlieferung“, erklärte er. Der Beutel blieb leer. Ausgrabungsorte waren keine Stellen zum Einsammeln alter Steine.
+Bobo saß im Rucksack, nur sein Kopf schaute heraus. Außen daran befestigte Thadeo einen winzigen Papierbeutel. „Für eine Hafenlieferung“, erklärte er. Der Beutel blieb leer. Ausgrabungsorte waren keine Stellen zum Einsammeln alter Steine.
 
 ## Durch das Tor auf eine lange Straße
 
