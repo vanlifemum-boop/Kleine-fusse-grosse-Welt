@@ -1001,6 +1001,489 @@
       "alt": "Blick durch das Gitter vom Kulturpalast über Warschau",
       "width": 900,
       "height": 1200
+    },
+    {
+      "file": "kolberg-leuchtturm-von-oben.jpg",
+      "place": "Kolberg",
+      "alt": "Der runde Leuchtturm von Kolberg von oben gesehen, dahinter die Ostsee",
+      "width": 558,
+      "height": 1200
+    },
+    {
+      "file": "bialystok-buchstaben.jpg",
+      "place": "Białystok",
+      "alt": "Mama steht in den riesigen Buchstaben Białystok auf dem Marktplatz",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "bialystok-wasser-marktplatz.jpg",
+      "place": "Białystok",
+      "alt": "Thadeo läuft über den Marktplatz, hinten spritzt Wasser aus einem roten Schlauch",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "unterwegs-rotes-w.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo steht von hinten vor einem riesigen roten Buchstaben W",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "versailles-spiegelsaal-nebenan.jpg",
+      "place": "Versailles",
+      "alt": "Mama und Thadeo in einem prächtigen Saal im Schloss Versailles",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "genua-strand-bagni.jpg",
+      "place": "Genua",
+      "alt": "Thadeo sitzt am Strand auf einer Decke, davor liegt eine Haifischtasche",
+      "width": 719,
+      "height": 1069
+    },
+    {
+      "file": "genua-bustour-ausblick.jpg",
+      "place": "Genua",
+      "alt": "Thadeo und Bobo sitzen im offenen Bus und schauen hinaus",
+      "width": 674,
+      "height": 1200
+    },
+    {
+      "file": "paris-macaron-turm.jpg",
+      "place": "Paris",
+      "alt": "Thadeo schaut im Schaufenster auf einen Turm aus rosa und weißen Macarons",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "krakau-wieliczka-salzleuchter.jpg",
+      "place": "Krakau",
+      "alt": "Mama und Thadeo mit Löwenmütze unter einem leuchtenden Kronleuchter aus Salz",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "unterwegs-papagei.jpg",
+      "place": "Unterwegs",
+      "alt": "Ein blau-gelber Ara sitzt auf Mamas Schulter",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "unterwegs-kuestenstrasse.jpg",
+      "place": "Unterwegs",
+      "alt": "Blick aus dem Auto auf das Meer, am Spiegel hängt ein Seepferdchen",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "hajnowka-lok-tx-200.jpg",
+      "place": "Hajnówka",
+      "alt": "Eine schwarze Schmalspur-Dampflok mit roten Rädern",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "hajnowka-holzwaggon.jpg",
+      "place": "Hajnówka",
+      "alt": "Thadeo steht auf der Plattform eines alten Holzwaggons",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "hajnowka-im-wald-mit-dir.jpg",
+      "place": "Hajnówka",
+      "alt": "Mama und Thadeo Kopf an Kopf vor dicken Baumstämmen",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "file": "unterwegs-boot-schwimmweste.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo mit Hut und Schwimmweste auf einem Boot",
+      "width": 594,
+      "height": 408
+    },
+    {
+      "file": "energylandia-gelber-bus.jpg",
+      "place": "Energylandia",
+      "alt": "Mama und Thadeo vor einem gelben Bus im Stil amerikanischer Schulbusse",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "camper-geburtstag.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo sitzt im Camper vor einem Teller mit Donuts und einer Kerze",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "camper-halloween-skelett.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo als Gespenst mit Eimer und Kürbistasche vor dem Camper",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "file": "camper-halloween-schminke.jpg",
+      "place": "Unterwegs",
+      "alt": "Mama und Thadeo mit aufgemalten Nähten im Gesicht",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "kiel-leuchtturm-mit-dir.jpg",
+      "place": "Kiel",
+      "alt": "Mama und Thadeo lachen vor dem roten Leuchtturm in Kiel-Holtenau",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "masuren-herz.jpg",
+      "place": "Masuren",
+      "alt": "Thadeo steht in einem großen bunt bemalten Herz am See",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "masuren-herz-mit-dir.jpg",
+      "place": "Masuren",
+      "alt": "Mama vor dem bunten Herz, in dem Thadeo steht",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "barcelona-strohhuete.jpg",
+      "place": "Barcelona",
+      "alt": "Mama und Thadeo mit großen Strohhüten am Meer",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "barcelona-zug-am-strand.jpg",
+      "place": "Barcelona",
+      "alt": "Thadeo schaut aus dem Zug auf Palmen und Strand, daneben ein grüner Luftballon",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "rezept-sushi-belegen.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo belegt im Camper ein Algenblatt mit Reis und Fisch",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "carolinensiel-tuer-am-meer.jpg",
+      "place": "Carolinensiel",
+      "alt": "Thadeo schaut hinter einer schwarzen Haustür hervor, die ganz allein am Meer steht",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "carolinensiel-strandkoerbe-mit-dir.jpg",
+      "place": "Carolinensiel",
+      "alt": "Mama und Thadeo bei Sonnenuntergang vor vielen weißen Strandkörben",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "bielsko-lichterhund-mit-dir.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Mama und Thadeo vor dem riesigen leuchtenden Hund Reksio",
+      "width": 1200,
+      "height": 694
+    },
+    {
+      "file": "bielsko-baum-mit-dir.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Mama und Thadeo vor einem leuchtenden Weihnachtsbaum",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "bielsko-don-pedro.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Thadeo fasst der Figur des Spions Don Pedro an die lange Nase",
+      "width": 1200,
+      "height": 991
+    },
+    {
+      "file": "bielsko-floetenfrosch.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Thadeo neben einem Frosch aus Bronze, der Flöte spielt",
+      "width": 1200,
+      "height": 855
+    },
+    {
+      "file": "bielsko-drache.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Thadeo neben einem Drachen aus Bronze und seinem Auto",
+      "width": 1200,
+      "height": 845
+    },
+    {
+      "file": "bielsko-reksio.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Thadeo mit der Bronzefigur des Hundes Reksio an einem Brunnen",
+      "width": 1200,
+      "height": 901
+    },
+    {
+      "file": "bielsko-lichterstrasse.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Lichterketten über einer nassen Straße in der Altstadt",
+      "width": 1200,
+      "height": 844
+    },
+    {
+      "file": "bielsko-rentiere.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Leuchtende Rentiere ziehen einen Schlitten mit Weihnachtsmann",
+      "width": 1200,
+      "height": 782
+    },
+    {
+      "file": "bielsko-baum.jpg",
+      "place": "Bielsko-Biała",
+      "alt": "Ein Weihnachtsbaum voller Lichter auf dem Platz",
+      "width": 1200,
+      "height": 889
+    },
+    {
+      "file": "hel-turm-meer.jpg",
+      "place": "Hel",
+      "alt": "Blick vom Turm in Hel über Strand, rote Dächer und Meer",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "file": "hel-turm-thadeo.jpg",
+      "place": "Hel",
+      "alt": "Thadeo oben im Turm neben einer gelben Windrose",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "file": "unterwegs-buddeln-am-meer.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo gräbt mit Eimer und Schaufel am Meer",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "file": "genua-riesenrad-rundblick.jpg",
+      "place": "Genua",
+      "alt": "Blick aus dem Riesenrad über den Hafen von Genua",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "file": "stegna-wellen.jpg",
+      "place": "Stegna",
+      "alt": "Wellen hinter dem blauen Strandtor von Stegna",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "file": "leipzig-riesenrad-dreht.jpg",
+      "place": "Leipzig",
+      "alt": "Ein leuchtendes Riesenrad hinter einem Baum aus Lichtern",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "leipzig-karussell.jpg",
+      "place": "Leipzig",
+      "alt": "Ein zweistöckiges Karussell mit Pferden und goldenen Lichtern",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "koeln-muenze-praegen.jpg",
+      "place": "Köln",
+      "alt": "Thadeo mit Zylinder und Hasenohren hält eine frisch geprägte Münze hoch",
+      "width": 1071,
+      "height": 1200
+    },
+    {
+      "file": "wolfsburg-loewe-an-der-tuer.jpg",
+      "place": "Wolfsburg",
+      "alt": "Thadeo mit Löwenmütze an einer Glastür in der Autostadt",
+      "width": 961,
+      "height": 1200
+    },
+    {
+      "file": "wolfsburg-tiere-suchen.jpg",
+      "place": "Wolfsburg",
+      "alt": "Thadeo kniet mit einem Suchblatt neben einem silbernen Rennwagen",
+      "width": 1200,
+      "height": 1200
+    },
+    {
+      "file": "wolfsburg-wer-lenkt.jpg",
+      "place": "Wolfsburg",
+      "alt": "Ein blauer Wegweiser am Wasser mit der Frage: Wer lenkt Sie eigentlich?",
+      "width": 1200,
+      "height": 1152
+    },
+    {
+      "file": "berlin-brandenburger-tor.jpg",
+      "place": "Berlin",
+      "alt": "Ein weißer Camper steht vor dem Brandenburger Tor an der Ampel",
+      "width": 1200,
+      "height": 1152
+    },
+    {
+      "file": "berlin-siegessaeule.jpg",
+      "place": "Berlin",
+      "alt": "Ein Camper vor der Siegessäule im Abendlicht",
+      "width": 1184,
+      "height": 1200
+    },
+    {
+      "file": "berlin-goldelse-mit-dir.jpg",
+      "place": "Berlin",
+      "alt": "Mama und Thadeo oben auf der Siegessäule, direkt unter der goldenen Viktoria",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-zwerg-daumen-hoch.jpg",
+      "place": "Zabrze",
+      "alt": "Thadeo mit Bergmannshut neben einem riesigen Zwerg mit roter Mütze",
+      "width": 910,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-saebelkampf.jpg",
+      "place": "Zabrze",
+      "alt": "Thadeo und der Riesenzwerg spielen Säbelkampf",
+      "width": 1164,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-bergmann.jpg",
+      "place": "Zabrze",
+      "alt": "Thadeo vor einem Maskottchen mit grauem Bart und großem Hammer",
+      "width": 608,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-blumenzwerg.jpg",
+      "place": "Zabrze",
+      "alt": "Thadeo mit Stoffhund Reksio, auf dem Tisch ein Zwerg mit Sonnenblume",
+      "width": 920,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-zwerg-schaut.jpg",
+      "place": "Zabrze",
+      "alt": "Der Riesenzwerg schaut Thadeo über die Schulter",
+      "width": 968,
+      "height": 1200
+    },
+    {
+      "file": "kaschubei-lapalice-schloss.jpg",
+      "place": "Kaschubei",
+      "alt": "Das nie fertig gebaute Schloss von Łapalice mit Türmen aus Ziegeln",
+      "width": 1200,
+      "height": 600
+    },
+    {
+      "file": "kaschubei-lapalice-tor.jpg",
+      "place": "Kaschubei",
+      "alt": "Ein Torturm mitten im Wald, die Sonne scheint durch die Blätter",
+      "width": 1200,
+      "height": 1054
+    },
+    {
+      "file": "karsznice-schild.jpg",
+      "place": "Karsznice",
+      "alt": "Das Schild am Freilichtmuseum für Lokomotiven",
+      "width": 1085,
+      "height": 1200
+    },
+    {
+      "file": "karsznice-schneepflug.jpg",
+      "place": "Karsznice",
+      "alt": "Eine alte rostige Schneeschleuder auf Schienen hinter einem Stoppschild",
+      "width": 1047,
+      "height": 1200
+    },
+    {
+      "file": "karsznice-zwischen-loks.jpg",
+      "place": "Karsznice",
+      "alt": "Thadeo mit Löwenmütze läuft zwischen zwei großen Dampfloks hindurch",
+      "width": 964,
+      "height": 1200
+    },
+    {
+      "file": "karsznice-lok-gesicht.jpg",
+      "place": "Karsznice",
+      "alt": "Eine rostige Dampflok ganz nah von vorn",
+      "width": 776,
+      "height": 1200
+    },
+    {
+      "file": "camper-swiebodzin.jpg",
+      "place": "Świebodzin",
+      "alt": "Ein weißer Camper vor der riesigen Christusfigur in Świebodzin",
+      "width": 1200,
+      "height": 986
+    },
+    {
+      "file": "silvester-krone-und-loewe.jpg",
+      "place": "Unterwegs",
+      "alt": "Mama mit goldener Krone und Thadeo mit Löwenmütze nachts am Strand",
+      "width": 1200,
+      "height": 813
+    },
+    {
+      "file": "silvester-funkenblumen.jpg",
+      "place": "Unterwegs",
+      "alt": "Mama am Strand, hinter ihr leuchtet Feuerwerk über dem Meer",
+      "width": 1200,
+      "height": 739
+    },
+    {
+      "file": "silvester-gruenes-licht.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo schaut am nächtlichen Strand dem Feuerwerk zu",
+      "width": 1200,
+      "height": 804
+    },
+    {
+      "file": "camper-thuerkies-schild.jpg",
+      "place": "Nöda",
+      "alt": "Schild von ThürKies See-Camping im Schnee mit einem Pfeil zum Parkplatz",
+      "width": 1126,
+      "height": 1200
+    },
+    {
+      "file": "camper-steg-im-eis.jpg",
+      "place": "Nöda",
+      "alt": "Verschneiter Holzsteg am zugefrorenen Alperstedter See mit Schilf und Rettungsring",
+      "width": 1200,
+      "height": 1168
+    },
+    {
+      "file": "messe-camper-koenig.jpg",
+      "place": "Unterwegs",
+      "alt": "Thadeo mit Löwenmütze neben einer großen grünen Figur mit Sonnenbrille und Camper-König-Krone",
+      "width": 711,
+      "height": 1200
+    },
+    {
+      "file": "messe-eichhoernchen.jpg",
+      "place": "Unterwegs",
+      "alt": "Ein großes Eichhörnchen mit blauem Halstuch legt Thadeo die Pfoten auf die Schultern",
+      "width": 632,
+      "height": 1200
     }
   ]
 }
