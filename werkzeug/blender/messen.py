@@ -54,7 +54,7 @@ def messen(ort,wer,wurzel):
         a,b=y0[z],y1[z]
         if rk and rk[0]-15<z<rk[1]+15: a=max(a,vor)
         k=np.sqrt(max(.05,1-(max(0,kinn+44-z)/42)**2));m=(a+b)/2;uh[z]=max((h-(4.5 if zp-50<z<zh and not bobo else 1.5))*(.45+.55*k),3);ux[z]=x;uy[z]=(m-(m-a-2)*k,m+(b-2-m)*k)
-    q=sorted(uh);w=g1([uh[z] for z in q],2.);uh.update({z:float(v) if z<za else uh[z] for z,v in zip(q,w)})
+    q=sorted(uh);w=g1([uh[z] for z in q],2.);w4=g1([uh[z] for z in q],4.);uh.update({z:float(v) if z<zp else float(v4) if z<zb-24 and not bobo else uh[z] for z,v,v4 in zip(q,w,w4)})
     # ---- Beine und Schuhe je Zeile
     bz=np.arange(HZ);lr=np.zeros((HZ,4))
     for z in range(zb,SOHLE):
@@ -69,7 +69,10 @@ def messen(ort,wer,wurzel):
     ok=np.flatnonzero(~np.isnan(ro)&(rw>0));ro=np.interp(bz,ok,ro[ok]);rw=np.interp(bz,ok,rw[ok]);r0=np.median(rw[za+4:za+24]);ach=za+10
     for z in range(za+8,kinn,-1):
         r=rum(z);h=((r[1]-r[0])/2 if r else ws);ro[z]=min(h-r0,ro[za+9]+0);rw[z]=r0
-    zs=next((z for z in range(kinn+8,za) if ro[z]>ws*.86-r0*.25),za-60);zs=max(min(zs,zp-60),zp-int(r0*4.4));zw=zh-(66 if not bobo else 60);ro+=4*np.clip((np.arange(HZ)-zp+30)/40,0,1);ro=g1(ro,5);rw=g1(rw,4);ZZ=[zs,zs+(zw-zs)*.27,zs+(zw-zs)*.52,zs+(zw-zs)*.77,zw-14,zw+4,zw+32,zh-7];arm=[]
+    zs=next((z for z in range(kinn+8,za) if ro[z]>ws*.86-r0*.25),za-60);zs=max(min(zs,zp-60),zp-int(r0*4.4));zw=zh-(66 if not bobo else 60);ro+=4*np.clip((np.arange(HZ)-zp+30)/40,0,1)
+    if not bobo: # Arm aus dem aeusseren Umriss: gleichmaessig schmaler werdend, ohne Dellen
+        ka=np.array([np.mean([cx-r[0][0],r[-1][1]-cx]) if r else 0 for r in R]);ka=g1(nd.median_filter(ka,9),4);re_=max(np.median(rw[za+4:za+30]),ws*.24);rh=min(np.median(rw[zw-14:zw+4]),re_*.92);pr=np.interp(bz,[zs,(zs+zw)/2,zw],[max(re_,ws*.29),(re_+max(re_,ws*.29))/2*.96,rh]);k=slice(int(zs),int(zw)+1);ro[k]=np.maximum.accumulate((ka-pr)[k]);rw[k]=pr[k];ro[:int(zs)]=ro[int(zs)]
+    ro=g1(ro,5);rw=g1(rw,4);ZZ=[zs,zs+(zw-zs)*.27,zs+(zw-zs)*.52,zs+(zw-zs)*.77,zw-14,zw+4,zw+32,zh-7];arm=[]
     my=lambda z:(max(y0[int(z)],vor if rk and rk[0]-15<z<rk[1]+15 else 0)+y1[int(z)])/2
     ym=np.mean([my(z) for z in range(za-20,za+60)])
     wv=bv.shape[1]
@@ -83,7 +86,7 @@ def messen(ort,wer,wurzel):
     if p['mund'] and not kopfbild:
         mz=p['mund'][1];zn=mz-44+int(np.argmax(g1(y1,1.5)[mz-44:mz-5]));nase=(p['mund'][0]-cx,zn,y1n[zn]+wv-6,11,12,max(8,y1[zn]-y1n[zn]+4))
     kk=np.array([ky[z] for z in K if (OBEN+60<z<kinn-10)]).mean(0)+wv
-    bm=lambda z:(y0[z]+y1[z])/2+wv;M=dict(hoehe=p.get('hoehe') or (1.66 if mama else float(np.clip(1.66*next((E[k][0][2] for k,q in enumerate(L) if q['wer']=='mama'),fv*.73)/fv,1.12,1.3))),cx=cx,cy=cyl+wv,cb=wv+wsd+(wv-1-cx),sohle=SOHLE,oben=OBEN,kopf=dict(hw=kh,xc=kx,y=tw(ky),p=2.3),nase=nase,ohren=[],hals=dict(hw={kinn-26:max(16,min(kh[max(kh)]*.7,40)),kinn+44:max(18,min(ws*.5,44))},y={kinn-26:(kk[0]*.55+kk[1]*.45-34,kk[0]*.45+kk[1]*.55+6),kinn+44:(cyl+wv-30,cyl+wv+26)},p=2),rumpf=dict(hw=uh,xc=ux,y=tw(uy),p=2.45),beine=dict(z=(zb-34,SOHLE-1),lr=lr,mitte={z:bm(z) for z in range(zb-40,SOHLE,8)},tiefe={z:max((y1[z]-y0[z])/2-2,8) for z in range(zb-40,SOHLE,8)}),arm=arm,
+    bm=lambda z:(y0[z]+y1[z])/2+wv;M=dict(hoehe=p.get('hoehe') or (1.66 if mama else float(np.clip(1.66*next((E[k][0][2] for k,q in enumerate(L) if q['wer']=='mama'),fv*.73)/fv,1.12,1.3))),cx=cx,umlauf=p.get('umlauf',.30),cy=cyl+wv,cb=wv+wsd+(wv-1-cx),sohle=SOHLE,oben=OBEN,kopf=dict(hw=kh,xc=kx,y=tw(ky),p=2.3),nase=nase,ohren=[],hals=dict(hw={kinn-26:max(16,min(kh[max(kh)]*.7,40)),kinn+44:max(18,min(ws*.5,44))},y={kinn-26:(kk[0]*.55+kk[1]*.45-34,kk[0]*.45+kk[1]*.55+6),kinn+44:(cyl+wv-30,cyl+wv+26)},p=2),rumpf=dict(hw=uh,xc=ux,y=tw(uy),p=2.45),beine=dict(z=(zb-34,SOHLE-1),lr=lr,mitte={z:bm(z) for z in range(zb-40,SOHLE,8)},tiefe={z:max((y1[z]-y0[z])/2-2,8) for z in range(zb-40,SOHLE,8)}),arm=arm,
         gelenk=dict(schulter=(cx-ro[int(max(zs,zp-r0*2.3))],max(zs,zp-r0*2.3)),ellbogen=arm[2][:2],hand=arm[5][:2],huefte=(cx-ws*.48,schritt-(34 if not bobo else 60)),knie=(float(np.mean(lr[int((schritt+SOHLE)/2)][:2])),int((schritt+SOHLE)/2)-8),knoechel=(float(np.mean(lr[785][:2])),788),fuss=(float(np.mean(lr[825][:2])),828)),
         hals_z=kinn+8,brust_z=kinn+(92 if not bobo else 80),taille_z=schritt-(100 if not bobo else 130),koerper_y=(kk[0]+.6*(kk[1]-kk[0]),kk[0]+.75*(kk[1]-kk[0])),hinten_y=(-2e4,-1e4),saum=zb,mund=p['mund'],wer=wer,rand=np.array([(rum(z) or (cx-ws,cx+ws)) for z in range(HZ)],float),kopfbild=kopfbild,wv=wv,achsel=zp,hemd=p.get('hemd'),muster=p.get('muster'),haar_bis=p.get('haar_bis',0),vor=rk[2]+wv if rk else None,rk=rk,ws=ws,kinn=kinn,y0=g1(y0,1.2)+wv,y1=g1(y1,1.2)+wv,lr=lr,weit=(mv.shape[1]/2+20,(y1.max()-y0.min())/2+45))
     if rk:
