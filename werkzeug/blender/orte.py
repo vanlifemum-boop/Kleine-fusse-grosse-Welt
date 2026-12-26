@@ -279,9 +279,21 @@ for x in(-.82,.82):
 q.kiste(0,.15,0,1.1,.9,1.0,'#8f4434');q.bogen(0,-.31,0,.62,.85,'#2f2522')
 for z,v in((1.0,0),(1.8,.16),(2.6,.34)): q.kiste(0,-.1-v/2,z,1.02,1.2+v,.8,'#5a3d2b');q.kiste(0,-.1-v/2,z,1.1,1.28+v,.08,'#3e2a1e');[q.kiste(-.42+i*.21,-.71-v,z+.08,.03,.03,.72,'#6f4d37') for i in range(5)]
 q.giebel(0,-.28,3.4,1.3,1.9,1.15,'#4a3024');q.stab((0,-1.1,3.3),(0,-1.1,1.9),.02,'#d8c9a5',4);q.kiste(0,-1.1,1.6,.34,.3,.3,'#c08a4a')
-zeile(q,[(-3.7,.86,2.4,'#d98a5f'),(-4.6,.86,2.15,'#f0dcb0',dict(dach='stufe')),(-5.45,.8,2.45,'#9fb79a'),(3.75,.86,2.35,'#efc873'),(4.62,.86,2.6,'#c9705a',dict(dach='stufe')),(5.45,.78,2.2,'#dfe6e0')],.4,t=.9,et=3,ach=3,dach='schweif')
-q.mitte=-1.3;X=-1.3;BK='#b0563e';q.kiste(X,4.3,-.7,1.25,1.25,4.7,BK);q.giebel(X,4.3,4.0,1.3,1.3,.6,'#8a4a3a',True);[q.kiste(X+a*.58,4.3+b_*.58,3.9,.16,.16,.75,BK) for a in(-1,1) for b_ in(-1,1)];[q.bogen(X+d,3.67,z_,.24,.8,DU,.7,rahmen='#e8dcc2') for d in(-.3,.3) for z_ in(1.6,2.8)];q.kiste(X+2.3,4.6,-.7,3.4,1.3,2.9,BK);q.giebel(X+2.3,4.6,2.2,3.5,1.4,.9,'#8a4a3a',True);[q.bogen(X+1.1+i*.55,3.94,.7,.26,1.2,DU,.7,rahmen='#e8dcc2') for i in range(5)]
-for x,f,h in((-2.75,'#e3b45c',2.2),(-1.9,'#7fa58c',2.5),(1.95,'#d77a62',2.45),(2.8,'#8fb3cf',2.15)):
+zeile(q,[(-3.7,.86,2.4,'#d98a5f'),(-4.6,.86,2.15,'#f0dcb0',dict(dach='stufe')),(-5.45,.8,2.45,'#9fb79a'),(4.72,.8,2.6,'#c9705a',dict(dach='stufe')),(5.45,.78,2.2,'#dfe6e0')],.4,t=.9,et=3,ach=3,dach='schweif')
+BK='#b0563e';X=-3.3;q.mitte=X;q.kiste(X,3.7,-.7,1.5,1.4,6.0,BK);q.giebel(X,3.7,5.3,1.5,1.45,.62,'#8a4a3a',True);[q.kiste(X+a*.68,3.7+b_*.62,5.15,.2,.2,.8,BK) for a in(-1,1) for b_ in(-1,1)];[q.dreh([(.15,5.95),(0,6.4)],'#6f9a8a',4,X+a*.68,3.7+b_*.62,w0=.785) for a in(-1,1) for b_ in(-1,1)];[q.bogen(X+d,2.99,z_,.26,.95,DU,.7,rahmen='#e8dcc2') for d in(-.36,.36) for z_ in(2.6,4.0)];q.kiste(X,2.98,3.78,1.52,.05,.07,'#e8dcc2');q.kiste(X+2.6,4.0,-.7,3.7,1.3,4.1,BK);q.giebel(X+2.6,4.0,3.4,3.8,1.4,1.0,'#8a4a3a',True);[q.bogen(X+1.2+k_*.6,3.34,1.7,.28,1.4,DU,.7,rahmen='#e8dcc2') for k_ in range(6)]
+# Rechtstaedtisches Rathaus: schlanker Turm mit gruener Spitze und goldener Figur
+X=1.75;q.mitte=X;q.kiste(X,2.9,-.7,.92,.92,5.0,'#a9503a');[q.bogen(X+d,2.43,z_,.17,.6,DU,.6,rahmen='#e8dcc2') for d in(-.2,.2) for z_ in(2.7,3.45)];q.kiste(X,2.9,4.3,1.02,1.02,.08,'#e8dcc2');q.kiste(X,2.42,3.62+.42,.36,.03,.0,'#fff');[q.dreh([(.11,4.38),(.11,4.75),(0,5.05)],'#6f9a8a',6,X+a*.43,2.9+b_*.43) for a in(-1,1) for b_ in(-1,1)];q.dreh([(.36,4.38),(.36,4.85,'#a9503a'),(.42,4.88),(.24,5.2),(.2,5.25),(.2,5.6),(.25,5.62),(.13,5.85),(.12,6.1),(.05,6.5),(.0,7.2)],'#6f9a8a',8,X,2.9);q.kugel(X,2.9,7.2,.07,'#e8b83a',u=8,vv=5)
+# Stockturm (altes Gefaengnis) mit Peinkammer davor
+X=3.3;q.mitte=X;BR='#a4523c';q.kiste(X,1.25,-.7,1.35,1.2,4.5,BR);q.kiste(X,1.25,3.8,1.5,1.35,.12,'#e8dcc2');q.kiste(X,1.25,3.92,1.42,1.28,.34,BR)
+for a in(-1,1):
+    for b_ in(-1,1): q.dreh([(.02,3.45),(.17,3.7),(.17,4.4),(.21,4.42),(0,4.95)],'#8a4a3a',8,X+a*.7,1.25+b_*.62);q.dreh([(.171,3.7),(.171,4.4)],BR,8,X+a*.7,1.25+b_*.62)
+A_=[(X-.68,.63,4.26),(X+.68,.63,4.26),(X+.68,1.87,4.26),(X-.68,1.87,4.26)];B_=[(X-.2,1.1,5.35),(X+.2,1.1,5.35),(X+.2,1.4,5.35),(X-.2,1.4,5.35)];VA=[q.v(t_) for t_ in A_];VB=[q.v(t_) for t_ in B_];[q.fl([VA[k_],VA[(k_+1)%4],VB[(k_+1)%4],VB[k_]],'#8a4a3a') for k_ in range(4)];q.dreh([(.17,5.35),(.17,5.62),(.23,5.64),(0,6.05)],'#6f9a8a',8,X,1.25);q.stab((X,1.25,6.0),(X,1.25,6.35),.012,'#2b2f36')
+[q.bogen(X+d,.64,z_,.16,.34,'#2f2a2a',rahmen='#e8dcc2') for d in(-.36,0,.36) for z_ in(2.35,3.05)]
+q.kiste(X,.15,-.7,1.7,1.0,2.35,'#b0563e');q.kiste(X,-.36,.78,1.74,.04,.06,'#e8dcc2');q.kiste(X,-.36,1.6,1.74,.05,.07,'#e8dcc2')
+for d in(-.45,.45):
+    q.kiste(X+d,-.32,1.65,.76,.08,.28,'#b0563e');q.kiste(X+d,-.32,1.93,.5,.08,.24,'#b0563e');q.giebel(X+d,-.32,2.17,.5,.08,.26,'#e8dcc2');[q.kiste(X+d+k_,-.36,z_,.05,.05,.13,'#efe6d2') for k_,z_ in((-.34,1.93),(.34,1.93),(-.22,2.17),(.22,2.17))];q.bogen(X+d,-.37,1.78,.16,.3,DU,rahmen='#efe6d2');q.giebel(X+d,.2,1.6,.78,1.0,.55,'#8a4a3a')
+[q.bogen(X+d,-.355,z_,.17,.42,DU,rahmen='#efe6d2') for d in(-.58,-.25,.25,.58) for z_ in(1.0,)];[q.bogen(X+d,-.355,.28,.17,.36,DU,rahmen='#efe6d2') for d in(-.58,.58)];q.bogen(X,-.355,0,.42,.7,'#2f2522',rahmen='#efe6d2')
+for x,f,h in((-2.75,'#e3b45c',2.2),(-1.9,'#7fa58c',2.5),(1.95,'#d77a62',2.45),):
     q.mitte=x;q.kiste(x,.4,-.7,.8,.9,h+.7,f)
     for k in range(4): q.kiste(x,.0,h+k*.16,.8-k*.2,.1,.16,f)
     q.giebel(x,.45,h,.8,.8,.62,ZI);q.kugel(x,.0,h+.72,.06,'#f7efdd',u=6,vv=4)
@@ -405,12 +417,217 @@ A=[(-1.15,0,.22),(-1.62,0,.16),(-1.85,0,.85),(-1.62,0,.85)];[q.fl([q.v((p[0],y,p
 q=Teil('camper');q.art=0;q.kiste(0,0,.3,2.3,1.0,.62,'#ff7d68');q.kiste(-.08,0,.92,2.1,.96,.62,'#fff8ea',.94);q.kiste(-.2,0,1.54,1.3,.7,.12,'#e9e2d2');q.kiste(0,-.505,.88,2.3,.02,.07,'#fff');[q.kiste(-.78+i*.52,-.475,1.03,.42,.03,.34,'#5e9cbc') for i in range(4)];[q.kiste(-.78+i*.52,.475,1.03,.42,.03,.34,'#5e9cbc') for i in range(4)];q.kiste(.96,0,1.02,.06,.8,.38,'#5e9cbc');q.kiste(1.14,0,.36,.08,.95,.12,'#e8e8e4');[q.kugel(1.16,d,.66,.09,'#fff1b8',.5,1,1,8,6) for d in(-.33,.33)]
 q.fertig(30)
 q=Teil('rad');q.art=0;[q.stab((0,-.09,0),(0,.09,0),r,f,14) for r,f in((.27,'#2f3338'),)];[q.stab((0,-.1,0),(0,.1,0),r,f,10) for r,f in((.14,'#e8e8e4'),)];q.fertig(30)
+# ---- Tipp-Welt: Dinge zum Antippen und Mitfahren
+import random
+q=Teil('neptun');q.art=4;q.dreh([(.78,0),(.8,.1),(.74,.14),(.74,.3),(.82,.34),(.8,.4),(.68,.4),(.66,.3),(0,.3)],'#cdbfa6',12);q.art=8;q.dreh([(.67,.34),(0,.345)],'#7fb8d8',16);q.art=4;q.dreh([(.2,.3),(.16,.5),(.1,.62),(.3,.74),(.32,.8),(.14,.84),(.12,1.0),(.18,1.04),(0,1.05)],'#e4d3ae',10)
+q.art=0;BZ='#4f6d5f';q.stab((-.07,0,1.04),(-.06,-.02,1.32),.045,BZ,7,.06);q.stab((.08,-.05,1.04),(.06,0,1.32),.045,BZ,7,.06);q.dreh([(.09,1.3),(.12,1.4),(.1,1.5),(.15,1.66),(.13,1.74),(.05,1.78)],BZ,9);q.kugel(0,-.01,1.86,.085,BZ,u=9,vv=7);q.dreh([(.09,1.9),(.1,1.96),(.07,1.93)],'#e8b83a',7);q.kugel(0,-.07,1.8,.055,'#5f7f70',1,.7,1.3,8,6);q.stab((.13,0,1.7),(.26,-.05,1.5),.035,BZ,6);q.stab((.26,-.05,1.5),(.33,-.1,1.66),.03,BZ,6);q.stab((-.13,0,1.7),(-.2,-.06,1.5),.035,BZ,6);q.stab((-.2,-.06,1.5),(-.13,-.14,1.4),.03,BZ,6);q.stab((.33,-.1,1.05),(.33,-.1,2.1),.016,'#e8b83a',6);q.stab((.25,-.1,2.08),(.41,-.1,2.08),.014,'#e8b83a',5);[q.stab((.33+d,-.1,2.08),(.33+d,-.1,2.26),.013,'#e8b83a',5,.004) for d in(-.08,0,.08)];q.kiste(0,.08,1.3,.2,.05,.4,'#5f7f70');q.fertig(50)
+# Ausflugsschiff: Bug zeigt nach rechts, vorn freies Deck fuer die Familie (Deckhoehe .92)
+q=Teil('schiff');q.art=0;n=26;R=[]
+for i in range(n+1):
+    t=i/n*2-1;b=1.12*(1-max(0,t-.25)**2.2*1.75)*(1-.12*max(0,-t)**6);b=max(b,.03);x_=t*4.1;bu=.42*max(0,t-.35)**2;R.append([q.v((x_+bu*.5,-b,1.05+bu)),q.v((x_+bu*.3,-b*.97,.62+bu*.8)),q.v((x_+bu*.1,-b*.9,.3+bu*.4)),q.v((x_-bu*.6,-b*.62,-.35)),q.v((x_-bu*.6,b*.62,-.35)),q.v((x_+bu*.1,b*.9,.3+bu*.4)),q.v((x_+bu*.3,b*.97,.62+bu*.8)),q.v((x_+bu*.5,b,1.05+bu)),q.v((x_+bu*.45,b*.94,1.05+bu)),q.v((x_+bu*.45,b*.94,.92+bu*.7)),q.v((x_+bu*.45,-b*.94,.92+bu*.7)),q.v((x_+bu*.45,-b*.94,1.05+bu))])
+FA=('#ffffff','#1f5f8f','#a5332a','#a5332a','#a5332a','#1f5f8f','#ffffff','#f2f5f7','#f2f5f7','#c99a63','#f2f5f7','#f2f5f7')
+for A,B in zip(R,R[1:]):
+    for k in range(12): q.art=5 if k==9 else 0;q.fl([A[k],B[k],B[(k+1)%12],A[(k+1)%12]],FA[k])
+q.art=0;q.fl(R[0][::-1],'#ffffff')
+def reling(x0,x1,y,z,n_): # Gelaender
+    for i in range(n_+1): x_=x0+(x1-x0)*i/n_;q.stab((x_,y,z),(x_,y,z+.42),.016,'#ffffff',6)
+    for h in(.2,.42): q.stab((x0,y,z+h),(x1,y,z+h),.018 if h>.3 else .011,'#ffffff' if h<.3 else '#c99a63',6)
+for sy in(-1,1): reling(-.35,1.55,sy*1.03,1.05,6)
+def kante(t): b=1.12*(1-max(0,t-.25)**2.2*1.75);bu=.42*max(0,t-.35)**2;return (t*4.1+bu*.5,max(b,.03)*.95,1.05+bu)
+for sy in(-1,1):
+    L_=[kante(.38+k_*.115) for k_ in range(6)]
+    for a,b in zip(L_,L_[1:]):
+        q.stab((a[0],sy*a[1],a[2]),(a[0],sy*a[1],a[2]+.42),.016,'#ffffff',6)
+        for h in(.2,.42): q.stab((a[0],sy*a[1],a[2]+h),(b[0],sy*b[1],b[2]+h),.018 if h>.3 else .011,'#ffffff' if h<.3 else '#c99a63',6)
+q.kiste(-2.25,0,.92,2.9,1.8,.95,'#ffffff');q.kiste(-2.25,0,1.87,3.2,2.05,.07,'#1f5f8f');[q.kiste(-3.4+i*.5,sy*.905,1.25,.36,.03,.4,'#5e9cbc') for i in range(5) for sy in(-1,1)];q.kiste(-.8,0,1.2,.03,1.3,.45,'#5e9cbc');q.kiste(-.795,-.55,.95,.03,.36,.0,'#fff')
+q.kiste(-1.35,0,1.94,.95,1.2,.62,'#ffffff');q.kiste(-.87,0,2.12,.03,1.0,.34,'#5e9cbc');[q.kiste(-1.35,sy*.61,2.12,.7,.03,.32,'#5e9cbc') for sy in(-1,1)];q.kiste(-1.35,0,2.56,1.15,1.36,.06,'#1f5f8f');q.dreh([(.24,1.94),(.22,2.75)],'#ffc83d',12,-2.6,0);q.dreh([(.225,2.6),(.225,2.75),(.16,2.75),(.16,2.6)],'#1f5f8f',12,-2.6,0)
+for sy in(-1,1): reling(-3.8,-2.0,sy*.98,1.94,5)
+q.stab((-1.35,0,2.6),(-1.35,0,3.7),.025,'#dfe6ea',6);[q.stab((-1.35,0,3.65),(x_,0,z_),.006,'#8a969e',4) for x_,z_ in((3.9,1.6),(-3.8,2.4))]
+for k_,f_ in((0,'#ffffff'),(1,'#d8344a')): # Fahne Polens am Heck
+    V=[q.v((-3.95-u*.62,.04*s(u*5),2.55-k_*.19-v*.19-.05*u)) for v in(0,1) for u in(0,.33,.66,1)];[q.fl([V[i],V[i+1],V[i+5],V[i+4]],f_) for i in range(3)]
+q.stab((-3.95,0,1.05),(-3.95,0,2.6),.018,'#c99a63',6)
+for x_ in(-.1,1.1,2.0): # Rettungsringe an der Reling
+    for i in range(12): a,b=2*pi*i/12,2*pi*(i+1)/12;q.stab((x_+.16*c(a),-1.1,1.24+.16*s(a)),(x_+.16*c(b),-1.1,1.24+.16*s(b)),.036,('#ffffff','#e24b3a')[i//3%2],6)
+q.fertig(40)
+q=Teil('kai');q.kiste(0,0,-.7,12.4,2.6,.71,'#cdbfa6');[q.dreh([(.09,0),(.07,.14),(.12,.2),(0,.24)],'#2b2f36',8,x_,-1.1) for x_ in(-5,-3,3,5)];q.fertig(30)
+# Leuchtturm von Hel: achteckig, roter Backstein
+q=Teil('helturm');q.dreh([(.78,0),(.8,.12,'#e8dcc2'),(.74,.14),(.5,4.3),(.56,4.34,'#e8dcc2'),(.64,4.5,'#e8dcc2'),(.64,4.56,'#e8dcc2'),(.36,4.56,'#e8dcc2')],'#a4523c',8,w0=pi/8);q.art=0;q.dreh([(.34,4.56),(.34,5.05)],'#ffe9a3',12);[q.stab((.35*c(a),.35*s(a),4.56),(.35*c(a),.35*s(a),5.06),.018,'#2b2f36') for a in [2*pi*i/8 for i in range(8)]];q.dreh([(.42,5.05),(.4,5.12),(.12,5.45),(.05,5.5),(.05,5.62),(0,5.7)],'#2b2f36',12);[q.stab((.6*c(a),.6*s(a),4.56),(.6*c(a),.6*s(a),4.82),.013,'#2b2f36') for a in [2*pi*i/16 for i in range(16)]];[q.stab((.6*c(2*pi*i/16),.6*s(2*pi*i/16),4.82),(.6*c(2*pi*(i+1)/16),.6*s(2*pi*(i+1)/16),4.82),.014,'#2b2f36') for i in range(16)];q.art=None;q.bogen(0,-.74,0,.3,.62,'#5b3d2a',rahmen='#e8dcc2');[q.bogen(0,-.72+.056*z_*.99,z_,.15,.32,DU,rahmen='#e8dcc2') for z_ in(1.4,2.5,3.5)];q.kiste(1.5,.3,0,1.6,1.1,.85,'#fdfdfb');q.giebel(1.5,.3,.85,1.8,1.3,.6,'#a5513b',True);[q.bogen(1.5+d,-.26,.25,.2,.4,DU,rahmen='#ffffff') for d in(-.45,.45)];q.bogen(1.5,-.26,0,.24,.55,'#2f6ea0',rahmen='#ffffff');q.fertig(35)
+# Robbe, liegt mit erhobenem Kopf, schaut nach links
+q=Teil('robbe');q.art=0;GR='#7c8791';n=14;R=[]
+for i in range(n+1):
+    t=i/n;x_=-.62+1.36*t;rr=.02+.235*max(0,s(pi*min(1,.07+t*.93)))**.7*(1-.35*t);z_=.2+.3*max(0,1-t*3.2)**1.4-.07*t;R.append([q.v((x_-.05*max(0,1-t*4),rr*c(2*pi*k/12),max(.0,z_+rr*(.9 if s(2*pi*k/12)>0 else .75)*s(2*pi*k/12)))) for k in range(12)])
+for A,B in zip(R,R[1:]): [q.fl([A[k],B[k],B[(k+1)%12],A[(k+1)%12]],GR,1.0 if s(2*pi*(k+.5)/12)>-.2 else 1.55) for k in range(12)]
+q.fl(R[0],GR);q.kugel(-.66,0,.56,.165,GR,1.05,.95,.95,12,9);q.kugel(-.8,0,.52,.085,'#a9b3bb',1,1.15,.8,9,6);q.kugel(-.875,0,.555,.026,'#1c2126',u=7,vv=5);[q.kugel(-.745,sy*.095,.61,.03,'#14181c',u=8,vv=6) for sy in(-1,1)];[q.kugel(-.762,sy*.112,.622,.009,'#ffffff',u=5,vv=4) for sy in(-1,1)];[q.stab((-.83,sy*.05,.52),(-.86,sy*.2,.5+d),.004,'#eef2f5',3) for sy in(-1,1) for d in(-.03,.02)];[q.kugel(-.2,sy*.27,.07,.15,GR,1.3,.8,.28,9,5) for sy in(-1,1)];[q.kugel(.84,sy*.09,.08,.13,GR,1.35,.6,.25,9,5) for sy in(-1,1)];random.seed(4);[q.kugel(-.3+random.random()*.8,(random.random()-.5)*.3,.36-.12*random.random(),.03,'#5f6a74',1.3,1,.5,6,4) for _ in range(9)];q.fertig(180)
+q=Teil('boje');q.art=0;q.dreh([(.0,-.2),(.3,-.1),(.34,.12),(.12,.3),(.07,.9),(.14,.92),(.14,1.02),(0,1.12)],'#e24b3a',12);q.dreh([(.345,.02),(.345,.12),(.3,.16)],'#ffffff',12);q.fertig(40)
+q=Teil('segelboot');q.art=0;R=[]
+for i in range(11): t=i/10*2-1;b=.3*(1-max(0,t)**2.2)*(1-.3*max(0,-t)**4)+.01;R.append([q.v((t*1.1,-b,.3+.1*max(0,t))),q.v((t*1.0,-b*.55,-.12)),q.v((t*1.0,b*.55,-.12)),q.v((t*1.1,b,.3+.1*max(0,t)))])
+for A,B in zip(R,R[1:]): [q.fl([A[k],B[k],B[(k+1)%4],A[(k+1)%4]],('#ffffff','#c8372d','#ffffff','#c99a63')[k]) for k in range(4)]
+q.fl(R[0][::-1],'#ffffff');q.stab((.1,0,.3),(.1,0,3.0),.022,'#c99a63',6);n=6
+for (a,b,cc,f_) in(((.06,2.95),(.06,.55),(-1.05,.55),'#fdfdfb'),((.16,2.6),(.16,.5),(1.08,.45),'#ffe9a3')):
+    V=[[q.v((a[0]+(b[0]-a[0])*v+(cc[0]-b[0])*v*u,.16*s(pi*u)*v*(1.2-v)*1.6,a[1]+(b[1]-a[1])*v+(cc[1]-b[1])*v*u)) for u in [i/n for i in range(n+1)]] for v in [j/n+.001 for j in range(n+1)]]
+    for A,B in zip(V,V[1:]): [q.fl([A[i],A[i+1],B[i+1],B[i]],f_) for i in range(n)]
+q.fertig(60)
+# Hafenkran der Danziger Werft: gruen, hoch, mit Ausleger
+q=Teil('werftkran');q.art=0;GN='#5f9a7c';[q.stab((a*.55,b_*.5,0),(a*.34,b_*.32,2.2),.07,GN) for a in(-1,1) for b_ in(-1,1)];[q.stab((-.5*k_,b_*.45,.4),(.42*k_,b_*.4,1.6),.03,GN) for k_ in(-1,1) for b_ in(-1,1)];q.kiste(0,0,2.2,.95,.9,.14,GN);q.kiste(.18,0,2.34,.9,.66,.7,'#e8dcc2');q.kiste(-.22,-.2,2.5,.2,.4,.36,'#5e9cbc')
+for sy in(-.16,.16): q.stab((0,sy,2.9),(-2.1,sy*.3,4.9),.045,GN);q.stab((.25,sy,3.0),(-.2,sy,4.1),.04,GN);q.stab((-.2,sy,4.1),(-2.1,sy*.3,4.9),.018,'#2b2f36')
+[q.stab((-.3*k_-.1,-.15,2.95+.29*k_),(-.3*k_-.35,.15,3.2+.29*k_),.018,GN) for k_ in range(6)];q.stab((-2.1,0,4.9),(-2.1,0,2.4),.012,'#2b2f36');q.kiste(-2.1,0,2.2,.16,.12,.2,'#ffc83d');q.fertig(30)
+# Seebruecke von Sopot: langer weisser Holzsteg mit Lampen
+q=Teil('molo');[q.stab((x_,y_,-.7),(x_,y_,.62),.06,'#fdfdfb',6) for x_ in [-5.4+k_*1.2 for k_ in range(10)] for y_ in(-.7,.7)];q.kiste(0,0,.6,11.6,1.7,.1,'#c99a63');q.art=0
+for y_ in(-.8,.8):
+    for k_ in range(24): x_=-5.7+k_*11.4/23;q.stab((x_,y_,.7),(x_,y_,1.12),.022,'#ffffff',4)
+    [q.stab((-5.75,y_,h),(5.75,y_,h),.026,'#ffffff',4) for h in(.9,1.12)]
+for x_ in(-4.6,-2.3,0,2.3,4.6): q.stab((x_,.72,.7),(x_,.72,2.1),.028,'#ffffff',6);q.kugel(x_,.72,2.16,.1,'#fff1b8',u=8,vv=6)
+q.art=None;q.kiste(4.6,0,.7,1.5,1.3,.9,'#fdfdfb');q.giebel(4.6,0,1.6,1.8,1.6,.5,'#a5513b',True);[q.bogen(4.6+d,-.66,.95,.28,.5,DU,rahmen='#ffffff') for d in(-.4,.4)];q.fertig(30)
+q=Teil('sandbank');q.art=3;q.kugel(0,0,-.32,1.0,'#efd9a4',2.6,1.1,.52,22,10,.12,3,.92);q.fertig(180)
+q=Teil('fischerboot');q.art=0;R=[]
+for i in range(13): t=i/12*2-1;b=.42*(1-max(0,t)**2.6)*(1-.25*max(0,-t)**4)+.01;R.append([q.v((t*1.35,-b,.46+.28*max(0,t)**2)),q.v((t*1.2,-b*.6,-.1)),q.v((t*1.2,b*.6,-.1)),q.v((t*1.35,b,.46+.28*max(0,t)**2))])
+for A,B in zip(R,R[1:]): [q.fl([A[k],B[k],B[(k+1)%4],A[(k+1)%4]],('#e8b83a','#1f5f8f','#e8b83a','#c99a63')[k]) for k in range(4)]
+q.fl(R[0][::-1],'#e8b83a');q.kiste(-.45,0,.42,.6,.5,.6,'#ffffff');q.kiste(-.14,0,.66,.03,.4,.26,'#5e9cbc');q.kiste(-.45,-.255,.66,.36,.02,.24,'#5e9cbc');q.kiste(-.45,0,1.02,.72,.62,.05,'#e24b3a');q.stab((.25,0,.4),(.25,0,1.7),.025,'#c99a63',6);q.stab((.25,0,1.6),(.95,0,.95),.018,'#c99a63',5);[q.stab((-.3+.1*k_,.0,1.07),(-.3+.1*k_,.0,1.07+.3),.008,('#e24b3a','#1f5f8f')[k_%2],4) for k_ in range(3)];q.fertig(40)
+# Bobos Ausruestung
+q=Teil('ruder');q.art=5;q.stab((0,0,0),(0,0,2.5),.022,'#8a5a34',7);q.kiste(0,0,-.55,.13,.03,.6,'#8a5a34',.8);q.fertig(30)
+q=Teil('strohhut');q.art=7;q.dreh([(0,.115),(.12,.11),(.135,.02),(.137,.0),(.27,-.012),(.27,.002),(.14,.016)],'#ecc979',22);q.art=0;q.dreh([(.1385,.012),(.1375,.05)],'#c8372d',22);q.kiste(.13,.05,-.0,.02,.05,.045,'#c8372d');q.fertig(60)
+q=Teil('muetze');q.art=0;q.dreh([(0,.13),(.13,.125),(.185,.085),(.145,.045),(.14,.0)],'#ffffff',22);q.dreh([(.143,.0),(.147,.05)],'#1b3350',22);V=[[q.v((.146*rr*c(w_),-.146*rr*s(w_)-.0,.012-.03*(rr-1)*2.4)) for w_ in [pi*(.12+.76*i/10) for i in range(11)]] for rr in(1.,1.25,1.5)];[q.fl([A[i],A[i+1],B[i+1],B[i]],'#14181c') for A,B in zip(V,V[1:]) for i in range(10)];q.kugel(0,-.15,.05,.024,'#e8b83a',1,.4,1,8,6);q.fertig(60)
+# ---- Salzburg: goldene Kugel mit Mann (Sphaera) und das grosse Schachfeld daneben
+q=Teil('sphaera');q.art=4;q.kiste(0,0,0,.62,.62,.2,'#cdbfa6');q.art=0;q.kugel(0,0,.74,.58,'#e8b83a',1,1,1,26,18,0,0,.62);q.stab((-.045,0,1.28),(-.045,0,1.56),.04,'#23272e',7,.045);q.stab((.045,0,1.28),(.045,0,1.56),.04,'#23272e',7,.045);q.dreh([(.085,1.54),(.1,1.7),(.115,1.84),(.05,1.9)],'#ffffff',9,sy=.7);[q.stab((sx*.1,0,1.83),(sx*.125,-.02,1.56),.026,'#ffffff',6) for sx in(-1,1)];q.kugel(0,0,1.985,.075,'#e2b08a',u=9,vv=7);q.kugel(0,.012,2.01,.076,'#5a3d2b',1,1,.86,9,7);q.fertig(60)
+q=Teil('schachbrett');q.art=4
+for i in range(8):
+    for j in range(8): q.kiste(-.875+i*.25,-.875+j*.25,-.05,.25,.25,.075,('#3b3f46','#f7f0e0')[(i+j)%2])
+q.fertig(20)
+W_,S_='#fbf5e8','#2b2f36'
+for name,pr in(('bauer',[(.085,0),(.09,.03),(.05,.07),(.035,.17),(.055,.185),(.03,.2),(.05,.24),(.045,.29),(0,.315)]),('koenig',[(.1,0),(.105,.035),(.06,.08),(.045,.3),(.075,.33),(.04,.35),(.07,.46),(.055,.48),(0,.5)]),('turm',[(.095,0),(.1,.035),(.065,.08),(.055,.24),(.08,.27),(.08,.35),(.055,.35),(.055,.31),(0,.31)])):
+    for h_,f_ in(('w',W_),('s',S_)):
+        q=Teil(name+'-'+h_);q.art=0;q.dreh(pr,f_,12)
+        if name=='koenig': q.kiste(0,0,.5,.025,.025,.1,f_);q.kiste(0,0,.54,.075,.025,.025,f_)
+        q.fertig(50)
+for h_,f_ in(('w',W_),('s',S_)):
+    q=Teil('springer-'+h_);q.art=0;q.dreh([(.095,0),(.1,.035),(.06,.08),(.055,.13)],f_,12);KP=[(-.05,.12),(.075,.12),(.085,.24),(.06,.34),(.015,.4),(-.01,.43),(-.02,.39),(-.085,.335),(-.125,.275),(-.105,.245),(-.04,.27),(-.055,.2)]
+    for sy in(-1,1): q.fl([q.v((x_,sy*.036,z_)) for x_,z_ in(KP if sy<0 else KP[::-1])],f_)
+    for a,b in zip(KP,KP[1:]+KP[:1]): q.fl([q.v((a[0],-.036,a[1])),q.v((a[0],.036,a[1])),q.v((b[0],.036,b[1])),q.v((b[0],-.036,b[1]))],f_)
+    q.fertig(35)
+# Rialtobruecke quer ueber den Kanal: man faehrt darunter durch (Bogen laeuft in die Tiefe)
+q=Teil('kanalbruecke');L=[(-2.3+4.6*i/16,.1+1.75*s(pi*i/16)) for i in range(17)]
+for sx in(-.8,.8):
+    for (a,h),(b,g) in zip(L,L[1:]): V=[q.v((sx,a,h+.12)),q.v((sx,b,g+.12)),q.v((sx,b,g+.62)),q.v((sx,a,h+.62))];q.fl(V if sx>0 else V[::-1],'#f4ead6');q.stab((sx,a,h+.68),(sx,b,g+.68),.07,'#fffaf0');q.stab((sx*1.02,a,h+.14),(sx*1.02,b,g+.14),.04,'#e2d6bd')
+for (a,h),(b,g) in zip(L,L[1:]): q.fl([q.v((-.8,a,h+.4)),q.v((.8,a,h+.4)),q.v((.8,b,g+.4)),q.v((-.8,b,g+.4))],'#cdbfa6');q.fl([q.v((-.8,b,g+.12)),q.v((.8,b,g+.12)),q.v((.8,a,h+.12)),q.v((-.8,a,h+.12))],'#a99a80')
+[q.kiste(0,sy*2.55,-.7,1.9,.6,1.5,'#e4d3ae') for sy in(-1,1)];q.fertig(30)
+q=Teil('pfahl');q.art=0;[q.dreh([(.06,-.5+k*.24),(.06,-.26+k*.24)],('#c8372d','#fff')[k%2],8) for k in range(9)];q.kugel(0,0,1.72,.09,'#e8b83a',u=8,vv=5);q.fertig(40)
+# Markusplatz: Dogenpalast und Loewensaeule fuer die Gondelfahrt
+q=Teil('dogenpalast');q.kiste(0,1.0,0,4.9,1.0,1.6,'#e4d3ae');q.kiste(0,.8,-.7,5.0,1.5,.72,'#e4d3ae');q.kiste(0,.9,1.55,5.0,1.4,1.75,'#efc9b0')
+for i in range(13): x_=-2.4+i*.4;q.dreh([(.07,0),(.055,.06),(.055,.66),(.08,.72)],'#fbf5e8',8,x_,.12);q.bogen(x_+.2,.3,0,.34,.74,'#6b5a4a',.35) if i<12 else None
+q.kiste(0,.75,.72,5.0,1.4,.12,'#fbf5e8')
+for i in range(25): x_=-2.4+i*.2;q.stab((x_,.1,.84),(x_,.1,1.3),.025,'#fbf5e8',6);q.bogen(x_+.1,.3,.84,.16,.52,'#6b5a4a',.5) if i<24 else None
+q.kiste(0,.75,1.36,5.0,1.42,.2,'#fbf5e8')
+for i in range(6): q.bogen(-2.05+i*.82,.19,1.9,.34,.86,DU,.5,rahmen='#fffaf0')
+random.seed(2)
+for i in range(24):
+    for j in range(8):
+        if (i+j)%4==0: q.kiste(-2.4+i*.208,.192,1.6+j*.2,.1,.012,.1,'#d98f7a')
+[q.kiste(-2.45+i*.245,.22,3.3,.1,.08,.26,'#fffaf0',.4) for i in range(21)];q.fertig(30)
+q=Teil('loewensaeule');q.dreh([(.32,0),(.32,.14),(.22,.16),(.22,.3),(.14,.34),(.12,2.5),(.2,2.62),(.2,2.72),(0,2.72)],'#cdbfa6',14);q.art=0;GO='#e2b13c';q.kugel(0,0,2.98,.17,GO,1.7,.75,.85,12,8);q.kugel(-.3,0,3.16,.14,GO,1,1,1,12,8);q.kugel(-.42,0,3.12,.06,GO,1,1,.8,8,6);[q.stab((x_,sy*.07,2.94),(x_-.02,sy*.08,2.72),.035,GO,6) for x_ in(-.2,.2) for sy in(-1,1)];q.stab((.26,0,3.0),(.46,0,3.26),.02,GO,6)
+for sy in(-1,1):
+    V=[q.v(p_) for p_ in((-.1,sy*.1,3.06),(.12,sy*.1,3.06),(.36,sy*.2,3.4),(.08,sy*.2,3.5),(-.02,sy*.16,3.34))];q.fl(V if sy<0 else V[::-1],'#ffd977')
+q.fertig(60)
+# ---- Landschaft fuer die Schiffsfahrt nach Hel
+def rohr(q,P,R,col,n=10,flach=1.): # weicher Schlauch durch die Punkte P mit den Radien R
+    P=[Vector(p_) for p_ in P];L=[];auf=Vector((0,1,0))
+    for i,p_ in enumerate(P):
+        d=(P[min(i+1,len(P)-1)]-P[max(i-1,0)]).normalized();u=auf;w=d.cross(u).normalized();L.append([q.v(p_+(u*c(2*pi*k/n)*flach+w*s(2*pi*k/n))*R[i]) for k in range(n)] if R[i]>1e-3 else [q.v(p_)])
+    for k,(A,B) in enumerate(zip(L,L[1:])):
+        f=col if isinstance(col,str) else col[k%len(col)]
+        for i in range(n):
+            j=(i+1)%n
+            if len(A)>1 and len(B)>1: q.fl([A[i],A[j],B[j],B[i]],f)
+            elif len(A)>1: q.fl([A[i],A[j],B[0]],f)
+            elif len(B)>1: q.fl([A[0],B[j],B[i]],f)
+def glatt(P,k=4): # Catmull-Rom
+    P=[P[0]]+P+[P[-1]];A=[]
+    for i in range(1,len(P)-2):
+        for j in range(k):
+            t=j/k;A.append(tuple(.5*(2*b+(c_-a)*t+(2*a-5*b+4*c_-d)*t*t+(3*b-a-3*c_+d)*t**3) for a,b,c_,d in zip(P[i-1],P[i],P[i+1],P[i+2])))
+    return A+[tuple(P[-2])]
+for name,B_,T_,sand,F_ in(('ufer',13,8,.9,('#efd9a4','#c9c47e','#9cb56a','#8fae62')),('strand',17,11,3.6,('#f3e0ae','#efd9a4','#e6cf98','#a9b56e'))):
+    q=Teil(name);q.art=3;nx,ny=34,12;R=[]
+    for j in range(ny+1):
+        t_=j/ny;y_=T_*t_**1.3;R.append([])
+        for i in range(nx+1):
+            u_=i/nx*2-1;rand=(1-abs(u_)**5);w_=.28*noise.noise(Vector((u_*4,t_*3,7)));vor=.55*(1-rand)*2.2+.35*s(u_*5+1);R[-1].append(q.v((u_*B_/2,y_+vor*(1-t_)-.2,-.45+rand*(.5*min(1,y_/.9)**.75+.1*min(1,y_/sand)+.62*max(0,min(1,(y_-sand)/2.4)))+w_*rand*min(1,y_/2))))
+    for j in range(ny):
+        y_=T_*((j+.5)/ny)**1.3;f_=F_[0] if y_<sand*.55 else F_[1] if y_<sand*1.05 else F_[2] if y_<sand+2.6 else F_[3]
+        for i in range(nx): q.fl([R[j][i],R[j][i+1],R[j+1][i+1],R[j+1][i]],f_)
+    q.fertig(180)
+q=Teil('westerplatte');q.art=6;q.dreh([(2.6,-.3),(2.1,.55),(1.3,1.1),(.7,1.25),(0,1.26)],'#8fae62',18,sy=.7);q.art=4;q.kiste(0,0,1.1,.95,.8,.25,'#cdbfa6')
+for k_,(b_,t_,h_) in enumerate(((.7,.56,.9),(.6,.5,.9),(.52,.44,.8),(.58,.5,.55),(.66,.54,.5))): q.kiste([0,.03,-.02,.02,0][k_],0,1.33+sum((.9,.9,.8,.55,.5)[:k_]),b_,t_,h_,'#bdb7ab')
+q.kiste(0,-.02,4.98,.44,.4,.4,'#bdb7ab');q.fertig(30)
+q=Teil('greifstein');q.art=4;q.kugel(0,0,.42,.62,'#a7a39b',1.15,.62,1.15,14,10,.22,5,.8);q.art=0;q.kiste(0,-.36,.28,.62,.05,.34,'#f2ead6');[q.kiste(0,-.39,.36+k_*.075,b_,.012,.032,'#2b2f36') for k_,b_ in enumerate((.36,.46,.3))]
+GF='#2b2f36';q.kugel(0,-.375,.83,.11,GF,1.1,.2,1,10,7);q.kugel(-.11,-.38,.95,.055,GF,1,.25,1,8,6);q.stab((-.155,-.385,.95),(-.2,-.385,.93),.018,GF,4,.004);[q.stab((.0,-.38,.88),(.05+k_*.055,-.38,1.06-k_*.03),.022,GF,4,.01) for k_ in range(4)];[q.stab((x_,-.38,.78),(x_-.03,-.38,.66),.02,GF,4) for x_ in(-.07,.07)];q.stab((.1,-.38,.82),(.2,-.38,.93),.012,GF,4);q.fertig(40)
+q=Teil('neptun-hel');q.art=4;q.dreh([(.42,0),(.42,.12),(.34,.14),(.34,.5),(.4,.53),(.4,.6),(0,.61)],'#cdbfa6',8);q.art=0;BZ='#3f5a4e';rohr(q,glatt([(-.1,0,.6),(-.13,-.03,.85),(-.08,-.01,1.12)]),[.075,.07,.065,.066,.07,.075,.08,.085,.09],BZ,8);rohr(q,glatt([(.13,-.08,.6),(.13,-.1,.86),(.06,-.01,1.12)]),[.07,.066,.062,.066,.07,.075,.08,.085,.09],BZ,8);[q.kugel(x_,y_,.63,.06,BZ,1,1.7,.6,8,5) for x_,y_ in((-.1,-.05),(.13,-.13))]
+q.dreh([(.1,1.05),(.155,1.14),(.14,1.3),(.18,1.48),(.21,1.62),(.15,1.7),(.06,1.75)],BZ,12,0,0,sy=.72);q.kugel(0,-.02,1.87,.1,BZ,.95,1.02,1.15,12,9);q.kugel(0,-.09,1.79,.085,'#56786a',1.05,.75,1.25,9,7);q.kugel(0,.03,1.92,.115,'#56786a',1,.95,.95,10,7);rohr(q,glatt([(.19,0,1.6),(.31,-.04,1.42),(.38,-.14,1.58)]),[.065,.06,.055,.052,.05,.047,.045,.043,.04],BZ,8);rohr(q,glatt([(-.19,0,1.6),(-.36,-.1,1.52),(-.5,-.2,1.6)]),[.065,.06,.055,.052,.05,.047,.045,.043,.04],BZ,8);q.kugel(-.54,-.22,1.62,.05,BZ,1.3,1,.6,8,5)
+q.stab((.4,-.15,.62),(.4,-.15,2.25),.02,'#7f9a8c',7);q.stab((.29,-.15,2.22),(.51,-.15,2.22),.018,'#7f9a8c',6);[q.stab((.4+d,-.15,2.22),(.4+d,-.15,2.46),.017,'#7f9a8c',6,.003) for d in(-.1,0,.1)];q.kiste(0,.05,.98,.34,.2,.2,'#56786a',.8);q.fertig(60)
+q=Teil('boot-tuerkis');q.art=0;R=[]
+for i in range(17): t=i/16*2-1;b=.5*(1-max(0,t)**2.6)*(1-.35*max(0,-t)**4)+.012;k_=.34*max(0,t)**2+.1*max(0,-t)**2;R.append([q.v((t*1.5,-b,.62+k_)),q.v((t*1.42,-b*.85,.36+k_*.7)),q.v((t*1.25,-b*.4,.08)),q.v((t*1.25,b*.4,.08)),q.v((t*1.42,b*.85,.36+k_*.7)),q.v((t*1.5,b,.62+k_)),q.v((t*1.44,b*.86,.62+k_)),q.v((t*1.3,b*.5,.24)),q.v((t*1.3,-b*.5,.24)),q.v((t*1.44,-b*.86,.62+k_))])
+for A,B in zip(R,R[1:]): [q.fl([A[k],B[k],B[(k+1)%10],A[(k+1)%10]],('#22a6a4','#1b8f96','#1b8f96','#1b8f96','#22a6a4','#f6efe0','#b98a56','#a87a48','#b98a56','#f6efe0')[k]) for k in range(10)]
+q.fl(R[0][::-1],'#1b8f96');random.seed(12)
+for k_ in range(13): x_=-1.05+k_*.165;t_=x_/1.5;b_=.5*(1-max(0,t_)**2.6);z_=.42+.13*random.random()+.3*max(0,t_)**2;q.kugel(x_,-b_*(.86+(z_-.42)*.55)-.012,z_,.028+.026*random.random(),'#d8f3f2',1,.25,1,9,6)
+[q.kiste(x_,0,.44,.16,.74,.04,'#b98a56') for x_ in(-.55,.3)];[q.kiste(x_,0,-.02,.12,.9,.13,'#7a5638') for x_ in(-.7,.6)];q.fertig(50)
+# ---- Grosse Gondel zum Mitfahren (Bug rechts)
+q=Teil('gondel-gross');q.art=0;n=40;R=[];SW='#1d2127'
+for i in range(n+1):
+    t=i/n*2-1;b=.66*(1-abs(t)**2.3)+.02;h=.02+1.0*abs(t)**6+.16*t*t;x_=t*4.0;R.append([q.v((x_,-b,h+.46)),q.v((x_*.995,-b*.93,h+.26)),q.v((x_*.985,-b*.55,h-.12)),q.v((x_*.985,b*.55,h-.12)),q.v((x_*.995,b*.93,h+.26)),q.v((x_,b,h+.46)),q.v((x_,b*.88,h+.47)),q.v((x_,b*.8,h+.12)),q.v((x_,-b*.8,h+.12)),q.v((x_,-b*.88,h+.47))])
+for i,(A,B) in enumerate(zip(R,R[1:])):
+    for k in range(10): q.fl([A[k],B[k],B[(k+1)%10],A[(k+1)%10]],(SW,SW,SW,SW,SW,'#3a4048','#14171b','#5b3520','#14171b','#3a4048')[k])
+q.fl(R[0][::-1],SW);q.fl(R[-1],SW)
+for sy in(-1,1): # goldene Zierleiste und Seepferdchen
+    for i in range(6,n-6):
+        A,B=[(i_/n*2-1) for i_ in(i,i+1)];f_=lambda t:(t*4.0,sy*(.66*(1-abs(t)**2.3)+.034),.02+1.0*abs(t)**6+.16*t*t+.37);q.stab(f_(A),f_(B),.012,'#e2b13c',4)
+    rohr(q,glatt([(1.0,sy*.6,.5),(1.12,sy*.6,.66),(.98,sy*.6,.78),(1.1,sy*.6,.9),(1.2,sy*.6,.84)]),[.05-.0022*k_ for k_ in range(17)],'#e2b13c',7)
+for a,b,t0,t1 in((.52,.97,.52,.97),(-.97,-.5,-.97,-.5)): # Deck vorn und hinten
+    P_=[]
+    for k_ in range(9): t=a+(b-a)*k_/8;w_=.6*(1-abs(t)**2.3);h=.02+1.0*abs(t)**6+.16*t*t+.44;P_.append((q.v((t*4,-w_,h)),q.v((t*4,0,h+.05)),q.v((t*4,w_,h))))
+    for A,B in zip(P_,P_[1:]): q.fl([A[0],B[0],B[1],A[1]],'#2a2f37');q.fl([A[1],B[1],B[2],A[2]],'#2a2f37')
+FE='#dfe5ea' # Ferro: Eisen am Bug mit sechs Zacken
+q.stab((3.93,0,.55),(4.12,0,1.5),.05,FE,6);q.stab((4.12,0,1.5),(4.06,0,1.86),.05,FE,6,.06);q.kugel(4.02,0,1.92,.17,FE,1.2,.28,.62,12,8);[q.kiste(4.17+.028*k_,0,.86+k_*.125,.27,.035,.06,FE) for k_ in range(6)];q.kiste(3.9,0,1.18,.22,.035,.06,FE)
+rohr(q,glatt([(-3.86,0,1.0),(-4.05,0,1.35),(-3.95,0,1.62)]),[.05]*9,SW,7);q.kugel(-3.94,0,1.66,.07,'#e2b13c',u=8,vv=6)
+RT='#b3202c' # Sitzbank mit rotem Samt
+q.kiste(-.28,0,.2,.34,1.0,.3,RT);q.kiste(-.62,0,.2,.14,1.06,.95,RT);q.kugel(-.62,0,1.15,.5,RT,.14,1.05,.42,16,8);rohr(q,[(-.55,.53*c(a),1.14+.24*s(a)) for a in [pi*i/12 for i in range(13)]],[.026]*13,'#e2b13c',6);[q.kiste(x_,sy*.5,.18,.9,.12,.36,'#2a2f37') for x_ in(.1,) for sy in(-1,1)]
+q.stab((-2.3,-.42,.62),(-2.3,-.42,.95),.045,'#8a5a34',7);q.stab((-2.3,-.42,.95),(-2.2,-.46,1.06),.04,'#8a5a34',7);q.stab((-2.3,-.42,.95),(-2.42,-.46,1.03),.035,'#8a5a34',7);q.fertig(45)
+q=Teil('decke');q.art=0;n=18;R=[]
+for i in range(n+1): # rote Decke ueber den Knien
+    u_=i/n*2-1;R.append([q.v((u_*.5,-y_,z_+.014*s(u_*9+y_*7)-.07*abs(u_)**3)) for y_,z_ in((.0,.17),(.1,.2),(.24,.18),(.32,.11),(.345,.05),(.35,-.25))])
+for A,B in zip(R,R[1:]): [q.fl([A[k],B[k],B[k+1],A[k+1]][::-1],('#c8372d','#c8372d','#c23229','#e8b83a','#c8372d')[k]) for k in range(5)]
+q.fertig(180)
+q=Teil('palazzi');_t=random.Random(3);FV=['#e6b48c','#d98f6a','#efd3a0','#c9705a','#ecc787','#c98a6a','#f0d9b8','#d9896c'];X=-6.0;k_=0
+while X<5.6:
+    b_=1.05+_t.random()*.55;h_=2.2+_t.random()*1.15;palazzo(X+b_/2,.5+_t.random()*.12,b_-.05,h_,FV[k_%8],3,3 if b_<1.35 else 4,(.6,.0,.9)[k_%3]);X+=b_;k_+=1
+zeile(q,[(-5+i*1.25,1.1,2.8+.5*_t.random(),FV[(i*3+1)%8]) for i in range(9)],3.0,et=3,ach=3,laden='#4f7d5f')
+q.kiste(0,-.16,-.7,12.6,.5,.74,'#cdbfa6')
+for x_ in(-4.2,-.6,3.1): q.mitte=x_;q.kiste(x_,-.55,-.7,.7,.5,.72,'#e4d3ae');q.kiste(x_,-.8,-.7,.7,.3,.6,'#cdbfa6')
+q.fertig(30)
+q=Teil('waesche') # Waesche an der Leine ueber dem Kanal
+for i in range(12): a,b=[(-2.4+4.8*k/12,3.0-.28*s(pi*k/12)) for k in(i,i+1)];q.stab((0,a[0],a[1]),(0,b[0],b[1]),.01,'#8a8f94',4)
+q.art=0
+for i,(f_,w_,h_) in enumerate((('#ffffff',.42,.5),('#8fc1dd',.3,.36),('#e24b3a',.3,.4),('#ffc83d',.4,.34),('#ffffff',.3,.5),('#7fb09a',.34,.38),('#f2b8a0',.3,.42))): a=-1.8+i*.6;z_=3.0-.28*s(pi*(a+2.4)/4.8);V=[q.v((.03*s(k*2),a+w_*(k/3-.5),z_-h_*j)) for j in(0,1) for k in range(4)];[q.fl([V[k],V[k+1],V[k+5],V[k+4]],f_) for k in range(3)]
+q.fertig(50)
+q=Teil('markusturm');q.kiste(0,0,-.7,.95,.95,5.4,'#a4523c');[q.kiste(d,-.48,.2,.09,.04,4.3,'#b3593f') for d in(-.3,-.1,.1,.3)];q.kiste(0,0,4.7,1.1,1.1,.12,'#fff');q.kiste(0,0,4.82,.95,.95,.75,'#f4ead6');[q.bogen(d,-.48,4.88,.15,.55,DU) for d in(-.3,-.1,.1,.3)];q.kiste(0,0,5.57,1.05,1.05,.1,'#fff');q.kiste(0,0,5.67,.95,.95,.5,'#a4523c');q.kiste(0,0,6.17,.95,.95,1.5,'#7fb09a',.03);q.art=0;q.kugel(0,0,7.72,.08,'#e8b83a',u=8,vv=5);q.stab((0,0,7.75),(0,0,8.0),.035,'#e8b83a',5,.02);[q.stab((0,0,7.93),(sy*.12,.02,8.02),.03,'#e8b83a',4,.008) for sy in(-1,1)];q.fertig(30)
+# ---- Der Drache von Krakau auf seinem Felsen. Maul bei (-.62, -.16, 1.92)
+q=Teil('drache');q.art=4;q.kugel(0,.05,.12,.6,'#cbb186',1.25,.85,.7,14,9,.25,2,.8);q.art=0;DR=('#55634d','#5f6e55','#4c5945')
+P=glatt([(1.05,.25,.42),(.98,-.1,.3),(.62,-.18,.36),(.3,0,.5),(.14,.02,.78),(.12,0,1.1),(.02,0,1.38),(-.12,-.02,1.62),(-.14,-.06,1.86),(-.3,-.1,2.0)],4);nr=len(P);RR=[.004+.21*s(pi*min(1,(i/(nr-1))*1.15))**1.15+.045*(i/(nr-1)) for i in range(nr)];RR[-1]=.115;rohr(q,P,RR,DR,12,.95)
+for i in range(3,nr-3,2): # Zacken auf dem Ruecken
+    a,b=Vector(P[i-1]),Vector(P[i+1]);d=(b-a).normalized();n_=Vector((d.z,0,-d.x));n_=n_ if n_.x>0 or n_.z>.3 else -n_;m_=Vector(P[i])+n_*RR[i]*.9;q.stab(m_,m_+n_*.13+d*.03,.05,'#39452f',4,.004)
+q.kugel(-.36,-.11,2.03,.15,DR[1],1.1,.9,.85,12,8);q.kiste(-.55,-.14,2.0,.32,.17,.09,DR[1],.85);q.kiste(-.51,-.13,1.86,.26,.15,.05,DR[2]);[q.kugel(-.69,-.14+sy*.05,2.09,.022,'#2b2f36',u=6,vv=4) for sy in(-1,1)];[q.kugel(-.42,-.11+sy*.105,2.11,.04,'#ffc83d',u=8,vv=6) for sy in(-1,1)];[q.kugel(-.45,-.11+sy*.128,2.115,.018,'#14181c',u=6,vv=4) for sy in(-1,1)];[q.stab((-.29,-.1+sy*.09,2.13),(-.12,-.1+sy*.16,2.36),.035,'#39452f',5,.006) for sy in(-1,1)];[q.stab((-.68+k_*.07,-.14+sy*.07,2.0),(-.68+k_*.07,-.14+sy*.07,1.95),.014,'#f4ead6',4,.003) for k_ in range(4) for sy in(-1,1)]
+for sy in(-1,1):
+    rohr(q,glatt([(.14,sy*.12,.72),(.0,sy*.3,.66),(-.06,sy*.3,.42)]),[.13,.13,.12,.11,.1,.085,.075,.07,.07],DR[0],9);[q.stab((-.08,sy*.3+d,.43),(-.2,sy*.3+d*1.6,.4),.032,DR[2],5,.008) for d in(-.05,0,.05)]
+    for z_,x_ in((1.12,-.02),(1.38,-.06)): rohr(q,glatt([(x_+.04,sy*.14,z_),(x_-.14,sy*.25,z_-.05),(x_-.3,sy*.2,z_+.06)]),[.06,.055,.05,.047,.044,.04,.037,.034,.03],DR[1],7);[q.stab((x_-.3,sy*.2+d,z_+.06),(x_-.4,sy*.2+d*1.8,z_+.09),.016,'#39452f',4,.004) for d in(-.03,0,.03)]
+q.fertig(60)
 # ---- Klein verpacken: Punkte als int16, Normalen als int8, Farben als uint8, alles gzip. Gelesen von quellen/orte.js
 import numpy as np,gzip,json
-kopf=[];dat=b'';ges=0
-for o in bpy.data.objects:
-    m=o.data;m.calc_loop_triangles();nl=len(m.loops);P=np.zeros(len(m.vertices)*3,np.float32);m.vertices.foreach_get('co',P);P=P.reshape(-1,3);LV=np.zeros(nl,np.int32);m.loops.foreach_get('vertex_index',LV);NO=np.array([q.vector[:] for q in m.corner_normals],np.float32);C=np.zeros(nl*4,np.float32);m.color_attributes['Farbe'].data.foreach_get('color',C);C=C.reshape(-1,4)[:,:3];UV=np.zeros(nl*2,np.float32);m.uv_layers['Art'].data.foreach_get('uv',UV);UV=UV.reshape(-1,2);T=np.array([q.loops[:] for q in m.loop_triangles],np.int32)
-    P=np.c_[P[:,0],P[:,2],-P[:,1]];NO=np.c_[NO[:,0],NO[:,2],-NO[:,1]];g=float(np.abs(P).max());srgb=np.where(C<=.0031308,C*12.92,1.055*np.maximum(C,1e-9)**(1/2.4)-.055)
-    A=np.c_[np.round(P[LV]/g*32767),np.round(NO*127),np.round(srgb*255),np.round(UV[:,0]*1000),np.round(UV[:,1])].astype(np.int32);U,inv=np.unique(A,axis=0,return_inverse=True);I=inv.reshape(-1)[T].astype(np.uint16);assert len(U)<65536;ges+=len(T);print(o.name,len(T),len(U))
-    kopf.append([o.name,round(g,5),len(U),I.size]);dat+=U[:,:3].astype('<i2').T.tobytes()+U[:,3:6].astype(np.int8).T.tobytes()+U[:,6:9].astype(np.uint8).T.tobytes()+U[:,9].astype('<i2').tobytes()+U[:,10].astype(np.uint8).tobytes()+I.astype('<u2').tobytes()
-k=json.dumps(kopf,separators=(',',':')).encode();k+=b' '*((-len(k))%4);open(AUS,'wb').write(gzip.compress(len(k).to_bytes(4,'little')+k+dat,9,mtime=0));print('Dreiecke',ges,os.path.getsize(AUS)//1024,'KB')
+# Was nur auf den Fahrten vorkommt, liegt in einer eigenen Datei und wird erst beim Einsteigen geladen
+UNTERWEGS='kai helturm robbe boje segelboot werftkran molo sandbank fischerboot ruder strohhut muetze kanalbruecke pfahl dogenpalast loewensaeule ufer strand westerplatte greifstein neptun-hel boot-tuerkis gondel-gross decke palazzi waesche markusturm'.split()
+alle=list(bpy.data.objects)
+for AUS,OB in((AUS,[o for o in alle if o.name not in UNTERWEGS]),(AUS.replace('orte.bin','fahrt.bin'),[o for o in alle if o.name in UNTERWEGS])):
+    kopf=[];dat=b'';ges=0
+    for o in OB:
+        m=o.data;m.calc_loop_triangles();nl=len(m.loops);P=np.zeros(len(m.vertices)*3,np.float32);m.vertices.foreach_get('co',P);P=P.reshape(-1,3);LV=np.zeros(nl,np.int32);m.loops.foreach_get('vertex_index',LV);NO=np.array([q.vector[:] for q in m.corner_normals],np.float32);C=np.zeros(nl*4,np.float32);m.color_attributes['Farbe'].data.foreach_get('color',C);C=C.reshape(-1,4)[:,:3];UV=np.zeros(nl*2,np.float32);m.uv_layers['Art'].data.foreach_get('uv',UV);UV=UV.reshape(-1,2);T=np.array([q.loops[:] for q in m.loop_triangles],np.int32)
+        P=np.c_[P[:,0],P[:,2],-P[:,1]];NO=np.c_[NO[:,0],NO[:,2],-NO[:,1]];g=float(np.abs(P).max());srgb=np.where(C<=.0031308,C*12.92,1.055*np.maximum(C,1e-9)**(1/2.4)-.055)
+        A=np.c_[np.round(P[LV]/g*32767),np.round(NO*127),np.round(srgb*255),np.round(UV[:,0]*1000),np.round(UV[:,1])].astype(np.int32);U,inv=np.unique(A,axis=0,return_inverse=True);I=inv.reshape(-1)[T].astype(np.uint16);assert len(U)<65536;ges+=len(T);print(o.name,len(T),len(U))
+        kopf.append([o.name,round(g,5),len(U),I.size]);dat+=U[:,:3].astype('<i2').T.tobytes()+U[:,3:6].astype(np.int8).T.tobytes()+U[:,6:9].astype(np.uint8).T.tobytes()+U[:,9].astype('<i2').tobytes()+U[:,10].astype(np.uint8).tobytes()+I.astype('<u2').tobytes()
+    k=json.dumps(kopf,separators=(',',':')).encode();k+=b' '*((-len(k))%4);open(AUS,'wb').write(gzip.compress(len(k).to_bytes(4,'little')+k+dat,9,mtime=0));print('Dreiecke',ges,os.path.getsize(AUS)//1024,'KB')

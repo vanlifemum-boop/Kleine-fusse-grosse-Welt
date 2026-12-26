@@ -1,15 +1,16 @@
 // Die runde Welt: Alles steht auf einem langen Band. Der Shader legt das Band zur Kugel (Anflug) oder zur sanften Rundung (am Boden).
 // Jedes Haus dreht oder senkt sich dabei als Ganzes um seine eigene Mitte. So stehen alle Waende senkrecht und der Boden bleibt rund.
 // anker = (Mitte des Hauses, 1 = biegt sich mit wie der Boden, Oberflaeche + 10 wenn Haus)
-export const WELT={weg:{value:0},rho:{value:20},kipp:{value:1},huepf:{value:1},lang:{value:126.5},jz:{value:null}};
+// hort = (Mitte, Umkreis) des Hauses, das nach dem Antippen huepft
+export const WELT={weg:{value:0},rho:{value:20},kipp:{value:1},huepf:{value:1},hort:{value:[0,0]},lang:{value:126.5},jz:{value:null}};
 // Jahreszeit je Stadt: jz[k] = (Winter, Herbst). Haeuser und Baeume gehoeren ganz zu ihrer Stadt, der Boden blendet ueber
 const JZ=`uniform vec2 jz[11];uniform float lang;vec2 saison(float x){float u=mod(x/(lang/11.)+.5,11.);int i=int(u);return jz[i];}
 vec2 saisonW(float x){float u=mod(x/(lang/11.),11.);int i=int(u);float f=smoothstep(.4,.6,fract(u));return mix(jz[i],jz[(i+1)%11],f);}
 `;
-const KOPF=`attribute vec3 anker;uniform float weg,rho,kipp,huepf,lang;
+const KOPF=`attribute vec3 anker;uniform float weg,rho,kipp,huepf,lang;uniform vec2 hort;
 vec2 dreh_(vec2 v,float w){float s=sin(w),c=cos(w);return vec2(c*v.x+s*v.y,c*v.y-s*v.x);}
 float weite_(){return anker.z>1.5&&anker.z<2.5&&anker.y>.5&&position.x==anker.x?anker.x:mod(anker.x-weg+lang*1.5,lang)-lang*.5;}
-vec3 lege_(vec3 p,out float w){float d=weite_(),fest=p.x-anker.x,a=(d+fest*anker.y)/rho;w=a*kipp;float h=p.y;if(anker.z>9.5&&abs(d)<lang/22.)h*=huepf;vec2 q=dreh_(vec2(fest*(1.-anker.y),h),w);return vec3(sin(a)*rho+q.x,cos(a)*rho-rho+q.y,p.z);}
+vec3 lege_(vec3 p,out float w){float d=weite_(),fest=p.x-anker.x,a=(d+fest*anker.y)/rho;w=a*kipp;float h=p.y;if(anker.z>9.5&&abs(mod(anker.x-hort.x+lang*1.5,lang)-lang*.5)<hort.y)h*=huepf;vec2 q=dreh_(vec2(fest*(1.-anker.y),h),w);return vec3(sin(a)*rho+q.x,cos(a)*rho-rho+q.y,p.z);}
 `;
 const uni=(s,zeit)=>{Object.assign(s.uniforms,WELT);s.uniforms.zeit=zeit};
 export function patch(s,zeit,bunt){uni(s,zeit);
@@ -37,7 +38,7 @@ export function patch(s,zeit,bunt){uni(s,zeit);
     else if(a>8.5){c*=.86+.28*ra(ort_.xy*vec2(.9,1.6))*.6+.12*ra(ort_.xy*4.);}
     if(a>.5&&a<8.5&&a!=6.)c*=.8+.2*smoothstep(.0,.55,ort_.y+.25);
     // Schnee liegt auf allem, was nach oben zeigt, nicht auf Bergen (haben eigenen) und nicht auf Glas
-    if(jz_.x>.01){float s=smoothstep(.22,.62,n.y+(ra(ort_.xz*3.1+ort_.y)-.5)*.5)*jz_.x;if(a>8.5)s=smoothstep(.2,1.6,ort_.y+ra(ort_.xy*.8)*1.4)*.8*jz_.x;c=mix(c,vec3(.86,.92,.98)*(.94+.1*ra(ort_.xz*6.)),s);c=mix(c,c*vec3(.94,.98,1.05),jz_.x*.6);}
+    if(jz_.x>.01){float s=smoothstep(.22,.62,n.y+(ra(ort_.xz*3.1+ort_.y)-.5)*.5)*jz_.x;if(a<.5)s*=.4;if(a>8.5)s=smoothstep(.2,1.6,ort_.y+ra(ort_.xy*.8)*1.4)*.8*jz_.x;c=mix(c,vec3(.86,.92,.98)*(.94+.1*ra(ort_.xz*6.)),s);c=mix(c,c*vec3(.94,.98,1.05),jz_.x*.6);}
     if(jz_.y>.01&&a>8.5)c=mix(c,vec3(.62,.4,.13)*(.8+.5*ra(ort_.xy*1.3)),.55*jz_.y);
     diffuseColor.rgb=c;}`);
 }

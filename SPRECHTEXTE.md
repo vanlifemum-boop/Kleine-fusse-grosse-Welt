@@ -2,7 +2,7 @@
 
 Wird bei jedem Bauen automatisch neu geschrieben. Jede Aufnahme als MP3 unter dem angegebenen Namen in den Ordner `assets/stimmen/` legen, danach die Seite neu bauen. Fehlt eine Aufnahme, liest so lange die Stimme des Geräts vor.
 
-Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
+Thadeo: 2168 Zeichen, Mama: 16122 Zeichen, Bobo: 9977 Zeichen.
 
 ## Sylt
 
@@ -14,6 +14,22 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `sylt-bobo-1.mp3` | Brumm! Auf Sylt weht der Wind so stark, dass mir das Fell zu Berge steht. Gut, dass ich weich falle. |
 | Bobo | `sylt-bobo-2.mp3` | Weißt du, warum auf den Dünen so viel Gras wächst? Seine Wurzeln halten den Sand fest. Sonst würde der Wind die ganze Düne wegtragen. |
 | Bobo | `sylt-bobo-3.mp3` | Darum bleiben alle auf den Holzwegen. So bleibt das Gras heil, und ich bekomme keinen Sand ins Ohr. Da sitzt nämlich mein Knopf! |
+| Thadeo | `sylt-leuchtturm-1a.mp3` | Warum leuchtet der Turm eigentlich? |
+| Mama | `sylt-leuchtturm-1b.mp3` | Damit Schiffe nachts wissen, wo das Land ist. Jeder Leuchtturm blinkt ein bisschen anders. So erkennt man ihn sogar im Dunkeln. |
+| Mama | `sylt-leuchtturm-2.mp3` | Dieser Turm steht in Kampen. Er ist weiß mit einem breiten schwarzen Band und ungefähr vierzig Meter hoch. |
+| Bobo | `sylt-leuchtturm-3.mp3` | Früher musste ein Wärter die vielen Stufen hinaufsteigen und auf das Licht aufpassen. Heute geht das ganz von allein. Ein Schalter wird nie müde. Ich schon. |
+| Thadeo | `sylt-reetdach-1a.mp3` | Hat das Haus Haare auf dem Kopf? |
+| Mama | `sylt-reetdach-1b.mp3` | Fast! Das ist Reet, getrocknetes Schilf. Es hält den Regen ab und das Haus schön warm. |
+| Mama | `sylt-reetdach-2.mp3` | Damit der Wind das Dach nicht packt, wird das Schilf ganz fest verschnürt. Ein gutes Reetdach hält viele Jahrzehnte. |
+| Bobo | `sylt-reetdach-3.mp3` | Viele alte Häuser zeigen dem Wind nur ihre schmale Seite. Schlau! Ich drehe dem Wind immer den Rücken zu. |
+| Mama | `sylt-strandkorb-1.mp3` | Im Strandkorb sitzt man vor dem Wind geschützt und schaut aufs Meer. Erfunden hat ihn vor über hundert Jahren ein Korbmacher in Rostock. |
+| Thadeo | `sylt-strandkorb-2a.mp3` | Kann man darin auch schlafen? |
+| Mama | `sylt-strandkorb-2b.mp3` | Für ein Nickerchen ist er perfekt. Die Lehne lässt sich nach hinten klappen. |
+| Bobo | `sylt-strandkorb-3.mp3` | In einen Strandkorb passen genau drei: eine Mama, ein Thadeo und ein Bär. |
+| Mama | `sylt-duene-1.mp3` | Jeden Winter holt sich das Meer ein Stück Strand. Darum bringen Schiffe neuen Sand nach Sylt. So bleibt die Insel groß genug. |
+| Thadeo | `sylt-duene-2a.mp3` | Wer wohnt in den Dünen? |
+| Mama | `sylt-duene-2b.mp3` | Kaninchen zum Beispiel. Und Vögel, die ihre Nester im hohen Gras verstecken. |
+| Bobo | `sylt-duene-3.mp3` | Nach Sylt fährt sogar ein Zug. Er rollt über einen langen Damm, und links und rechts ist nur Meer. |
 
 ## Hamburg
 
@@ -25,6 +41,27 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `hamburg-bobo-1.mp3` | Im Hamburger Hafen ist alles riesig. Neben einem Containerschiff bin ich kleiner als ein Krümel. |
 | Bobo | `hamburg-bobo-2.mp3` | In der Speicherstadt stehen hohe Häuser aus rotem Backstein direkt am Wasser. Dort lagerten Kaffee, Tee, Gewürze und dicke Teppiche. |
 | Bobo | `hamburg-bobo-3.mp3` | Manchmal macht ein Schiff ganz tief Tuuut. Das klingt fast wie ich, wenn ich brumme. Nur ein kleines bisschen lauter. |
+| Thadeo | `hamburg-elbphilharmonie-1a.mp3` | Ist das ein Schiff oder ein Haus? |
+| Mama | `hamburg-elbphilharmonie-1b.mp3` | Ein Haus voller Musik! Unten ist die Elbphilharmonie ein alter Speicher. Oben sieht sie aus wie eine Welle aus Glas. |
+| Mama | `hamburg-elbphilharmonie-2.mp3` | In das Haus fährt eine Rolltreppe, die einen Bogen macht. Sie ist über achtzig Meter lang. Am Anfang sieht man nicht, wo sie aufhört. |
+| Bobo | `hamburg-elbphilharmonie-3.mp3` | Im großen Saal sind die Wände voller kleiner Mulden. Die verteilen die Töne, damit jeder gut hört. Genau richtig für meine runden Ohren. |
+| Mama | `hamburg-speicher-1.mp3` | Die Speicherstadt steht auf tausenden Holzpfählen, weil der Boden hier so weich ist. |
+| Thadeo | `hamburg-speicher-2a.mp3` | Wie kamen die schweren Säcke nach oben? |
+| Mama | `hamburg-speicher-2b.mp3` | Mit Seilen. Ganz oben an den Häusern sind Winden. Damit zog man alles direkt vom Boot hinauf. |
+| Mama | `hamburg-speicher-3.mp3` | In einem der Speicher gibt es eine winzige Welt. Dort fährt die größte Modelleisenbahn der Erde. |
+| Bobo | `hamburg-speicher-4.mp3` | Hier ist Wasser, wo sonst eine Straße ist. Bei Ebbe wird es für die Boote manchmal zu flach. Dann heißt es warten. |
+| Mama | `hamburg-michel-1.mp3` | Der grüne Turm gehört zur Kirche Sankt Michaelis. Alle in Hamburg sagen einfach Michel. |
+| Thadeo | `hamburg-michel-2a.mp3` | Wer spielt da oben Trompete? |
+| Mama | `hamburg-michel-2b.mp3` | Der Türmer. Er bläst seine Melodie in alle vier Himmelsrichtungen, damit jeder etwas davon hat. |
+| Bobo | `hamburg-michel-3.mp3` | Der große Zeiger der Turmuhr ist fast fünf Meter lang. So eine Uhr passt leider nicht an meine Tatze. |
+| Mama | `hamburg-kraene-1.mp3` | Die riesigen Kräne heben Container aus den Schiffen. In so eine Kiste passt fast alles: Bananen, Fahrräder oder Teddys. |
+| Thadeo | `hamburg-kraene-2a.mp3` | Wo kommen die ganzen Schiffe her? |
+| Mama | `hamburg-kraene-2b.mp3` | Aus der ganzen Welt. Manche waren viele Wochen unterwegs, bevor sie die Elbe hinauffahren. |
+| Bobo | `hamburg-kraene-3.mp3` | Die größten Containerschiffe sind so lang wie vier Fußballfelder. Ich bin so lang wie zwei Fußbälle. |
+| Mama | `hamburg-schiff-1.mp3` | Dieses kleine Schiff heißt Barkasse. Es passt sogar unter den niedrigen Brücken der Speicherstadt hindurch. |
+| Thadeo | `hamburg-schiff-2a.mp3` | Wohin kann man hier mit dem Schiff fahren? |
+| Mama | `hamburg-schiff-2b.mp3` | Durch den großen Hafen, durch die Speicherstadt oder mit der Hafenfähre bis zum Strand in Övelgönne. |
+| Bobo | `hamburg-schiff-3.mp3` | Vorne am Schiff ist der Bug, hinten ist das Heck. Rechts heißt Steuerbord, links heißt Backbord. Und in der Mitte, da bin ich. |
 
 ## Danzig
 
@@ -36,6 +73,72 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `danzig-bobo-1.mp3` | Siehst du das Krantor? Das ist ein uralter Kran aus Holz. Damit hob man früher schwere Fässer aus den Schiffen. |
 | Bobo | `danzig-bobo-2.mp3` | Einen Motor gab es nicht. Drinnen liefen Menschen in riesigen Holzrädern, so wie ein Hamster in seinem Laufrad. |
 | Bobo | `danzig-bobo-3.mp3` | Mitten in der Stadt steht Neptun mit seinem Dreizack auf einem Brunnen. Er passt auf das Meer auf. Und ich passe auf Thadeo auf. |
+| Thadeo | `danzig-krantor-1a.mp3` | Warum hat der Kran keinen Motor? |
+| Mama | `danzig-krantor-1b.mp3` | Als er gebaut wurde, gab es noch gar keine Motoren. Das ist fast sechshundert Jahre her. |
+| Mama | `danzig-krantor-2.mp3` | Mit dem Krantor hob man Fässer und Säcke. Und man stellte damit sogar die riesigen Masten auf die Schiffe. |
+| Bobo | `danzig-krantor-3.mp3` | Das Krantor war Kran und Stadttor zugleich. Unten gingen die Leute hindurch, und oben liefen andere im Rad. |
+| Mama | `danzig-krantor-4.mp3` | Im Krieg ist das Krantor abgebrannt. Die Menschen haben es wieder aufgebaut. Heute ist es ein Museum. |
+| Mama | `danzig-marienkirche-1.mp3` | Das ist die Marienkirche. Sie gehört zu den größten Kirchen der Welt, die ganz aus Backstein gebaut sind. |
+| Thadeo | `danzig-marienkirche-2a.mp3` | Kann man da hinauf? |
+| Mama | `danzig-marienkirche-2b.mp3` | Ja, über mehr als vierhundert Stufen. Oben schaut man über alle Dächer. |
+| Mama | `danzig-marienkirche-3.mp3` | In der Kirche steht eine Uhr, so hoch wie ein Haus. Sie ist über fünfhundert Jahre alt und zeigt sogar, wie der Mond gerade aussieht. |
+| Bobo | `danzig-marienkirche-4.mp3` | In der großen Uhr wohnen kleine Figuren aus Holz. Sie haben ganz oben ihr eigenes Theater. |
+| Mama | `danzig-rathaus-1.mp3` | Der schlanke Turm mit der grünen Spitze gehört zum alten Rathaus. Er ist über achtzig Meter hoch. |
+| Thadeo | `danzig-rathaus-2a.mp3` | Wer steht da ganz oben auf der Spitze? |
+| Mama | `danzig-rathaus-2b.mp3` | Ein goldener König. Er heißt Sigismund August und passt auf die Stadt auf. |
+| Bobo | `danzig-rathaus-3.mp3` | Oben im Turm hängen viele Glocken. Zusammen können sie richtige Lieder spielen. Ich brumme dann mit. |
+| Mama | `danzig-gefaengnis-1.mp3` | Das ist der Stockturm. Über zweihundert Jahre lang war er das Gefängnis der Stadt. |
+| Thadeo | `danzig-gefaengnis-2a.mp3` | Ist da mal jemand ausgebrochen? |
+| Mama | `danzig-gefaengnis-2b.mp3` | Davon weiß man nichts. Die Mauern waren dick und die Fenster winzig klein. |
+| Mama | `danzig-gefaengnis-3.mp3` | Zuerst war der Turm ein Stadttor. Wer nach Danzig hineinwollte, musste hier an den Wachen vorbei. |
+| Mama | `danzig-gefaengnis-4.mp3` | Das kleine Haus davor heißt Peinkammer. Pein ist ein altes Wort für Schmerz. Früher hat man Gefangene dort schlimm behandelt. Zum Glück ist das heute verboten. |
+| Bobo | `danzig-gefaengnis-5.mp3` | Später zog etwas Schönes ein, nämlich ein Museum voller Bernstein. Heute wohnt der Bernstein in der Großen Mühle. |
+| Thadeo | `danzig-haeuser-1a.mp3` | Warum sind die Häuser so schmal? |
+| Mama | `danzig-haeuser-1b.mp3` | Weil jeder gern an der Straße wohnen wollte, und dort war wenig Platz. Also baute man schmal, hoch und weit nach hinten. |
+| Mama | `danzig-haeuser-2.mp3` | Die Häuser sehen uralt aus. Im Krieg gingen fast alle kaputt. Danach hat man sie nach alten Bildern und Plänen wieder aufgebaut. |
+| Bobo | `danzig-haeuser-3.mp3` | In Danzig wurde Herr Fahrenheit geboren. Er baute Thermometer. In Amerika misst man das Wetter heute noch nach ihm. |
+| Mama | `danzig-haeuser-4.mp3` | Hier lebte auch Johannes Hevelius. Er schaute vom Dach aus durch riesige Fernrohre und zeichnete eine Karte vom Mond. |
+| Mama | `danzig-haeuser-5.mp3` | In einer Gasse läuft das Regenwasser aus steinernen Tiermäulern auf die Straße. Wer genau hinschaut, entdeckt lauter Ungeheuer. |
+| Thadeo | `danzig-neptun-1a.mp3` | Wer ist der Mann mit der Gabel? |
+| Mama | `danzig-neptun-1b.mp3` | Das ist Neptun, der König der Meere. Und die Gabel heißt Dreizack. |
+| Mama | `danzig-neptun-2.mp3` | Der Neptunbrunnen steht seit fast vierhundert Jahren mitten in der Stadt, auf dem Langen Markt. |
+| Bobo | `danzig-neptun-3.mp3` | Die Sage erzählt: Leute warfen Goldmünzen in den Brunnen. Da schlug Neptun mit dem Dreizack ins Wasser, und aus den Münzen wurden lauter kleine Goldblättchen. |
+| Mama | `danzig-schiff-1.mp3` | Von Danzig aus kann man mit dem Schiff fahren: zur Westerplatte, wo der Fluss ins Meer fließt, oder weit hinaus bis nach Hel. Wollt ihr einsteigen? |
+| Thadeo | `danzig-schiff-2a.mp3` | Fahren hier auch Piraten? |
+| Mama | `danzig-schiff-2b.mp3` | Fast. Zwei große Holzschiffe sehen aus wie Piratenschiffe. Eins heißt Löwe, das andere Schwarze Perle. Sie fahren zur Westerplatte. |
+| Mama | `danzig-schiff-3.mp3` | Im Sommer fahren Schiffe über die ganze Danziger Bucht. Man kommt zum Beispiel nach Sopot, zu der langen Brücke aus Holz, und weiter nach Hel. |
+| Bobo | `danzig-schiff-4.mp3` | Bis nach Hel braucht ein gemütliches Schiff mehr als zwei Stunden. Genug Zeit für ein Nickerchen und drei Brote. |
+| Bobo | `danzig-hel-halt-1a.mp3` | Leinen los! Ich bin heute der Kapitän. Die Mütze passt wie angegossen. |
+| Mama | `danzig-hel-halt-1b.mp3` | Die großen Schiffe fahren vor allem im Sommer. Wir waren im Herbst auf Hel. In unserer Welt fahren wir einfach los, wann wir wollen. |
+| Thadeo | `danzig-hel-halt-2a.mp3` | Was sind das für grüne Riesen? |
+| Mama | `danzig-hel-halt-2b.mp3` | Das sind Kräne der Danziger Werft. Hier wurden Schiffe gebaut. 1980 haben die Arbeiter hier gestreikt, damit die Menschen in Polen freier leben können. |
+| Mama | `danzig-hel-halt-3.mp3` | Dort steht das Denkmal auf der Westerplatte. Hier begann 1939 der Zweite Weltkrieg. Heute erinnert es alle daran, wie wichtig Frieden ist. |
+| Thadeo | `danzig-hel-halt-4a.mp3` | Jetzt ist überall nur noch Wasser! |
+| Mama | `danzig-hel-halt-4b.mp3` | Das ist die Danziger Bucht, ein Stück von der Ostsee. Ihr Wasser ist viel weniger salzig als in anderen Meeren. |
+| Bobo | `danzig-hel-halt-4c.mp3` | Die rote Boje zeigt den Schiffen den Weg. Wie eine Ampel, die schwimmen kann. |
+| Mama | `danzig-hel-halt-5.mp3` | Da drüben liegt Sopot. Die Brücke ins Meer ist über fünfhundert Meter lang und ganz aus Holz. Eine längere aus Holz gibt es in Europa nicht. |
+| Bobo | `danzig-hel-halt-6a.mp3` | Land in Sicht! |
+| Mama | `danzig-hel-halt-6b.mp3` | Das ist Hel, ganz am Ende einer langen, schmalen Halbinsel. Schaut euch um! |
+| Mama | `danzig-hel-leuchtturm-1.mp3` | Der Leuchtturm von Hel ist über vierzig Meter hoch und hat acht Ecken. |
+| Thadeo | `danzig-hel-leuchtturm-2a.mp3` | Warum steht er genau hier? |
+| Mama | `danzig-hel-leuchtturm-2b.mp3` | Weil hier das Land zu Ende ist. Ohne sein Licht könnten Schiffe in der Nacht auf den Sand fahren. |
+| Bobo | `danzig-hel-leuchtturm-3.mp3` | Vor langer Zeit brannte auf dem Turm ein Feuer aus Kohle. Heute genügt eine Lampe, und keiner bekommt rußige Pfoten. |
+| Mama | `danzig-hel-robben-1.mp3` | Das sind Kegelrobben. In Hel gibt es eine Station, die kranke Robben gesund pflegt. |
+| Thadeo | `danzig-hel-robben-2a.mp3` | Warum liegen manche Robbenbabys ganz allein am Strand? |
+| Mama | `danzig-hel-robben-2b.mp3` | Sie haben ihre Mama im Sturm verloren. Die Helfer füttern sie. Wenn sie stark genug sind, schwimmen sie zurück ins Meer. |
+| Mama | `danzig-hel-robben-3.mp3` | Wer am Strand eine Robbe findet, bleibt weit weg, ist leise und ruft Hilfe. Streicheln darf man sie nicht. |
+| Bobo | `danzig-hel-robben-4.mp3` | Robben können viele Minuten lang die Luft anhalten. Ich übe das jedes Mal in der Waschmaschine. |
+| Mama | `danzig-hel-boot-1.mp3` | Dieses alte Holzboot fährt nicht mehr hinaus. Dafür hat ihm jemand ein neues Kleid in Türkis gemalt. So eins haben wir auf Hel wirklich gesehen. |
+| Thadeo | `danzig-hel-boot-2a.mp3` | Hat eine Qualle ein Gehirn? |
+| Mama | `danzig-hel-boot-2b.mp3` | Nein. Auch kein Herz und keine Knochen. Auf einem anderen Boot in Hel haben wir eine rosa Qualle entdeckt, die war gemalt. |
+| Mama | `danzig-hel-neptun-1.mp3` | Als wir auf Hel waren, stand Neptun noch am Hafen. Im Herbst 2024 wurde er abgebaut. Er sollte mit dem Schiff bis nach Australien reisen. |
+| Thadeo | `danzig-hel-neptun-2a.mp3` | Wie schwer ist so ein Neptun? |
+| Mama | `danzig-hel-neptun-2b.mp3` | Über zwei Tonnen. So viel wie ein Nashorn. |
+| Bobo | `danzig-hel-neptun-3.mp3` | Neptun ist der König der Meere. Der wird auf der langen Reise bestimmt nicht seekrank. |
+| Mama | `danzig-hel-stein-1.mp3` | Auf dem Stein steht: Hel, Początek Polski. Das heißt: Hier fängt Polen an. |
+| Thadeo | `danzig-hel-stein-2a.mp3` | Was ist das für ein Tier? |
+| Mama | `danzig-hel-stein-2b.mp3` | Ein Greif. Er ist halb Adler und halb Löwe. Er ist das Wappentier der Kaschuben, die hier an der Küste zu Hause sind. |
+| Mama | `danzig-hel-stein-3.mp3` | Die Halbinsel ist ungefähr fünfunddreißig Kilometer lang und an manchen Stellen so schmal, dass man das Meer auf beiden Seiten hat. |
 
 ## Krakau
 
@@ -47,6 +150,24 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `krakau-bobo-1.mp3` | In Krakau wohnt ein Drache! Er steht unter der Wawelburg am Fluss und spuckt richtiges Feuer. |
 | Bobo | `krakau-bobo-2.mp3` | Keine Angst, er ist aus Metall. Alle paar Minuten kommt eine Flamme aus seinem Maul. Ich bleibe trotzdem ein Stück weg. Mein Fell mag kein Feuer. |
 | Bobo | `krakau-bobo-3.mp3` | Die Sage erzählt: Ein schlauer Schuster gab dem Drachen ein Schaf voller Schwefel. Davon bekam er so großen Durst, dass er trank und trank, bis er platzte. |
+| Mama | `krakau-marienkirche-1.mp3` | Die beiden Türme sind verschieden hoch. Die Sage erzählt von zwei Brüdern, die um die Wette gebaut haben. |
+| Thadeo | `krakau-marienkirche-2a.mp3` | Wer spielt da oben die Trompete? |
+| Mama | `krakau-marienkirche-2b.mp3` | Feuerwehrleute! Sie wechseln sich ab und spielen jede Stunde, sogar mitten in der Nacht. |
+| Mama | `krakau-marienkirche-3.mp3` | Der große Altar in der Kirche ist aus Holz geschnitzt. Der Künstler Veit Stoß hat zwölf Jahre daran gearbeitet. |
+| Bobo | `krakau-marienkirche-4.mp3` | Drinnen ist die Decke blau und voller goldener Sterne. Da möchte ich mich auf den Rücken legen und einschlafen. |
+| Mama | `krakau-tuchhallen-1.mp3` | Das lange Haus sind die Tuchhallen. Schon vor vielen hundert Jahren verkauften Händler hier Stoffe. |
+| Thadeo | `krakau-tuchhallen-2a.mp3` | Was gibt es da heute? |
+| Mama | `krakau-tuchhallen-2b.mp3` | Viele kleine Stände mit Holzspielzeug, Schmuck und Bernstein. Und oben ist ein Museum voller Bilder. |
+| Bobo | `krakau-tuchhallen-3.mp3` | Unter dem Platz gibt es ein Museum. Dort läuft man an uralten Wegen und Mauern vorbei. Und es regnet nie. |
+| Mama | `krakau-tuchhallen-4.mp3` | Der Platz vor den Tuchhallen ist einer der größten alten Marktplätze in ganz Europa. |
+| Mama | `krakau-rathausturm-1.mp3` | Vom alten Rathaus ist nur dieser Turm übrig. Den Rest hat man vor rund zweihundert Jahren abgerissen. |
+| Thadeo | `krakau-rathausturm-2a.mp3` | Steht der Turm schief? |
+| Mama | `krakau-rathausturm-2b.mp3` | Ein kleines bisschen. Ein großer Sturm hat ihn vor langer Zeit ein Stück zur Seite gedrückt. |
+| Bobo | `krakau-rathausturm-3.mp3` | Am Eingang passen zwei Löwen aus Stein auf. Ich habe höflich gebrummt. Sicher ist sicher. |
+| Thadeo | `krakau-drache-1a.mp3` | Spuckt der wirklich Feuer? |
+| Mama | `krakau-drache-1b.mp3` | Ja, der echte Drache aus Metall spuckt alle paar Minuten eine Flamme. Er steht unten am Fluss, vor seiner Höhle. |
+| Mama | `krakau-drache-2.mp3` | Die Drachenhöhle unter der Burg gibt es wirklich. Man steigt über eine lange Wendeltreppe hinunter. |
+| Bobo | `krakau-drache-3.mp3` | An der Kirche auf dem Burgberg hängen riesige alte Knochen. Früher glaubten die Leute, die sind vom Drachen. Wahrscheinlich gehörten sie einem Mammut und einem Wal. |
 
 ## Salzburg
 
@@ -58,6 +179,29 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `salzburg-bobo-1.mp3` | Siehst du die Burg da oben? Sie heißt Hohensalzburg und ist fast tausend Jahre alt. |
 | Bobo | `salzburg-bobo-2.mp3` | Man kann hinauflaufen oder mit einer kleinen Bahn fahren. Ich bin fürs Bahnfahren. Meine Beine sind sehr kurz. |
 | Bobo | `salzburg-bobo-3.mp3` | In Salzburg wurde Mozart geboren. Er hat schon als kleines Kind Musik geschrieben. Ich kann nur brummen, aber das ziemlich gut. |
+| Thadeo | `salzburg-festung-1a.mp3` | Wie kommt man da hoch? |
+| Mama | `salzburg-festung-1b.mp3` | Zu Fuß oder mit der Festungsbahn. Die fährt schon seit mehr als hundertdreißig Jahren den Berg hinauf. |
+| Mama | `salzburg-festung-2.mp3` | Kein Feind hat die Festung Hohensalzburg jemals im Kampf erobert. Dafür liegt sie viel zu gut da oben. |
+| Bobo | `salzburg-festung-3.mp3` | In der Festung gibt es eine uralte Orgel, die laut brüllt. Sie heißt Salzburger Stier. Ich habe mir vorsichtshalber die Ohren zugehalten. |
+| Mama | `salzburg-dom-1.mp3` | Im Salzburger Dom wurde Mozart getauft. Das Taufbecken steht auf vier Löwen aus Bronze. |
+| Thadeo | `salzburg-dom-2a.mp3` | Was sind das für Zahlen an den Toren? |
+| Mama | `salzburg-dom-2b.mp3` | 774, 1628 und 1959. In diesen Jahren wurde der Dom eingeweiht, jedes Mal nach einem großen Umbau. |
+| Bobo | `salzburg-dom-3.mp3` | Im Dom gibt es nicht nur eine Orgel, sondern sieben. Wenn sie losspielen, kitzelt es im Bauch. |
+| Mama | `salzburg-gassen-1.mp3` | In der Getreidegasse hängen Schilder aus Eisen über den Läden. Früher konnten viele Leute nicht lesen. Am Bild sahen sie, was es dort zu kaufen gab. |
+| Thadeo | `salzburg-gassen-2a.mp3` | Hat Mozart wirklich hier gewohnt? |
+| Mama | `salzburg-gassen-2b.mp3` | Ja, er wurde 1756 in der Getreidegasse geboren. Sein Geburtshaus ist gelb und heute ein Museum. |
+| Bobo | `salzburg-gassen-3.mp3` | Zwischen den Häusern gibt es Durchgänge zu versteckten Höfen. Das beste Versteckspiel der Welt! |
+| Thadeo | `salzburg-kugel-1a.mp3` | Warum steht da ein Mann auf einer goldenen Kugel? |
+| Mama | `salzburg-kugel-1b.mp3` | Das hat sich der Künstler Stephan Balkenhol ausgedacht. Was der Mann da oben denkt, darf sich jeder selbst überlegen. |
+| Mama | `salzburg-kugel-2.mp3` | Das echte Kunstwerk ist ungefähr neun Meter hoch, so hoch wie ein Haus. Bei uns ist es zum Glück ein bisschen kleiner. |
+| Mama | `salzburg-kugel-3.mp3` | Zu dem Mann auf der Kugel gehört auch eine Frau. Sie steht nicht weit weg, versteckt in einer Nische im Felsen. |
+| Bobo | `salzburg-kugel-4.mp3` | Auf einer Kugel zu stehen ist schwer. Ich habe es mit einem Ball probiert. Einmal. Dann lag ich auf dem Rücken. |
+| Mama | `salzburg-schach-1.mp3` | Neben der goldenen Kugel ist ein riesiges Schachfeld auf den Boden gemalt. Die Figuren sind so groß, dass man sie mit beiden Armen tragen muss. |
+| Mama | `salzburg-schach-2.mp3` | Schaut, der Bauer! Er geht immer nur einen Schritt nach vorn. Nur beim ersten Mal darf er zwei. |
+| Thadeo | `salzburg-schach-3a.mp3` | Warum darf das Pferd hüpfen? |
+| Mama | `salzburg-schach-3b.mp3` | Das ist der Springer. Er geht zwei Felder geradeaus und eins zur Seite. Und er darf über alle anderen drüber. |
+| Mama | `salzburg-schach-4.mp3` | Der Turm fährt immer geradeaus, so weit er will. Nur wenn etwas im Weg steht, muss er anhalten. |
+| Bobo | `salzburg-schach-5.mp3` | Der König geht nur einen kleinen Schritt, aber in jede Richtung. Kann er nicht mehr weg, ist das Spiel aus. Das heißt schachmatt. |
 
 ## Venedig
 
@@ -69,6 +213,42 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `venedig-bobo-1.mp3` | In der Altstadt von Venedig fahren keine Autos. Die Müllabfuhr kommt mit dem Boot, und der Krankenwagen ist auch eins. |
 | Bobo | `venedig-bobo-2.mp3` | Überall sitzt hier ein Löwe mit Flügeln: auf Säulen, über Türen und auf Fahnen. Er ist das Zeichen der Stadt. Ein Bär mit Flügeln wäre auch schön. |
 | Bobo | `venedig-bobo-3.mp3` | Gondeln sind ein bisschen krumm gebaut. So fahren sie geradeaus, obwohl nur auf einer Seite gerudert wird. Ich bin auch ein bisschen krumm. Das passt. |
+| Mama | `venedig-gondel-1.mp3` | Mit der Gondel kommt man durch ganz schmale Kanäle, in die kein anderes Boot passt. Wollt ihr einsteigen? |
+| Thadeo | `venedig-gondel-2a.mp3` | Warum sind alle Gondeln schwarz? |
+| Mama | `venedig-gondel-2b.mp3` | Früher wollten reiche Leute immer die schönste und bunteste Gondel haben. Da hat die Stadt entschieden: Alle werden schwarz. |
+| Mama | `venedig-gondel-3.mp3` | Eine Gondel besteht aus 280 Teilen und aus acht verschiedenen Sorten Holz. |
+| Bobo | `venedig-gondel-4.mp3` | Vorne glänzt ein Eisen mit sechs Zacken. Sie stehen für die sechs Stadtteile von Venedig. Ich habe zweimal nachgezählt. |
+| Mama | `venedig-rialto-1.mp3` | Die Rialtobrücke ist über vierhundert Jahre alt. Lange Zeit war sie die einzige Brücke über den großen Kanal. |
+| Thadeo | `venedig-rialto-2a.mp3` | Da oben sind ja Häuschen! |
+| Mama | `venedig-rialto-2b.mp3` | Das sind kleine Läden. Auf dieser Brücke kann man sogar einkaufen. |
+| Bobo | `venedig-rialto-3.mp3` | In Venedig gibt es mehr als vierhundert Brücken. Ich habe bei sieben aufgehört. Weiter kann ich nicht zählen. |
+| Mama | `venedig-campanile-1.mp3` | Der hohe Turm steht am Markusplatz. Er heißt Campanile und ist fast hundert Meter hoch. |
+| Mama | `venedig-campanile-2.mp3` | Im Jahr 1902 ist der alte Turm eingestürzt. Kein Mensch wurde verletzt. Zehn Jahre später stand er wieder da, genau wie vorher. |
+| Bobo | `venedig-campanile-3.mp3` | Ganz oben dreht sich ein goldener Engel im Wind. So weiß jeder, woher der Wind kommt. |
+| Thadeo | `venedig-palazzi-1a.mp3` | Wo ist denn hier die Haustür? |
+| Mama | `venedig-palazzi-1b.mp3` | Viele Häuser haben zwei: eine zur Gasse und eine zum Wasser. Dort steigt man direkt ins Boot. |
+| Mama | `venedig-palazzi-2.mp3` | Manchmal steigt das Meer so hoch, dass die Leute in Gummistiefeln über den Markusplatz laufen. Das nennt man Acqua alta, hohes Wasser. |
+| Bobo | `venedig-palazzi-3.mp3` | Venedig liegt auf mehr als hundert kleinen Inseln. Wie ein Puzzle im Meer! |
+| Mama | `venedig-palazzi-4.mp3` | An den bunt gestreiften Pfählen macht man die Boote fest. Früher hatte jede reiche Familie ihre eigenen Farben. |
+| Bobo | `venedig-gondel-halt-1.mp3` | Bitte alle hinsetzen! Ich bin heute der Gondoliere. Mein Hut ist aus Stroh, und mein Ruder ist länger als ich. |
+| Thadeo | `venedig-gondel-halt-2a.mp3` | Warum rudert Bobo nur auf einer Seite? |
+| Mama | `venedig-gondel-halt-2b.mp3` | Das machen alle Gondolieri so. Das Ruder liegt in einer Gabel aus Holz, die heißt Forcola. Damit kann man fahren, bremsen und sogar rückwärts rudern. |
+| Mama | `venedig-gondel-halt-3.mp3` | Achtung, wir fahren unter einer Brücke hindurch. Der Baumeister der Rialtobrücke hieß Antonio da Ponte. Da Ponte heißt übersetzt: von der Brücke! |
+| Thadeo | `venedig-gondel-halt-4a.mp3` | Wie bekommen die Leute hier ihre Pakete? |
+| Mama | `venedig-gondel-halt-4b.mp3` | Mit dem Boot. Die Post, die Feuerwehr und sogar das Taxi kommen hier übers Wasser. |
+| Bobo | `venedig-gondel-halt-5.mp3` | An jeder Ecke ruft der Gondoliere laut Oè! Das heißt: Achtung, ich komme! Oèèè! |
+| Mama | `venedig-gondel-halt-6.mp3` | Und da ist der Markusplatz. Endstation! Schaut euch in Ruhe um. |
+| Mama | `venedig-gondel-palast-1.mp3` | In diesem Palast wohnte der Doge. So hieß früher der Chef von Venedig. |
+| Thadeo | `venedig-gondel-palast-2a.mp3` | Gab es hier auch ein Gefängnis? |
+| Mama | `venedig-gondel-palast-2b.mp3` | Ja, gleich nebenan. Hinüber führt eine kleine Brücke. Sie heißt Seufzerbrücke, weil die Gefangenen dort noch einmal nach draußen schauten und seufzten. |
+| Bobo | `venedig-gondel-palast-3.mp3` | Unten sind dünne Säulen, oben ist die schwere Mauer. Als hätte jemand das Haus verkehrt herum gebaut. Hält trotzdem! |
+| Mama | `venedig-gondel-loewe-1.mp3` | Der Löwe mit den Flügeln ist das Zeichen von Venedig. Er gehört zum heiligen Markus. |
+| Bobo | `venedig-gondel-loewe-2.mp3` | Ein Löwe, der fliegen kann! Ich kann nur fallen. Aber das mache ich sehr weich. |
+| Thadeo | `venedig-gondel-loewe-3a.mp3` | Wie kommt der Löwe da hinauf? |
+| Mama | `venedig-gondel-loewe-3b.mp3` | Die Säulen kamen vor vielen hundert Jahren mit dem Schiff nach Venedig. Man erzählt, dass eine dritte dabei ins Wasser gefallen ist. |
+| Mama | `venedig-gondel-turm-1.mp3` | Von oben sieht man die ganze Stadt und das Meer. Mit dem Aufzug dauert es nicht einmal eine Minute. |
+| Thadeo | `venedig-gondel-turm-2a.mp3` | Was haben die Glocken früher gesagt? |
+| Mama | `venedig-gondel-turm-2b.mp3` | Jede hatte ihre eigene Aufgabe. Eine rief morgens zur Arbeit, eine andere sagte: Feierabend! |
 
 ## Florenz
 
@@ -80,6 +260,22 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `florenz-bobo-1.mp3` | Auf dem Dom von Florenz sitzt eine riesige Kuppel aus Ziegelsteinen. Als sie gebaut wurde, wusste erst niemand, wie das gehen soll. |
 | Bobo | `florenz-bobo-2.mp3` | Die Kuppel hat zwei Schalen, eine innen und eine außen. Dazwischen führen 463 Stufen nach oben. Da müsste mich jemand tragen. |
 | Bobo | `florenz-bobo-3.mp3` | Auf einem Markt sitzt ein Wildschwein aus Bronze. Viele reiben ihm die Nase, weil das Glück bringen soll. Darum glänzt sie wie Gold. |
+| Mama | `florenz-kuppel-1.mp3` | In der Kuppel stecken ungefähr vier Millionen Ziegelsteine. Der Baumeister hieß Filippo Brunelleschi. |
+| Thadeo | `florenz-kuppel-2a.mp3` | Was ist das für eine Kugel ganz oben? |
+| Mama | `florenz-kuppel-2b.mp3` | Sie ist vergoldet. Vor langer Zeit schlug ein Blitz ein, und die Kugel fiel herunter. Wo sie gelandet ist, liegt heute eine runde weiße Platte. |
+| Bobo | `florenz-kuppel-3.mp3` | Innen ist die Kuppel bis ganz oben bemalt. Wer alles sehen will, muss den Kopf weit in den Nacken legen. Noch weiter. Plumps! |
+| Mama | `florenz-glockenturm-1.mp3` | Den Glockenturm hat der Maler Giotto geplant. Ein Maler, der Türme baut! |
+| Thadeo | `florenz-glockenturm-2a.mp3` | Ist der Turm angemalt? |
+| Mama | `florenz-glockenturm-2b.mp3` | Nein. Weiß, Grün und Rosa sind echte Steine. Das ist Marmor. |
+| Bobo | `florenz-glockenturm-3.mp3` | Nach oben führen 414 Stufen. Einen Aufzug gibt es nicht. Ich warte gern unten. |
+| Mama | `florenz-palazzo-1.mp3` | Dieser Palast ist über siebenhundert Jahre alt. Und noch heute hat hier die Stadt ihr Rathaus. |
+| Thadeo | `florenz-palazzo-2a.mp3` | Wer ist der große weiße Mann vor der Tür? |
+| Mama | `florenz-palazzo-2b.mp3` | Das ist David. Michelangelo hat ihn aus einem einzigen Marmorblock gehauen. Vor dem Palast steht eine Kopie, der echte wohnt im Museum. |
+| Bobo | `florenz-palazzo-3.mp3` | Im Palast gibt es geheime Gänge hinter den Wänden. Psst. Von mir habt ihr das nicht. |
+| Mama | `florenz-haeuser-1.mp3` | Ganz in der Nähe wurde Leonardo da Vinci geboren. Er malte, erfand Maschinen und schrieb seine Notizen in Spiegelschrift. |
+| Thadeo | `florenz-haeuser-2a.mp3` | Wozu sind die Klappläden an den Fenstern? |
+| Mama | `florenz-haeuser-2b.mp3` | Sie halten die Sonne draußen. Im Sommer wird es hier richtig heiß. |
+| Bobo | `florenz-haeuser-3.mp3` | In Florenz erzählt man, dass hier das cremige Speiseeis erfunden wurde. Dafür gibt es von mir einen dicken Brumm. |
 
 ## Rom
 
@@ -91,6 +287,24 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `rom-bobo-1.mp3` | In Rom wohnen Katzen zwischen den alten Steinen. Sie liegen in der Sonne, und niemand schimpft. So möchte ich auch wohnen. |
 | Bobo | `rom-bobo-2.mp3` | Die alten Römer haben Wasserleitungen gebaut, die aussehen wie lange Brücken. Darin lief das Wasser ganz von allein bergab in die Stadt. |
 | Bobo | `rom-bobo-3.mp3` | Heute sprudelt überall frisches Trinkwasser aus kleinen Brunnen. Die Römer sagen Nasoni dazu, das heißt große Nasen. |
+| Mama | `rom-kolosseum-1.mp3` | Ins Kolosseum passten ungefähr fünfzigtausend Menschen. So viele wie in ein großes Fußballstadion. |
+| Thadeo | `rom-kolosseum-2a.mp3` | Wie kamen so viele Leute da hinein? |
+| Mama | `rom-kolosseum-2b.mp3` | Durch achtzig Eingänge. Über den Bögen standen Zahlen, genau wie heute im Stadion. |
+| Mama | `rom-kolosseum-3.mp3` | Unter dem Boden gab es Gänge und Aufzüge. So kamen Tiere und Bühnenbilder plötzlich nach oben. |
+| Bobo | `rom-kolosseum-4.mp3` | Das Kolosseum ist fast zweitausend Jahre alt. Die vielen Löcher sind entstanden, als man das Metall aus den Steinen geholt hat. |
+| Mama | `rom-petersdom-1.mp3` | Die große Kuppel gehört zum Petersdom. Er ist eine der größten Kirchen der Welt. |
+| Thadeo | `rom-petersdom-2a.mp3` | Ist das da hinten noch Rom? |
+| Mama | `rom-petersdom-2b.mp3` | Nein, dort ist der Vatikan. Das ist das kleinste Land der Welt. |
+| Bobo | `rom-petersdom-3.mp3` | Im Vatikan steht die Schweizergarde Wache. Ihre Uniform hat Streifen in Blau, Rot und Gelb, wie ein Bonbon. |
+| Mama | `rom-bogen-1.mp3` | Das ist ein Triumphbogen. Damit feierten die Römer ihre Kaiser, wenn sie gewonnen hatten. |
+| Thadeo | `rom-bogen-2a.mp3` | Wozu braucht man ein Tor ohne Mauer? |
+| Mama | `rom-bogen-2b.mp3` | Zum Durchmarschieren und zum Staunen. Jeder sollte sehen, wie wichtig der Kaiser war. |
+| Bobo | `rom-bogen-3.mp3` | Die alten Römer sprachen Latein. Ave heißt: Sei gegrüßt! Also, Ave, ihr Lieben! |
+| Mama | `rom-saeulen-1.mp3` | Diese Säulen gehörten zu einem Tempel. Auf dem Forum trafen sich die Römer zum Einkaufen, Reden und Beten. |
+| Thadeo | `rom-saeulen-2a.mp3` | Womit haben die Römer gerechnet? |
+| Mama | `rom-saeulen-2b.mp3` | Mit Buchstaben! Ein I ist eins, ein V ist fünf und ein X ist zehn. |
+| Mama | `rom-saeulen-3.mp3` | Die Römer bauten so gute Straßen, dass man auf manchen heute noch laufen kann. Darum sagt man: Alle Wege führen nach Rom. |
+| Bobo | `rom-saeulen-4.mp3` | Wer eine Münze in den Trevi-Brunnen wirft, kommt nach Rom zurück, sagt man. Das Geld wird eingesammelt und hilft armen Menschen. |
 
 ## Pisa
 
@@ -102,6 +316,19 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `pisa-bobo-1.mp3` | Ich lehne mich gern an. Der Turm von Pisa macht das auch, nur ohne jemanden, der ihn hält. |
 | Bobo | `pisa-bobo-2.mp3` | Fachleute haben vorsichtig Erde unter der höheren Seite herausgeholt. Da hat sich der Turm ein kleines Stück wieder aufgerichtet. |
 | Bobo | `pisa-bobo-3.mp3` | Ganz gerade wollten sie ihn nicht machen. Ein gerader Turm von Pisa? Den würde ja keiner mehr erkennen! |
+| Thadeo | `pisa-turm-1a.mp3` | Ist der Turm auch ein bisschen krumm? |
+| Mama | `pisa-turm-1b.mp3` | Ja! Beim Weiterbauen wollte man ihn wieder gerade machen. Darum hat er einen leichten Knick, fast wie eine Banane. |
+| Mama | `pisa-turm-2.mp3` | Oben im Turm hängen sieben Glocken, für jeden Ton eine. |
+| Mama | `pisa-turm-3.mp3` | Es hat fast zweihundert Jahre gedauert, bis der Turm fertig war. Zwischendurch wurde lange gar nicht gebaut. |
+| Bobo | `pisa-turm-4.mp3` | Hinauf geht es über mehr als zweihundertfünfzig Stufen. Und bei jeder merkt man, dass alles schief ist. Huiii! |
+| Mama | `pisa-dom-1.mp3` | Dieser Platz heißt Platz der Wunder. Dom, Taufkirche und Turm stehen hier mitten auf einer grünen Wiese. |
+| Thadeo | `pisa-dom-2a.mp3` | Gehört der Schiefe Turm zur Kirche? |
+| Mama | `pisa-dom-2b.mp3` | Ja, er ist ihr Glockenturm. |
+| Bobo | `pisa-dom-3.mp3` | In Pisa wurde Galileo Galilei geboren. Man erzählt, er hat im Dom einer Lampe beim Schaukeln zugesehen und entdeckt: Jeder Schwung dauert gleich lang. |
+| Mama | `pisa-taufkirche-1.mp3` | In dem runden Haus wurden die Kinder getauft. Es ist die größte Taufkirche in Italien. |
+| Thadeo | `pisa-taufkirche-2a.mp3` | Warum klingt es da drin so komisch? |
+| Mama | `pisa-taufkirche-2b.mp3` | Weil der runde Raum jeden Ton lange festhält. Singt nur einer, hört es sich an wie ein ganzer Chor. |
+| Bobo | `pisa-taufkirche-3.mp3` | Auch dieses Haus steht ein winziges bisschen schief. In Pisa ist das wohl Mode. |
 
 ## Genua
 
@@ -113,6 +340,19 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `genua-bobo-1.mp3` | In Genua steht ein uralter Leuchtturm. Er heißt Lanterna, und sein Licht leuchtet nachts weit übers Meer. |
 | Bobo | `genua-bobo-2.mp3` | In der Altstadt sind manche Gassen so schmal, dass kaum zwei Menschen nebeneinander passen. Ein Mensch und ein Teddy passen immer. |
 | Bobo | `genua-bobo-3.mp3` | Aus Genua kommt das grüne Pesto mit Basilikum. Ich darf leider nicht kosten. Flecken gehen aus meinem Fell so schwer raus. |
+| Mama | `genua-schiff-1.mp3` | Dieses Schiff heißt Neptun. Es wurde für einen Piratenfilm gebaut. |
+| Thadeo | `genua-schiff-2a.mp3` | Wozu sind die vielen Klappen an der Seite? |
+| Mama | `genua-schiff-2b.mp3` | Dahinter standen auf echten Schiffen die Kanonen. Sonst blieben die Klappen zu, damit kein Wasser hineinkam. |
+| Bobo | `genua-schiff-3.mp3` | Ganz vorne am Schiff sitzt der Meereskönig Neptun. Er bekommt immer als Erster nasse Füße. |
+| Mama | `genua-leuchtturm-1.mp3` | Der Leuchtturm von Genua heißt Lanterna. Er ist fast fünfhundert Jahre alt und siebenundsiebzig Meter hoch. |
+| Thadeo | `genua-leuchtturm-2a.mp3` | Womit hat er früher geleuchtet? |
+| Mama | `genua-leuchtturm-2b.mp3` | Mit Feuer. Oben brannte trockenes Holz, später nahm man Öl. Heute ist es elektrisches Licht. |
+| Bobo | `genua-leuchtturm-3.mp3` | Auf dem Turm ist ein rotes Kreuz auf weißem Grund. Das ist das Wappen von Genua. Mein Zeichen ist der Knopf im Ohr. |
+| Mama | `genua-haeuser-1.mp3` | Genua klettert einen Berg hinauf. Darum gibt es hier Aufzüge und Zahnradbahnen, mit denen man fährt wie mit dem Bus. |
+| Mama | `genua-haeuser-2.mp3` | Aus Genua kam Christoph Kolumbus. Er wollte mit dem Schiff nach Indien und landete in Amerika. |
+| Thadeo | `genua-haeuser-3a.mp3` | Warum sind die Häuser so bunt? |
+| Mama | `genua-haeuser-3b.mp3` | Man erzählt, dass die Fischer so ihr eigenes Haus schon vom Boot aus erkannt haben. |
+| Bobo | `genua-haeuser-4.mp3` | Im Hafen gibt es ein riesiges Aquarium mit Haien und Delfinen. Ich winke denen lieber durch die Scheibe. |
 
 ## Paris
 
@@ -124,6 +364,20 @@ Thadeo: 338 Zeichen, Mama: 1730 Zeichen, Bobo: 3969 Zeichen.
 | Bobo | `paris-bobo-1.mp3` | Vor dem Louvre steht eine Pyramide aus Glas. In dem großen Haus dahinter wohnten früher Könige. Heute wohnen dort Bilder. |
 | Bobo | `paris-bobo-2.mp3` | Abends funkelt der Eiffelturm zu jeder vollen Stunde ein paar Minuten lang. Dann blinken zwanzigtausend kleine Lichter. |
 | Bobo | `paris-bobo-3.mp3` | Zum Frühstück gibt es Croissants. Die sehen aus wie ein kleiner Mond. Ein Mond, der überall Krümel macht. |
+| Thadeo | `paris-eiffelturm-1a.mp3` | Warum rostet der Turm nicht? |
+| Mama | `paris-eiffelturm-1b.mp3` | Weil er immer wieder neu gestrichen wird. Jedes Mal braucht man ungefähr sechzig Tonnen Farbe. |
+| Mama | `paris-eiffelturm-2.mp3` | Der Eiffelturm ist 330 Meter hoch. Er sollte nur zwanzig Jahre stehen bleiben. Dann brauchte man ihn als Antenne. Zum Glück! |
+| Bobo | `paris-eiffelturm-3.mp3` | Zweieinhalb Millionen Nieten halten den Turm zusammen. Mich hält nur ein bisschen Faden zusammen. |
+| Mama | `paris-daecher-1.mp3` | Viele Häuser in Paris sehen ähnlich aus, weil sie fast zur gleichen Zeit gebaut wurden. Der Stein ist hell, und die Dächer sind grau. |
+| Thadeo | `paris-daecher-2a.mp3` | Wer wohnt da oben unter dem Dach? |
+| Mama | `paris-daecher-2b.mp3` | Früher waren dort winzige Kammern für die Dienstmädchen. Heute hat man von dort die schönste Aussicht. |
+| Bobo | `paris-daecher-3.mp3` | Unter den Häusern fährt die Métro. Sie hat über dreihundert Stationen. Da kann ein Bär leicht einmal falsch aussteigen. |
+| Thadeo | `paris-cafe-1a.mp3` | Was heißt Baguette auf Deutsch? |
+| Mama | `paris-cafe-1b.mp3` | Baguette heißt Stab. Und genauso sieht das Brot auch aus. |
+| Mama | `paris-cafe-2.mp3` | Mitten durch Paris fließt die Seine. Auf ihr fahren lange Ausflugsschiffe. Von denen sieht man fast alles, was berühmt ist. |
+| Bobo | `paris-cafe-3.mp3` | In Paris steht eine kleine Freiheitsstatue. Ihre große Schwester steht in New York. Die war ein Geschenk aus Frankreich. |
+| Mama | `paris-laterne-1.mp3` | Paris nennt man auch die Stadt des Lichts. Hier gab es früher als anderswo Laternen in den Straßen. |
+| Bobo | `paris-laterne-2.mp3` | Früher ging abends ein Laternenanzünder von Lampe zu Lampe. Bei mir geht das Licht aus, wenn ich die Augen zumache. |
 
 # Bilderbuch auf den Seiten der Reiseziele
 
