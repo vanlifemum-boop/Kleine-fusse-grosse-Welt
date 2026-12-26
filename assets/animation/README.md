@@ -39,4 +39,4 @@ Arbeitsmaterial für die Reisegeschichten und spätere Blender-Filme. Alle Bilde
 - Für jede Reise die tatsächliche damalige Altersstufe und Kleidung aus ihren eigenen Fotos ableiten. Stadtbezogene zusätzliche Figurenvarianten werden ergänzt, sobald die konkreten Reisegeschichten und geeigneten Referenzen vorliegen.
 - Noch nicht im Repository befindliche private Originalfotos wurden nicht hochgeladen.
 
-Stand: 26. Dezember 2026. Nur neue Assets, keine Änderungen an bestehenden Website-Dateien oder Buchgeschichten. Die angekündigten ca. 80 Geschichten werden nach Eingang fortlaufend anhand der Originale zugeordnet.
+Stand: 26. Dezember 2026. Nur neue Assets, keine Änderungen an bestehenden Website-Dateien oder Buchgeschichten. Die 80 Manuskript-Rohfassungen wurden im Zweig `claude/kleine-welt` gefunden (zehn Reihen à acht Bände). [Gemeinsamer Manuskript- und Asset-Index](manuskript-index.md): genaue Zuordnungen, vorhandene Stadtmotive und fehlende Originalreferenzen.
