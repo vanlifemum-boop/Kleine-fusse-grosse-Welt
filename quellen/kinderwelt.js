@@ -135,7 +135,7 @@ async function start(el){
     himmel.forEach(m=>{const d=m.userData,a=d.a+T*d.v;setz(m,nahe(a*R),d.z,d.h-hoch(d.z))});
     {const u=(T*.055)%1,x=-19+38*u;flug.visible=u<.98;flug.position.set(x,5.9+Math.sin(u*PI)*1.1-x*x*.004,-7.5);flug.rotation.set(Math.sin(T*.8)*.08,0,-x*.02+.03)}
     if(BO&&BO.blitz&&!ruhig)BO.blitz(T);
-    VG.takt(ruhig?0:dt,T,D[i0].id,!!lauf,quer?Math.min(3.3,W/H*2.4):Math.max(1.25,W/H*3),p>.94);
+    VG.takt(ruhig?0:dt,T,D[i0].id,!!lauf,quer?Math.min(3.3,W/H*2.4):Math.max(1.25,W/H*3),p>.94,phi*R);
     const an=glatt(.56,.95,p),q=1-(1-an)**2,sch=quer?0:1,y1=quer?2.05:2.2,d1=quer?9.9:10.4,d0=quer?88:128;kam.position.set(Math.sin((1-q)*.7)*24,y1+(1-q)*17,d1+(d0-d1)*(1-q)**1.6);v3.set(0,(quer?1.58:1.9)-(1-q)*(R*.82),0);kam.lookAt(v3);kam.rotation.z+=(1-q)*.12;for(const f of FI||[])f.k?.schau(kam,dt);for(const f of alt)f.k?.schau(kam,dt);sz.fog.near=13+(1-q)*200;sz.fog.far=46+(1-q)*400;r.render(sz,kam);
     if(sprecher){const[x,y]=schirm(sprecher.o.position.x,sprecher.h+.12,sprecher.o.position.z),b=bl.offsetWidth,l=Math.min(W-b-12,Math.max(12,x-b/2)),ob=sprecher===BO&&FI.length>1?Math.min(...FI.map(f=>schirm(f.o.position.x,f.h+.08,f.o.position.z)[1])):y,o=Math.max(12,ob-bl.offsetHeight-16);bl.style.setProperty('--lang',Math.max(0,y-o-bl.offsetHeight-6)+'px');bl.style.transform=`translate(${l}px,${o}px)`;bl.style.setProperty('--zeiger',Math.min(b-34,Math.max(18,x-l-10))+'px')}
   }

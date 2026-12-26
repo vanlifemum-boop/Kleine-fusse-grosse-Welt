@@ -6,6 +6,7 @@ W=os.path.dirname(os.path.abspath(__file__)); os.chdir(os.path.dirname(W)); sys.
 from daten import *
 from embleme import EMBLEM,STEMPEL
 LEBT={x[:-4] for x in os.listdir('assets/lebendig')} # Fotos mit Videoschleife, siehe werkzeug/lebendig.py
+from fotos import fotos; fotos()
 e=html.escape; Z={z['id']:z for z in ZIELE}; B={b['id']:b for b in BUECHER}
 NAV=[('reiseplaner.html','Reiseplaner'),('ziele.html','Reiseziele'),('buecherregal.html','Geschichten'),('weltkarte.html','Weltkarte'),('ausmalbilder.html','Ausmalen')]
 MEHR=[('thadeos-welt.html','Thadeos Welt'),('reisen.html','Traumreisen'),('reisearten.html','Unterwegs mit …'),('ratgeber.html','Ratgeber'),('videos.html','Videos'),('shop.html','Shop'),('ueber-uns.html','Über uns')]

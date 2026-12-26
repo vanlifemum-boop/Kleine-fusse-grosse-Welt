@@ -146,7 +146,7 @@ if not BOBO:
     # ---------- Haende: eigenes feines Netz mit Fingern, am Handgelenk angesetzt
     a_,b_=np.array(M['arm'][3][:3],float),np.array(M['arm'][5][:3],float);LH=(M['sohle']-M['oben'])*(.108 if KIND else .1);RI={}
     for sp in(1,-1):
-        w0=np.array([sp*(HW[0]-M['cx']),HW[2]-M['cy'],M['sohle']-HW[1]]);d=np.array([sp*(b_[0]-a_[0]),0,-(b_[1]-a_[1])]);d=d/np.linalg.norm(d)*.75+np.array([0,.06,-1])*.35;d/=np.linalg.norm(d);f_=np.array([0,1.,0]);f_-=d*(f_@d);f_/=np.linalg.norm(f_);i_=np.cross(d,f_);i_*=np.sign(-sp*i_[0]);RI[sp]=(w0,np.stack([d,f_,i_]))
+        w0=np.array([sp*(HW[0]-M['cx']),HW[2]-M['cy'],M['sohle']-HW[1]]);d=np.array([sp*(b_[0]-a_[0]),0,-(b_[1]-a_[1])]);d=d/np.linalg.norm(d)*.75+np.array([0,.06,-1])*.35;d/=np.linalg.norm(d);f_=np.array([0,1.,0]);f_-=d*(f_@d);f_/=np.linalg.norm(f_);i_=np.cross(d,f_);i_*=np.sign(-w0[0]*i_[0]);RI[sp]=(w0,np.stack([d,f_,i_]))
         ar_=np.array([sp*(b_[0]-a_[0]),b_[2]-a_[2],-(b_[1]-a_[1])]);ar_/=np.linalg.norm(ar_);hv,ht,HTEILE=hand(LH,RI[sp][1]@ar_,HW[3],HW[4],AN,KIND);wv_=w0+hv@RI[sp][1];hn=netz('Hand',wv_,ht if np.linalg.det(RI[sp][1])>0 else ht[:,::-1]);bpy.context.view_layer.objects.active=hn;hn.select_set(True);o.select_set(False)
         bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');bpy.ops.mesh.normals_make_consistent(inside=False);bpy.ops.object.mode_set(mode='OBJECT')
         q=hn.modifiers.new('g','SMOOTH');q.factor=.5;q.iterations=2;bpy.ops.object.modifier_apply(modifier='g');q=hn.modifiers.new('d','DECIMATE');q.ratio=min(1,3000/len(hn.data.polygons));bpy.ops.object.modifier_apply(modifier='d')
@@ -277,7 +277,7 @@ if IH.any():
         w0,BA=RI[sp];q=np.flatnonzero(HF&(np.sign(PP[:,0])==np.sign(w0[0])));C[q]=tuschen((PP[q]-w0)@BA.T,NN[q]@BA.T,HTEILE,LH,HAUT_,.45 if AUTO else .36)
         # Unterarm: Hautton laeuft in die Hand ueber; beim Aermel reicht der Bund bis ans Ende
         ar_=np.array([sp*(M['arm'][5][0]-M['arm'][3][0]),M['arm'][5][2]-M['arm'][3][2],-(M['arm'][5][1]-M['arm'][3][1])],float);ar_*=np.sign(ar_[0]*w0[0])if ar_[0]*w0[0]<0 and 0 else 1;ar_/=np.linalg.norm(ar_);r_=PP-w0;t_=r_@ar_;ab_=np.linalg.norm(r_-t_[:,None]*ar_,axis=1);AT_=~HF&(ab_<max(HW[3],HW[4])*1.7)&(np.sign(PP[:,0])==np.sign(w0[0]))&(t_<LH*.4)
-        if AN: k=np.flatnonzero(AT_&(t_>-1.5*LH));g_=glatt(-1.5*LH,-.45*LH,t_[k])[:,None];fh_=np.abs(C[k]/np.maximum(C[k].sum(1,keepdims=True),1)-HAUT_/HAUT_.sum()).sum(1);g_=g_*np.maximum(1-glatt(.10,.20,fh_),glatt(-.45*LH,-.2*LH,t_[k]))[:,None];C[k]=C[k]*(1-g_)+HAUT_*g_
+        if AN: k=np.flatnonzero(AT_&(t_>-1.5*LH));g_=glatt(-1.5*LH,-.45*LH,t_[k])[:,None];fh_=np.abs(C[k]/np.maximum(C[k].sum(1,keepdims=True),1)-HAUT_/HAUT_.sum()).sum(1);dk_=C[k].max(1)<HAUT_.max()*.55;bn_=np.round((t_[k]+2*LH)/(.05*LH)).astype(int);nz_=np.bincount(bn_,~dk_*1.);sk_=np.bincount(bn_,(~dk_&(fh_<.27))*1.);du_=dk_&(t_[k]>-.75*LH)&(sk_[:26].sum()>.6*nz_[:26].sum());g_=np.maximum(g_,du_[:,None]*1.)*np.maximum(np.maximum(1-glatt(.10,.20,fh_),du_*1.),glatt(-.45*LH,-.2*LH,t_[k]))[:,None];C[k]=C[k]*(1-g_)+HAUT_*g_
         else:
             nm=lambda c:c/np.maximum(c.sum(-1,keepdims=True),1);k=np.flatnonzero(AT_&(t_>-.62*LH));hs=(np.abs(nm(C[k])-nm(HAUT_)).sum(1)<.13)&(C[k].sum(1)>HAUT_.sum()*.42);b_c=k[~hs];gr_=float(t_[k].max()) if len(k) else 0;ob_=gr_
             while len(k) and gr_>-.6*LH: # vom Ende her, solange dort ringsum Haut zu sehen ist
@@ -409,14 +409,15 @@ DICK=.6 if N=='sylt-thadeo' else 0. # dicke Winterjacke: Arme etwas weiter ausse
 def gehen(t):
     a=30 if kind else 26;P={}
     for k,ph,vz in(('R',0,1),('L',math.pi,-1)):
-        q=t+ph;sw=s(q);P['Bein'+k]=(-a*sw-4,0,0);P['Unterschenkel'+k]=(8+46*max(0,c(q))**1.5,0,0);P['Fuss'+k]=(-6+10*s(q+2.4),0,0);P['Arm'+k]=(24*sw+3,-vz*arm*.58*(1-DICK),0);P['Unterarm'+k]=(-36-22*max(0,-sw),-vz*7*(1-1.6*DICK),0);P['Hand'+k]=(-6+6*s(q-.7),-vz*7,0)
+        q=t+ph;sw=s(q);P['Bein'+k]=(-a*sw-4,0,0);P['Unterschenkel'+k]=(8+46*max(0,c(q))**1.5,0,0);P['Fuss'+k]=(-6+10*s(q+2.4),0,0);P['Arm'+k]=(24*sw+3,-vz*arm*.58*(1-DICK),0);P['Unterarm'+k]=(-36-22*max(0,-sw),-vz*4*(1-1.6*DICK),0);P['Hand'+k]=(-4+6*s(q-.7),vz*3,0)
     P['Huefte']=(3,2.5*s(t),5*s(t));P['Bauch']=(1,-2*s(t),-4*s(t));P['Brust']=(1,-1.5*s(t),-6*s(t));P['Kopf']=(-3+1.5*c(2*t),0,5*s(t));P['ort']=(0,0,h1*(.012*c(2*t+.4)-.016));return P
 def ruhe(t,ar_=1):
     P={'Huefte':(0,1.2*s(t),1.5*s(t)),'Bauch':(.8*s(2*t),-1*s(t),0),'Brust':(-1.2*s(2*t),0,1.5*s(t+.5)),'Kopf':(1.5*s(2*t+.6),2.5*s(t),9*s(t+.3)),'ort':(0,0,-h1*.002*(1+s(2*t)))}
-    for k,vz in(('R',1),('L',-1)): P['Arm'+k]=((5 if k=='R' else 1)+3*s(t+(0 if k=='R' else 2)),-vz*(arm*(.46 if k=='R' else .52)*(1-DICK)+1.6*s(2*t)),0);P['Unterarm'+k]=((-30 if k=='R' else -23)+5*s(t+(.6 if k=='R' else 2.8)),-vz*9*(1-1.6*DICK),0);P['Hand'+k]=(-7+5*s(2*t+(0 if k=='R' else 1.4)),-vz*11,0);P['Bein'+k]=(0,-1.2*s(t),0)
+    for k,vz in(('R',1),('L',-1)): P['Arm'+k]=((5 if k=='R' else 1)+3*s(t+(0 if k=='R' else 2)),-vz*(arm*(.46 if k=='R' else .52)*(1-DICK)+1.6*s(2*t)),0);P['Unterarm'+k]=((-30 if k=='R' else -23)+5*s(t+(.6 if k=='R' else 2.8)),-vz*5*(1-1.6*DICK),0);P['Hand'+k]=(-5+4*s(2*t+(0 if k=='R' else 1.4)),vz*4,0);P['Bein'+k]=(0,-1.2*s(t),0)
     return P
+DREH=float(os.environ.get('DREH','-85')) # Winken: Handflaeche nach vorn
 def winken(t):
-    P=ruhe(t);P['ArmR']=(-14,(66 if BOBO else 112)+4*s(3*t),0);P['UnterarmR']=(0,34+(16 if BOBO else 24)*s(3*t),0);P['HandR']=(0,14*s(3*t-.6),0);P['Kopf']=(-3+2*s(2*t),-6+2*s(t),0);P['Brust']=(0,-3,0);return P
+    P=ruhe(t);P['ArmR']=(-14,(66 if BOBO else 112)+4*s(3*t),0);P['UnterarmR']=(0,34+(16 if BOBO else 24)*s(3*t),0 if BOBO else DREH*.5);P['HandR']=(0,14*s(3*t-.6),0 if BOBO else DREH*.5);P['Kopf']=(-3+2*s(2*t),-6+2*s(t),0);P['Brust']=(0,-3,0);return P
 def erzaehlen(t):
     P=ruhe(t);w=.5+.5*s(t);P['ArmR']=(-20-9*s(2*t),-arm*.55+13*w,0);P['UnterarmR']=(-88-15*s(2*t+.5),10,-14*s(t));P['HandR']=(-10+14*s(2*t+1),-12+16*s(2*t),0);P['ArmL']=(-14+8*s(2*t+1.4),arm*.6-10*(1-w),0);P['UnterarmL']=(-80+17*s(2*t+2),-10,12*s(t));P['HandL']=(-8+13*s(2*t+2.6),10,0);P['Kopf']=(3*s(2*t+.4),5*s(t),8*s(t+1));P['Brust']=(0,0,5*s(t));return P
 def huepfen(t):
