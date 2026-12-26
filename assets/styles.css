@@ -99,3 +99,4 @@ input[type=range]{appearance:none;width:240px;height:36px;background:none;margin
 @media(max-width:860px){.globus-tafel{max-height:none;margin:-1.4rem 1rem 2rem;padding:1.4rem 1.3rem 1rem}}
 @media(max-width:480px){.halt .knoepfe{gap:.5rem}.halt .btn{padding:.85em 1.05em;font-size:.98rem}.leser-leiste{gap:0}.leser-leiste button,.leser-leiste summary{padding:.7em .5em}}
 .buch-kopf{overflow:hidden}
+main{overflow-x:clip}
