@@ -32,3 +32,16 @@ def flug():
 def welt():
     return K(50,50,38)+P('M12 50h76M50 12v76M50 12q-34 38 0 76M50 12q34 38 0 76M19 30q31 12 62 0M19 70q31-12 62 0')
 EMBLEM={k:f'<svg viewBox="0 0 100 100" aria-hidden="true">{f()}</svg>' for k,f in dict(rote=rote,blaue=blaue,piraten=piraten,aquarium=aquarium,museum=museum,pisa=pisa,camper=camper,flug=flug,welt=welt).items()}
+
+# Stempelbilder fuer den Reisepass, ein Zeichen je Ort
+STEMPEL=dict(
+genua=P('M42 80l3-44h10l3 44zM40 36h20M44 36V24h12v12M42 24l8-8 8 8M28 80h44M46 52h8M45 66h10M60 28l16-5M60 32l16 4M40 28l-16-5M40 32l-16 4'),
+pisa='<g transform="rotate(6 50 80)">'+P('M38 80V30h24v50M34 80h32M36 70h28M36 60h28M36 50h28M36 40h28M36 30h28M42 30v-9h16v9M46 80v-5q4-6 8 0v5')+'</g>',
+paris=P('M50 14v10M47 24h6l2 20q3 20 17 36H60q-10-16-20 0H28q14-16 17-36zM42 46h16M37 60h26'),
+rom=P('M18 78V46q0-10 32-14 32 4 32 14v32zM18 60h64M18 46q32 8 64 0')+''.join(P(f'M{x} 78v-8q4-6 8 0v8M{x} 58v-4q4-5 8 0v4') for x in(26,38,50,62)),
+venedig=P('M14 56q8 14 36 14t34-22q2-6 4-8M14 56l-2-12M14 56h62M58 56l6-32M64 24q6 4 10 0M40 56l2-10h12l2 10')+wellen(80,14,86,5),
+florenz=P('M28 58q2-28 22-32 20 4 22 32zM50 26v-6M46 20h8M46 20v-6h8v6M24 58h52v20H24zM36 57q2-20 14-30M64 57q-2-20-14-30M32 78V66q4-5 8 0v12M46 78V66q4-5 8 0v12M60 78V66q4-5 8 0v12'),
+hamburg=K(50,22,6)+P('M50 28v52M34 40h32M20 56q4 24 30 24t30-24M20 56l-4 10M20 56l9 6M80 56l4 10M80 56l-9 6'),
+danzig=P('M50 14q-24 30-24 44a24 24 0 0 0 48 0q0-14-24-44zM50 52v14M50 56l-8-6M50 56l8-6M50 62l-8 4M50 62l8 4')+K(50,49,3),
+sylt=P('M30 44l4-12h32l4 12zM50 32v-8M34 44v32M66 44v32M34 58h32M38 58v18h24V58M22 80h56M42 32v12M50 32v12M58 32v12'),
+salzburg=P('M10 78q22-6 28-26h26q8 18 26 26zM38 52V36h8v-8h10v8h8v16M38 36v-4M42 36v-4M46 28v-4M51 28v-4M56 28v-4M60 36v-4M64 36v-4M46 52v-8q4-5 8 0v8'))

@@ -111,10 +111,23 @@ dict(id='salzburg',name='Salzburg',land='Österreich',lon=13.04,lat=47.80,bild='
 # ungefaehre reine Fahrzeit in Stunden
 WEGE=[('genua','pisa',2),('pisa','florenz',1.25),('florenz','rom',3.25),('pisa','rom',4),('florenz','venedig',3),('genua','venedig',4),('venedig','salzburg',4.5),('hamburg','sylt',3.5)]
 BUECHER=[
-dict(id='rote',datei='buch-genua-rote-route.html',md='Buch-3-Rote-Route-Genua.md',titel='Die Rote Route',unter='Mit dem roten Bus durch das alte Genua',ort='genua',bild='genua',farbe='#8d2030',m='fahrzeuge geschichte',nr=3),
-dict(id='blaue',datei='buch-genua-blaue-route.html',md='Buch-4-Blaue-Route-Genua.md',titel='Die Blaue Route',unter='Am Meer entlang durch Genua',ort='genua',bild='boccadasse',farbe='#1b5379',m='meer fahrzeuge',nr=4),
-dict(id='piraten',datei='buch-genua-piratenschiff.html',md='Buch-5-Piratenschiff-Hafen-Genua.md',titel='Das Piratenschiff im Hafen',unter='Ein Schiff mit einem Geheimnis',ort='genua',bild='hafen',farbe='#14263a',m='schiffe geschichte',nr=5),
-dict(id='aquarium',datei='buch-genua-aquarium.html',md='Buch-6-Aquarium-Genua.md',titel='Das Aquarium von Genua',unter='Haie, Seekühe und eine gläserne Kugel',ort='genua',bild='aquarium',farbe='#1d5f66',m='tiere meer',nr=6),
-dict(id='museum',datei='buch-genua-auswanderermuseum.html',md='Buch-7-Auswanderermuseum-Genua.md',titel='Das Auswanderermuseum',unter='Warum Menschen über das Meer gingen',ort='genua',bild='ueberfahrt',farbe='#5d3d2c',m='schiffe geschichte museum',nr=7),
-dict(id='pisa',datei='buch-pisa.html',md='Buch-8-Pisa-Schiefer-Turm.md',titel='Der schiefe Turm von Pisa',unter='Ein Baufehler wird weltberühmt',ort='pisa',bild='pisa',farbe='#2f4a36',m='geschichte',nr=8),
+dict(id='rote',datei='buch-genua-rote-route.html',md='Buch-3-Rote-Route-Genua.md',titel='Die Rote Route',unter='Mit dem roten Bus durch das alte Genua',ort='genua',bild='genua',farbe='#c42c41',m='fahrzeuge geschichte',nr=3),
+dict(id='blaue',datei='buch-genua-blaue-route.html',md='Buch-4-Blaue-Route-Genua.md',titel='Die Blaue Route',unter='Am Meer entlang durch Genua',ort='genua',bild='boccadasse',farbe='#2079b3',m='meer fahrzeuge',nr=4),
+dict(id='piraten',datei='buch-genua-piratenschiff.html',md='Buch-5-Piratenschiff-Hafen-Genua.md',titel='Das Piratenschiff im Hafen',unter='Ein Schiff mit einem Geheimnis',ort='genua',bild='hafen',farbe='#27507d',m='schiffe geschichte',nr=5),
+dict(id='aquarium',datei='buch-genua-aquarium.html',md='Buch-6-Aquarium-Genua.md',titel='Das Aquarium von Genua',unter='Haie, Seekühe und eine gläserne Kugel',ort='genua',bild='aquarium',farbe='#17857f',m='tiere meer',nr=6),
+dict(id='museum',datei='buch-genua-auswanderermuseum.html',md='Buch-7-Auswanderermuseum-Genua.md',titel='Das Auswanderermuseum',unter='Warum Menschen über das Meer gingen',ort='genua',bild='ueberfahrt',farbe='#a2602f',m='schiffe geschichte museum',nr=7),
+dict(id='pisa',datei='buch-pisa.html',md='Buch-8-Pisa-Schiefer-Turm.md',titel='Der schiefe Turm von Pisa',unter='Ein Baufehler wird weltberühmt',ort='pisa',bild='pisa',farbe='#3d7f4e',m='geschichte',nr=8),
 ]
+
+# Kinderfragen: Frage, Antwort. Stehen auf der Startseite und auf jeder Zielseite.
+FRAGEN=dict(
+genua=('Wo haben die Seeleute geschlafen?','In Hängematten. Wenn das Schiff schaukelte, schaukelte das Bett einfach mit.'),
+pisa=('Warum ist der Turm schief?','Der Boden unter ihm ist auf einer Seite weicher. Dort ist der schwere Turm schon beim Bauen eingesunken.'),
+paris=('Kann der Eiffelturm wachsen?','Ja, ein paar Zentimeter. Eisen dehnt sich aus, wenn es warm wird. Im Winter schrumpft er wieder.'),
+rom=('Hatte das Kolosseum ein Dach?','Keins aus Stein, aber riesige Sonnensegel aus Stoff. Seeleute haben sie aufgezogen.'),
+venedig=('Warum versinken die Häuser nicht?','Sie stehen auf vielen tausend Holzpfählen, die tief im festen Schlamm stecken.'),
+florenz=('Wer wohnt auf der alten Brücke?','Auf dem Ponte Vecchio stehen kleine Läden. Früher waren dort Metzger, heute glitzert Goldschmuck.'),
+hamburg=('Kann man unter einem Fluss spazieren?','Ja! Durch den Alten Elbtunnel geht ihr zu Fuß unter der Elbe hindurch.'),
+danzig=('Was ist Bernstein?','Kein Stein, sondern uraltes Baumharz. Manchmal steckt sogar eine kleine Mücke darin.'),
+sylt=('Wohin geht das Meer bei Ebbe?','Der Mond zieht am Wasser. Darum läuft es weg und kommt ein paar Stunden später wieder zurück.'),
+salzburg=('Warum heißt Salzburg Salzburg?','Früher fuhren hier Schiffe voller Salz auf der Salzach. Salz war damals sehr kostbar.'))

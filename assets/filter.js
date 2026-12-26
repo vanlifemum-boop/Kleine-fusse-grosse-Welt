@@ -38,56 +38,56 @@
   var DATA = [
     {
       titel: "Herbstzauber in der Toskana",
-      bild: "toskana",
+      bild: "bilder/karte-toskana.webp",
       kurz: "Mit dem Camper durch goldene Weinberge — Thadeo zählt Zypressen und Traktoren.",
       illu: "Comic: Thadeo winkt aus dem Camper vor Toskana-Hügeln",
       jahreszeit: "Herbst", fahrzeug: "Camper", region: "Europa"
     },
     {
       titel: "Weihnachtsmarkt Nürnberg",
-      bild: "nuernberg",
+      bild: "bilder/karte-nuernberg.webp",
       kurz: "Mit dem Zug zu Lebkuchenduft und Lichterglanz — die erste Traumreise im Schnee.",
       illu: "Comic: Mama & Thadeo am Glühwein-Stand mit Lichtern",
       jahreszeit: "Winter", fahrzeug: "Zug", region: "Deutschland"
     },
     {
       titel: "Frühling an der Nordsee",
-      bild: "sylt",
+      bild: "reisefotos/sylt-mit-dir.jpg",
       kurz: "Mit dem Auto zu Wattwürmern, Wind und den ersten nackten Kinderfüßen im Sand.",
       illu: "Comic: Thadeo mit Eimer und Schaufel im Watt",
       jahreszeit: "Frühling", fahrzeug: "Auto", region: "Deutschland"
     },
     {
       titel: "Sommerinsel Kreta",
-      bild: "kreta",
+      bild: "bilder/karte-kreta.webp",
       kurz: "Mit dem Flugzeug ans türkise Meer — Thadeos erster Flug und ganz viele Ziegen.",
       illu: "Comic: Flugzeugfenster, darunter blaues Meer und Insel",
       jahreszeit: "Sommer", fahrzeug: "Flugzeug", region: "Europa"
     },
     {
       titel: "Winterwald im Allgäu",
-      bild: "allgaeu",
+      bild: "bilder/karte-allgaeu.webp",
       kurz: "Mit dem Auto zur verschneiten Berghütte — Schlittenfahren und heiße Milch.",
       illu: "Comic: Thadeo auf dem Schlitten, Mama zieht bergauf",
       jahreszeit: "Winter", fahrzeug: "Auto", region: "Deutschland"
     },
     {
       titel: "Sommer-Fernreise nach Bali",
-      bild: "bali",
+      bild: "bilder/karte-bali.webp",
       kurz: "Eine große Traumreise mit dem Flugzeug — Reisfelder, Affen und warmer Regen.",
       illu: "Comic: Thadeo zwischen grünen Reisterrassen, Palmen",
       jahreszeit: "Sommer", fahrzeug: "Flugzeug", region: "Fernreise"
     },
     {
       titel: "Frühlingsfahrt nach Amsterdam",
-      bild: "amsterdam",
+      bild: "bilder/karte-amsterdam.webp",
       kurz: "Mit dem Zug zu Grachten und Tulpen — Thadeo entdeckt Boote und Fahrräder.",
       illu: "Comic: Grachtenhäuser, Tulpen, Thadeo im Tragetuch",
       jahreszeit: "Frühling", fahrzeug: "Zug", region: "Europa"
     },
     {
       titel: "Herbstcamping im Schwarzwald",
-      bild: "camping",
+      bild: "reisefotos/herbstreise-see-kuerbisbank.jpg",
       kurz: "Mit dem Camper durch bunte Wälder — Kastanien sammeln und Lagerfeuer-Geschichten.",
       illu: "Comic: Camper am Waldrand, Thadeo mit Kastanien",
       jahreszeit: "Herbst", fahrzeug: "Camper", region: "Deutschland",
@@ -95,7 +95,7 @@
     },
     {
       titel: "Der schiefe Turm von Pisa",
-      bild: "pisa",
+      bild: "reisefotos/pisa-mit-dir.jpg",
       kurz: "Mit dem Auto in die Toskana: Thadeo & Bobo besuchen den schiefen Turm und die Piazza dei Miracoli.",
       illu: "Comic: Thadeo hält scheinbar den schiefen Turm von Pisa",
       jahreszeit: "Sommer", fahrzeug: "Auto", region: "Europa",
@@ -211,7 +211,7 @@
     var ph = document.createElement("figure");
     ph.className = "szene";
     var img = document.createElement("img");
-    img.src = "assets/bilder/" + reise.bild + ".webp";
+    img.src = "assets/" + reise.bild;
     img.alt = reise.illu.replace(/^Comic: /, "");
     img.loading = "lazy";
     ph.appendChild(img);
