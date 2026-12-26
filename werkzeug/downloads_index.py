@@ -15,7 +15,11 @@ def build_download_index(D, OUT):
      ("Reise-Rätsel und Bingo",[("reise-bingo","Reise-Bingo","Vier Karten für unterwegs."),("raetselheft-autofahrt","Rätselheft für die Autofahrt","Mit Lösungsblatt.")]),
      ("Postkarten",[(f"postkarten-{k}",v,"Vier Karten, Originalgröße 148 × 105 mm.") for k,v in cities.items()]),
      ("Sticker",[(f"sticker-{k}",v,"Zwölf Motive zum Ausschneiden.") for k,v in cities.items()]),
-     ("Sammelkarten",[("sammelkarten-staedte","Sammelkarten zu elf Städten","Vorder- und Rückseiten zum Ausschneiden.")])
+     ("Sammelkarten",[("sammelkarten-staedte","Sammelkarten zu elf Städten","Vorder- und Rückseiten zum Ausschneiden.")]),
+     ("Weitere Reisespiele",[("reise-memo","Reise-Memo","18 Seiten · Motive und Spielregeln."),("reise-domino","Reise-Domino","7 Seiten · Spielen und entdecken."),("reisequartett","Reisequartett","8 Seiten · Stadt- und Sehenswürdigkeitenkarten."),("bilderraetsel","Bilderrätsel","7 Seiten · Mit Lösungen.")]),
+     ("Reisehefte für sechs Länder",[("reisehefte-laender-uebersicht","Übersicht: sechs Länder","Alle Länderhefte im Überblick."),("reiseheft-deutschland","Deutschland","15 Seiten · Lesen, malen und spielen."),("reiseheft-daenemark","Dänemark","13 Seiten · Lesen, malen und spielen."),("reiseheft-frankreich","Frankreich","13 Seiten · Lesen, malen und spielen."),("reiseheft-italien","Italien","18 Seiten · Lesen, malen und spielen."),("reiseheft-oesterreich","Österreich","13 Seiten · Lesen, malen und spielen."),("reiseheft-polen","Polen","18 Seiten · Lesen, malen und spielen.")]),
+     ("Malvorlagen zum Urlaub",[("malvorlagen-berge","Berge","Zwei Ausmalbilder."),("malvorlagen-meer","Meer","Zwei Ausmalbilder."),("malvorlagen-strandurlaub","Strandurlaub","Zwei Ausmalbilder."),("malvorlagen-urlaub","Urlaub","Zwei Ausmalbilder.")]),
+     ("Musik und Entdecken",[("mozart-salzburg","Mozart in Salzburg","9 Seiten · Geschichte, Musik, Spiele und Lösungen.")])
     ]
     sections=[]
     for title,items in groups:
