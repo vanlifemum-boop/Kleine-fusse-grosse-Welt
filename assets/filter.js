@@ -202,6 +202,7 @@
         ? "1 Reise gefunden"
         : visible.length + " Reisen gefunden";
     }
+    if (window.WANDEL) window.WANDEL(gridEl);
   }
 
   function buildCard(reise) {
@@ -214,7 +215,22 @@
     img.src = "assets/" + reise.bild;
     img.alt = reise.illu.replace(/^Comic: /, "");
     img.loading = "lazy";
-    ph.appendChild(img);
+    var foto = /^reisefotos\/(.+)\.jpg$/.exec(reise.bild);
+    if (foto) {
+      // Echte Fotos verwandeln sich in eine Zeichnung (assets/wandel.js)
+      var w = document.createElement("span"), n = "assets/wandel/" + foto[1];
+      w.className = "wandel";
+      img.src = n + ".webp";
+      w.appendChild(img);
+      ["tusche", "bunt"].forEach(function (art) {
+        var b = document.createElement("img");
+        b.className = "w-" + art;
+        b.alt = "";
+        b.dataset.src = n + "-" + art + ".webp";
+        w.appendChild(b);
+      });
+      ph.appendChild(w);
+    } else ph.appendChild(img);
     card.appendChild(ph);
 
     var body = document.createElement("div");

@@ -4,7 +4,8 @@ const el=document.querySelector('.krk'),ruhig=matchMedia('(prefers-reduced-motio
 const kl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),st=(a,b,x)=>{x=kl((x-a)/(b-a));return x*x*(3-2*x)};
 async function start(){
   const b=el.querySelector('.krk-buehne'),lw=el.querySelector('canvas'),S=[...el.querySelectorAll('.krk-text')],N=S.length,Z=JSON.parse(el.dataset.szenen);
-  const r=new THREE.WebGLRenderer({canvas:lw,antialias:false});r.outputColorSpace=THREE.LinearSRGBColorSpace;r.setPixelRatio(Math.min(devicePixelRatio,2));
+  let ziel=0,p=0,jetzt=-1;const lies=()=>{const q=el.getBoundingClientRect();ziel=kl(-q.top/Math.max(1,q.height-b.offsetHeight))*(N-1);const n=Math.round(ziel);if(n!==jetzt){jetzt=n;S.forEach((x,i)=>{x.classList.toggle('an',i===n);x.inert=i!==n})}};addEventListener('scroll',lies,{passive:true});lies();p=ziel;
+  const r=new THREE.WebGLRenderer({canvas:lw,antialias:false});r.outputColorSpace=THREE.LinearSRGBColorSpace;r.setPixelRatio(Math.min(devicePixelRatio,innerWidth<=860?1.5:2));
   const tl=new THREE.TextureLoader(),lade=async n=>{const t=await tl.loadAsync('assets/welt/'+n+'.webp');t.generateMipmaps=false;t.minFilter=THREE.LinearFilter;return t};
   const hol=async z=>{[z.t,z.b,z.f]=await Promise.all([lade(z.id+'-tusche'),lade(z.id+'-bunt'),z.foto?lade(z.id+'-foto'):null]);z.a=z.b.image.width/z.b.image.height;return z};
   await hol(Z[0]);Z.slice(1).reduce((p,z)=>p.then(()=>hol(z)),Promise.resolve()).catch(()=>{});
@@ -28,11 +29,10 @@ async function start(){
       float rc=smoothstep(-.05,-.02,y)*(1.-C)*step(.001,farbe);vec3 bu=.5+.5*cos(6.283*(atan(z.y,z.x)*.32+vec3(.0,.33,.67)));o=mix(o,mix(bu,vec3(1.),.3),rc*(.35+.65*TB.r));
       o=mix(o,vec3(1.),smoothstep(-.011,-.0095,rx)*step(br,.999));gl_FragColor=vec4(o,1.);}`})));
   let W,H,hoch,rand=1;const mass=()=>{W=lw.clientWidth;H=lw.clientHeight;hoch=innerWidth<=860;r.setSize(W,H,false);rand=hoch?1:Math.min(1,(S[0].offsetLeft-26)/W)};mass();addEventListener('resize',mass);
-  let ziel=0,p=0,jetzt=-1,sicht=true,mx=0,my=0,ax=0,ay=0,T=0,l0=performance.now();const lies=()=>{const q=el.getBoundingClientRect();ziel=kl(-q.top/(q.height-innerHeight))*(N-1)};addEventListener('scroll',lies,{passive:true});lies();p=ziel;
+  let sicht=true,mx=0,my=0,ax=0,ay=0,T=0,l0=performance.now();
   addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});new IntersectionObserver(e=>{sicht=e[0].isIntersecting;sicht&&requestAnimationFrame(bild)}).observe(el);
   const setze=(k,z,zoom)=>{U['b'+k].value=z.b;U['t'+k].value=z.t;const a=W/H*rand;let vx=a>z.a?1:a/z.a,vy=a>z.a?z.a/a:1;vx/=zoom;vy/=zoom;U['s'+k].value.set(vx,vy);const mxr=ax*.022+Math.sin(T*.35)*.004,myr=ay*.016;U['m'+k].value.set(kl(z.m[0]+mxr,vx/2,1-vx/2),kl(1-z.m[1]-myr,vy/2,1-vy/2))};
   function bild(t){if(!sicht)return;requestAnimationFrame(bild);const dt=kl((t-l0)/1000,0,.05);l0=t;if(!ruhig)T+=dt;p+=(ziel-p)*(ruhig?1:1-Math.exp(-dt*6));ax+=(mx-ax)*Math.min(1,dt*3);ay+=(my-ay)*Math.min(1,dt*3);
-    const n=Math.round(p);if(n!==jetzt){jetzt=n;S.forEach((x,i)=>{x.classList.toggle('an',i===n);x.inert=i!==n})}
     U.zeit.value=T;U.br.value=rand;const zo=(z0,q)=>1.045+.05*kl(q);
     if(p<=2){setze('A',Z[0],zo(0,p/2));setze('B',Z[0],zo(0,p/2));U.istFoto.value=1;U.tinte.value=st(.2,1,p);U.farbe.value=st(1.12,1.95,p)}
     else{let i=Math.min(Z.length-1,Math.floor(p-2+.0001)),f=p-2-i;const A=Z[i],B=Z[i+1];U.istFoto.value=0;setze('A',A,zo(0,1)+.1*st(0,.6,f));if(B&&B.b&&B.t){setze('B',B,zo(0,f));U.tinte.value=st(.08,.55,f);U.farbe.value=st(.48,.92,f)}else{setze('B',A,zo(0,1));U.tinte.value=0;U.farbe.value=0}}

@@ -19,7 +19,10 @@ Danach `python3 werkzeug/bauen.py` ausführen. Das erzeugt alle HTML-Seiten neu,
 - Nachtblau, Weiß, Messing. Titel in Bodoni Moda, Bedienung in Hanken Grotesk, Lesetexte in Literata.
 - Bilder von Mama und Thadeo sind immer echte Fotos (`assets/reisefotos`). Orte ohne eigenes Foto bekommen eine Landkarte (`assets/bilder/karte-*.webp`), nie ein erfundenes Bild.
 - Buchdeckel: Leinenfarbe (`farbe` in `daten.py`) plus goldene Linienzeichnung (`werkzeug/embleme.py`).
-- `quellen/film.js` (Startseite), `quellen/globus.js` (Weltkarte) und `quellen/erde.js` (gemeinsame Erde) werden mit esbuild und three.js nach `assets/` gebündelt.
+- `quellen/film.js` steuert die Startseite und lädt `quellen/film3d.js` (Weltkugel) nach. `film3d.js`, `globus.js` (Weltkarte) und `welt.js` (Verwandlung der Stadtseiten) werden mit esbuild und three.js nach `assets/` gebündelt, `film.js` nur verkleinert.
+- `assets/wandel.js` macht aus echten Fotos eine Zeichnung und dann Farbe. Neue Fotos in `assets/reisefotos/` brauchen dafür einmal `python3 werkzeug/wandel_bilder.py`.
+- `werkzeug/karten_grund.py` erzeugt die Landkarte hinter den Seiten, die Weltkarte in der Fußzeile und die gezeichnete Erde.
+- `inhalt/videos.html` und `inhalt/shop.html` liegen bereit, erscheinen aber erst auf der Seite, wenn es Videos und Produkte gibt.
 - `blender/erde_textur.py` erzeugt Erde und Landkarten (NASA Blue Marble, Natural Earth), `tuer_ebenen.py` die Ebenen des Titelbilds, `dioramen.py` die Ausmalbilder.
 
 ## Besucherzähler
