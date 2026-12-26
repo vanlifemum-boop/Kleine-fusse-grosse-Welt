@@ -24,7 +24,7 @@ def fuell(b,m,e=2):
 # ---------- Vorlagen
 if AUTO:
     from messen import messen
-    B,mB,M=messen(*N.split('-'),WURZEL);mund=None;K=2
+    B,mB,M=messen(*N.split('-'),WURZEL);M['schulter']=next(q for q in __import__('personen').PERSONEN[N.split('-')[0]] if q['wer']==N.split('-')[1]).get('schulter');M.update({k_:next(q for q in __import__('personen').PERSONEN[N.split('-')[0]] if q['wer']==N.split('-')[1]).get(k_) for k_ in('sauber','spiegel')});mund=None;K=2
 else: M=F[N];B=cv2.imread(A+N+'-modellblatt.webp');mB=maske(B);mund=cv2.imread(A+'mundformen.webp');g=M['gesicht'];K=2
 mF=mB.copy()
 if 'haar' in M:
@@ -116,6 +116,18 @@ if AUTO and not BOBO:
     if AN: # blosse Arme: vom Ellbogen zum Handgelenk schmaler werdend
         ra=(L_[2][3]+L_[3][3])/2
         for i_,f_ in((2,.95),(3,1.0),(4,.84),(5,.66)): L_[i_][3]=ra*f_;L_[i_][4]=ra*f_*(1.08 if i_<4 else 1.)
+    # ---------- Schulter: Kugelgelenk genau dort, wo die Zeichnung den Umriss der Schulter zeigt
+    ki_=int(M['kinn']);rk_=max(L_[0][3],L_[1][3]*1.03)*(1.10 if KIND else 1.14)
+    def oben_(x_): # Zeile, in der der Umriss der Schulter bei diesem Abstand von der Mitte beginnt (tiefere Seite: auf der anderen haengt oft Haar)
+        e_=[]
+        for sg in(-1,1): c_=mB[ki_-20:,int(np.clip(M['cx']+sg*x_,0,mB.shape[1]-1))];g_=np.flatnonzero(c_[:-14]&c_[14:]);e_.append(int(g_[0])+ki_-20 if len(g_) else 0)
+        return max(e_)
+    o1_,o2_=M['cx']-L_[1][0],M['cx']-L_[2][0];sl_=float(np.clip((o2_-o1_)/max(L_[2][1]-L_[1][1],1),.05,.42));cz_=L_[0][1];aus_=oben_(M['ws']*1.2)
+    for _ in range(14): sx_=float(np.clip(o1_-sl_*max(L_[1][1]-cz_,0),M['ws']*1.0,M['ws']*1.2));cz_=.5*cz_+.5*(max(oben_(sx_),aus_-M['ws']*.22)+rk_-1)
+    if M.get('schulter'): sx_,cz_=M['schulter']
+    kz_=np.array(sorted(M['rumpf']['y']));my_=np.interp(cz_,kz_,[(M['rumpf']['y'][q][0]+M['rumpf']['y'][q][1])/2 for q in kz_]);L_[0]=[M['cx']-sx_,cz_,.5*L_[0][2]+.5*my_,rk_,rk_*1.14];L_[1][3]=max(L_[1][3],rk_*.90);L_[1][4]=max(L_[1][4],rk_*.98)
+    f_=np.clip((L_[1][1]-cz_)/max(L_[2][1]-cz_,1),.3,.7);L_[1][0]=.5*L_[1][0]+.5*(L_[0][0]*(1-f_)+L_[2][0]*f_);L_[1][2]=L_[0][2]*(1-f_)+L_[2][2]*f_
+    SCHL=(sx_,cz_,L_[0][2],rk_);M['gelenk']['schulter']=(M['cx']-sx_,cz_);print('Schulter',round(float(sx_)),round(float(cz_)),round(float(rk_)))
     M['arm']=[tuple(q) for q in L_]+M['arm'][6:]
     for k_,i_ in(('ellbogen',2),('hand',5)): M['gelenk'][k_]=M['arm'][i_][:2]
     if AN: # dicke schwarze Schattenflecken der Zeichnung unter der Achsel und am Aermelsaum durch den Stoff oder die Haut daneben ersetzen
@@ -127,11 +139,15 @@ if AUTO and not BOBO:
 ARM=M['arm'] if BOBO else M['arm'][:6];HW=ARM[-1]
 if not BOBO: ARM=ARM[:-1]+[(HW[0],HW[1],HW[2],HW[3]*(1 if AN else .9),HW[4]*(1 if AN else .86))];HW=ARM[-1];fe_=.02 if AN else .18;ARM=ARM+[(HW[0]+(HW[0]-ARM[-2][0])*fe_,HW[1]+(HW[1]-ARM[-2][1])*fe_,HW[2],HW[3]*(.62 if AN else .8),HW[4]*(.62 if AN else .8))]
 P['armR'],TR=kette(ARM);P['armL'],TL=kette(ARM,-1)
+if AUTO and not BOBO: # Schulterlinie: vom Hals sanft abfallend bis auf das Kugelgelenk
+    sx_,cz_,sy_,rk_=SCHL;ix_=M['ws']*.34;ab_=(sx_-ix_)*(.40 if KIND else .34);iz_=max(cz_-ab_,M['kinn']+8+rk_*.8);my_=np.interp(iz_,kz_,[(M['rumpf']['y'][q][0]+M['rumpf']['y'][q][1])/2 for q in kz_])
+    for sp in(1,-1): P['rumpf']=np.maximum(P['rumpf'],kette([(M['cx']-ix_,iz_,my_,rk_*.82,rk_*1.05),(M['cx']-sx_,cz_,sy_,rk_*.97,rk_*1.10)],sp)[0])
+    KA=2.5+9*(1-glatt(M['achsel']-62,M['achsel']-18,row)).astype(np.float32)
 fe=np.full(X.shape,-99,np.float32)
 for n,f in P.items():
     if n=='kopf' and not AUTO: continue
     # weich verschmelzen
-    k=2.5 if AUTO and n[:3]=='arm' else 7. if n not in('beinR','beinL') or AUTO and n=='beinR' else 3.;h=np.clip(.5+.5*(f-fe)/k,0,1);fe=fe*(1-h)+f*h+k*h*(1-h)
+    k=(2.5 if BOBO else KA) if AUTO and n[:3]=='arm' else 7. if n not in('beinR','beinL') or AUTO and n=='beinR' else 3.;h=np.clip(.5+.5*(f-fe)/k,0,1);fe=fe*(1-h)+f*h+k*h*(1-h)
 if AUTO: # unter der Achsel Arm und Rumpf trennen, damit der Stoff beim Winken nicht mitzieht
     fa=np.maximum(P['armR'],P['armL']);fr=np.max([P[q] for q in P if q[:3]!='arm'],0);fe=np.where(row>M['achsel']-20,np.maximum(fa,np.minimum(fr,-(fa+3.5))),fe) if not BOBO else np.where(row>M['achsel']-28,np.minimum(fe,-(np.minimum(fa,fr)+4.)),fe)
 fe=nd.gaussian_filter(fe,.75);v,t,_,_=marching_cubes(fe,0);nk=len(t)
@@ -231,6 +247,18 @@ def farbe_auto(x,z,Yb,n,te,cv,cs):
         lm=np.sum([(lambda c_:(np.abs(c_/np.maximum(c_.sum(1),1)[:,None]-HT/HT.sum()).sum(1)<.09)&(c_.sum(1)>.6*HT.sum()))(nimm(gross,(M['lr'][:860,k_]+M['lr'][:860,k_+1])/2,np.arange(860))) for k_ in(0,2)],0)>=1;lm=nd.binary_opening(nd.binary_closing(lm,iterations=11),iterations=5);lm[:int(M['saum'])]=0;lm[772:]=0;lm&=bool(lm[int(M['saum'])+20:760].mean()>.6)
         if lm.any(): # blosse Beine: Seiten und Rueckseite glatte Haut, vorn bleiben die Knie
             zl=np.arange(860);ws_=bein*np.interp(z,zl,nd.gaussian_filter1d(nd.binary_erosion(lm,iterations=2).astype(float),1.5));ton=np.clip(.93+.09*ny-.08*np.clip(-n[:,0]*np.sign(x),0,1),.74,1.03);hb=np.median(np.concatenate([nimm(gross,(M['lr'][:860,k_]+M['lr'][:860,k_+1])/2,zl)[lm] for k_ in(0,2)]),0);sk=hb*ton[:,None];w3=ws_*(1-glatt(.45,.9,ny));cv=cv*(1-w3[:,None])+sk*w3[:,None];cs=cs*(1-ws_[:,None])+sk*ws_[:,None];cb=cb*(1-ws_[:,None])+sk*ws_[:,None]
+    if M.get('spiegel') and arm.any(): # Haare liegen auf einem Aermel: beide Aermel nach dem freien Arm faerben
+        sm=M['spiegel'];q_=ax+falt((x-axn)*.72+np.sign(x)*(M['arm'][2][2]-Yb)*.45,np.interp(z,AZ,np.array([a[3] for a in ARM0]))*.74);w_=(arm&(x*sm<0))*(1-glatt(M['arm'][3][1]-30,M['arm'][3][1]+10,z));cv=cv*(1-w_[:,None])+nimm(gross,M['cx']-q_,z)*w_[:,None]
+    if M.get('sauber') and (arm&(z<M['arm'][1][1]+46)).any(): # Aermel oben: nie Haare, Pelz oder den Rand der Zeichnung mitnehmen, sondern den Stoff darunter
+        i_=np.flatnonzero(arm&(z<M['arm'][1][1]+46));zz_=z[i_];xx_=x[i_];cz_,cu_=M['arm'][0][1],M['arm'][1][1]+46
+        def stoff(sg): # Farbe des Aermels eine Handbreit tiefer, Falten bleiben als leichte Schatten
+            u_=cz_+30+np.abs(((zz_-cz_)*.8)%64-32);return nimm(gross,M['cx']+sg*(np.interp(u_,AZ,AX)+np.clip(np.abs(xx_)-np.interp(zz_,AZ,AXN),-12,12)*.6),u_)
+        S1,S2=stoff(np.sign(xx_)),stoff(-np.sign(xx_));mt_=np.median(np.r_[S1,S2],0);ab_=lambda c_:np.abs(c_-mt_).sum(1);c0=cv[i_].copy()
+        ab0=np.abs(c0-mt_).sum(1);hell_=glatt(60,130,c0.sum(1)-mt_.sum());ton_=c0/np.maximum(c0.sum(1),40)[:,None]-mt_/max(mt_.sum(),40);bunt=glatt(.16,.30,np.abs(ton_).sum(1))*glatt(120,200,c0.sum(1));w_=np.maximum(hell_,bunt)
+        if not M['muster'] or M['wer']=='mama':
+            ort_=np.stack([np.sign(xx_)*9999+xx_/9.,zz_/9.,Yb[i_]/9.],1);k_=np.round(ort_).astype(int);_,iv=np.unique(k_,axis=0,return_inverse=True);iv=iv.ravel();m_=np.bincount(iv,w_)/np.maximum(np.bincount(iv),1);w_=np.maximum(w_,glatt(.12,.4,m_[iv]))
+        ers=np.where((ab_(S1)<ab_(S2)+20)[:,None],S1,S2);er2=glatt(110,220,ab_(ers))[:,None];ers=ers*(1-er2)+mt_*er2
+        if M['wer']!='bobo' and not AN: cv[i_]=c0*(1-w_[:,None])+ers*w_[:,None]
     wv=glatt(.1,.5,ny);wb=glatt(.1,.6,-ny);ws=np.clip(1-wv-wb,0,1)
     a=glatt(*M['koerper_y'],Yb);wv=np.where(kopf,a*glatt(-.1,.25,ny),wv);wv=np.where(te=='maehne',glatt(.05,.45,ny),wv);ws=np.where(kopf,np.clip(1-wv-wb,0,1),ws)
     innen=bein&(np.sign(x)*n[:,0]<.1);oben=np.isin(te,['rumpf','hals'])&~kopf
@@ -400,17 +428,47 @@ def bewegung(name,n,f,schritt=2):
     for fr in range(0,n+1,schritt):
         p=f(fr/n*2*math.pi);ort=p.pop('ort',(0,0,0))
         for b in ar.pose.bones:
-            b.rotation_mode='QUATERNION';q=RQ[b.name];b.rotation_quaternion=q.inverted()@dreh(*p.get(b.name,(0,0,0)))@q;b.keyframe_insert('rotation_quaternion',frame=fr)
+            b.rotation_mode='QUATERNION';q=RQ[b.name];b.rotation_quaternion=q.inverted()@(lambda e_:e_ if isinstance(e_,Quaternion) else dreh(*e_))(p.get(b.name,(0,0,0)))@q;b.keyframe_insert('rotation_quaternion',frame=fr)
         b=ar.pose.bones['Huefte'];b.location=am.bones['Huefte'].matrix_local.to_3x3().inverted()@Vector(ort);b.keyframe_insert('location',frame=fr)
     tr=ar.animation_data.nla_tracks.new();tr.name=name;tr.strips.new(name,0,ac);ar.animation_data.action=None
 s,c=math.sin,math.cos;kind=KIND;h1=M['hoehe'];arm=22 if kind else 21
 def seiten(R,L): return R
 DICK=.6 if N=='sylt-thadeo' else 0. # dicke Winterjacke: Arme etwas weiter aussen, sonst steckt die Hand im Stoff
-def gehen(t):
-    a=30 if kind else 26;P={}
-    for k,ph,vz in(('R',0,1),('L',math.pi,-1)):
-        q=t+ph;sw=s(q);P['Bein'+k]=(-a*sw-4,0,0);P['Unterschenkel'+k]=(8+46*max(0,c(q))**1.5,0,0);P['Fuss'+k]=(-6+10*s(q+2.4),0,0);P['Arm'+k]=(24*sw+3,-vz*arm*.58*(1-DICK),0);P['Unterarm'+k]=(-36-22*max(0,-sw),-vz*4*(1-1.6*DICK),0);P['Hand'+k]=(-4+6*s(q-.7),vz*3,0)
-    P['Huefte']=(3,2.5*s(t),5*s(t));P['Bauch']=(1,-2*s(t),-4*s(t));P['Brust']=(1,-1.5*s(t),-6*s(t));P['Kopf']=(-3+1.5*c(2*t),0,5*s(t));P['ort']=(0,0,h1*(.012*c(2*t+.4)-.016));return P
+# Gehen und Rennen: Der Fuss tritt mit der Ferse auf, steht fest am Boden, rollt ueber die Zehen ab und schwingt durch. Huefte, Knie und Knoechel folgen dem Fuss, darum rutscht nichts
+from scipy.interpolate import PchipInterpolator
+BK={q.name:q.head_local.copy() for q in am.bones};FU={}
+for k in 'RL':
+    a_=BK['Fuss'+k];q=np.array([[v_.co.x,-v_.co.y,v_.co.z] for v_ in o.data.vertices]);q=q[(q[:,0]*a_.x>0)&(q[:,2]<h1*.05)];zb=q[:,2].min();q=q[q[:,2]<zb+h1*.012];FU[k]=(-a_.y-q[:,1].min(),q[:,1].max()+a_.y,a_.z-zb,zb)
+def gang(name,n,S,D,rolle,halt,hub,paar=False,**w):
+    """S = Weg je Doppelschritt in Beinlaengen, D = Anteil am Boden, rolle = Fussneigung (Grad, plus = Zehen hoch) ueber den Schritt, halt = (Auf und Ab der Huefte, Zeitpunkt des tiefsten Punkts), hub = Fuss beim Schwingen anheben"""
+    LB=(BK['BeinR'].z-FU['R'][3]);S=S*LB;x_,y_=zip(*rolle);x_=np.array(x_);TH=PchipInterpolator(np.r_[x_-1,x_,x_+1],y_*3)
+    def steht(p,k):
+        lh,lt,ha,zb=FU[k];th=float(TH(p%1));a=rad(th);pf=-lh*.86 if th>=0 else lt*.9;xf=S*(D/2-p)+w.get('vor',.02)*LB;return np.array([xf+pf-pf*c(a)-ha*s(a),-pf*s(a)+ha*c(a)]),a
+    def fuss(p,k):
+        if p<=D: return steht(p,k)
+        e=1e-3;u_=(p-D)/(1-D);P0,P1=steht(D,k)[0],steht(0,k)[0];m0=(P0-steht(D-e,k)[0])/e*(1-D);m1=(steht(e,k)[0]-P1)/e*(1-D);H=(2*u_**3-3*u_**2+1)*P0+(u_**3-2*u_**2+u_)*m0+(3*u_**2-2*u_**3)*P1+(u_**3-u_**2)*m1;H[1]+=hub*LB*s(math.pi*u_)**2
+        lh,lt,ha,zb=FU[k];a=rad(float(TH(p)));unten=min(H[1]-ha*c(a)+min(-lh*s(a),lt*s(a)),9);frei=.012*LB*s(math.pi*u_);H[1]+=max(0,frei-unten);return H,a
+    def pose(fr,z0):
+        P={};t=fr/n;w1=2*math.pi*t;auf,tief=halt;st=max(0,s(math.pi*(1-((t%(1 if paar else .5))-(D if paar else D))/((1 if paar else .5)-D)))) if D<.5 and (t%(1 if paar else .5))>D else 0
+        if D<.5: q=(t%(1 if paar else .5));per=1 if paar else .5;zz=auf*LB*(4*((q-D)/(per-D))*(1-(q-D)/(per-D)) if q>D else -halt[1]*s(math.pi*q/D)) # Flug und Abfedern
+        else: zz=-auf*LB*c(2*w1-4*math.pi*tief)
+        Wh=dreh(w.get('neig',3),0 if paar else w.get('kipp',2.5)*s(w1),0 if paar else -w.get('dreh',6)*c(w1-.3));ort=Vector((0 if paar else -w.get('seit',.02)*LB*s(w1+.25),0,z0+zz));P['Huefte']=Wh;P['ort']=ort;mx=0
+        for k,ph in(('R',0),('L',0 if paar else .5)):
+            H,a=fuss((t+ph)%1,k);zb=FU[k][3];hip=BK['Huefte']+ort+Wh@(BK['Bein'+k]-BK['Huefte']);A_=Vector((BK['Fuss'+k].x*w.get('spur',.92),BK['Fuss'+k].y-H[0],zb+H[1]));t0=BK['Unterschenkel'+k]-BK['Bein'+k];s0=BK['Fuss'+k]-BK['Unterschenkel'+k];d=A_-hip;r_=d.length;l1,l2=t0.length,s0.length;mx=max(mx,r_/(l1+l2));r_=min(r_,(l1+l2)*.999);d.normalize();b_=(l1*l1-l2*l2+r_*r_)/(2*r_);po=Vector((.10*(1 if hip.x>0 else -1),-1,0));po-=d*po.dot(d);po.normalize();K_=hip+d*b_+po*math.sqrt(max(0,l1*l1-b_*b_));Wt=t0.rotation_difference(K_-hip);Ws=s0.rotation_difference(hip+d*r_-K_);Wf=dreh(-math.degrees(a),0,0);P['Bein'+k]=Wh.inverted()@Wt;P['Unterschenkel'+k]=Wt.inverted()@Ws;P['Fuss'+k]=Ws.inverted()@Wf
+        return P,mx
+    lo,hi=-.35*LB,.02*LB
+    for _ in range(22):
+        z0=(lo+hi)/2
+        if max(pose(fr,z0)[1] for fr in range(n))<w.get('streck',.985): lo=z0
+        else: hi=z0
+    z0=lo
+    def f(t):
+        fr=t/(2*math.pi)*n;P,_=pose(fr%n,z0);w1=t;ab=arm*w.get('ab',.5)*(1-DICK);b2=w.get('brust',7)
+        P['Bauch']=dreh(w.get('bauch',1),-1.6*s(w1),0 if paar else b2*.7*c(w1-.25));P['Brust']=dreh(w.get('brustx',1),-1.6*s(w1),0 if paar else b2*c(w1-.15));Wb=P['Huefte']@P['Bauch']@P['Brust'];P['Kopf']=Wb.inverted()@dreh(w.get('kopf',-1)+w.get('nick',1.2)*c(2*w1+.6),1.2*s(w1-.4),0)
+        for k,vz,ph in(('R',1,0),('L',-1,0 if paar else math.pi)):
+            q=w1+ph;sw=c(q-.25) if not paar else c(q-1.2);vor=max(0,-sw);el=w.get('ell',24);P['Arm'+k]=(w['schwung']*sw+w.get('armx',-2),-vz*(ab+w.get('abw',0)*(1-sw)/2),0);P['Unterarm'+k]=(-el-w.get('ells',16)*(.5-.5*c(q-.25+.35-math.pi)*-1 if 0 else (.5-.5*c(q-.6))),-vz*4*(1-1.6*DICK),0);P['Hand'+k]=(-4+7*c(q-1.1),vz*3,0)
+        return P
+    T_=n/24.;ar[name.lower()]=round(S/T_,4);bewegung(name,n,f,1);print(name,'Schritt',round(S,3),'Tempo',round(S/T_,3),'Huefte',round(z0,3),'Bein',round(LB,3),'Fuss',[round(float(q),3) for q in FU['R']])
 def ruhe(t,ar_=1):
     P={'Huefte':(0,1.2*s(t),1.5*s(t)),'Bauch':(.8*s(2*t),-1*s(t),0),'Brust':(-1.2*s(2*t),0,1.5*s(t+.5)),'Kopf':(1.5*s(2*t+.6),2.5*s(t),9*s(t+.3)),'ort':(0,0,-h1*.002*(1+s(2*t)))}
     for k,vz in(('R',1),('L',-1)): P['Arm'+k]=((5 if k=='R' else 1)+3*s(t+(0 if k=='R' else 2)),-vz*(arm*(.46 if k=='R' else .52)*(1-DICK)+1.6*s(2*t)),0);P['Unterarm'+k]=((-30 if k=='R' else -23)+5*s(t+(.6 if k=='R' else 2.8)),-vz*5*(1-1.6*DICK),0);P['Hand'+k]=(-5+4*s(2*t+(0 if k=='R' else 1.4)),vz*4,0);P['Bein'+k]=(0,-1.2*s(t),0)
@@ -424,7 +482,22 @@ def huepfen(t):
     f=max(0,s(t));d=max(0,-s(t))**1.5;P=ruhe(0);P['ort']=(0,0,h1*(.2*f-.09*d))
     for k,vz in(('R',1),('L',-1)): P['Bein'+k]=(-34*d+8*f,0,0);P['Unterschenkel'+k]=(68*d+16*f,0,0);P['Fuss'+k]=(-34*d+26*f,0,0);P['Arm'+k]=(20*d-10*f,-vz*arm+vz*(105*f),0);P['Unterarm'+k]=(-34*d-12*f,0,0)
     P['Bauch']=(8*d,0,0);P['Kopf']=(-10*f-4*d,0,0);return P
-bewegung('Gehen',24 if not kind else 20,gehen,1);bewegung('Stehen',96,ruhe,4);bewegung('Winken',60,winken,2);bewegung('Erzaehlen',96,erzaehlen,3);bewegung('Huepfen',28,huepfen,1)
+def hopsen(name,n,D,weit_,hoch,neig): # Bobo: kurze Stoffbeine, darum huepft er mit beiden Beinen. Am Boden rollt er ueber die Fuesse, dann fliegt er ein Stueck
+    lb=BK['BeinR'].z-FU['R'][3];lh,lt=FU['R'][0]*.7,FU['R'][1]*.8;S=2*lb*s(rad(weit_))/D
+    def f(t):
+        q=(t/(2*math.pi))%1;P={}
+        if q<=D: v=math.asin(s(rad(weit_))*(1-2*q/D));zz=lb*(c(v)-1)-.05*lb*s(math.pi*q/D)
+        else: u_=(q-D)/(1-D);v=-rad(weit_)*c(math.pi*u_);zz=lb*(c(v)-1)+hoch*lb*4*u_*(1-u_)
+        b=math.degrees(v);zz+=max(lh*s(max(v,0)),lt*s(max(-v,0)))*.55;P['ort']=(0,0,zz);lu=0 if q<=D else s(math.pi*(q-D)/(1-D));dr=0 if q>D else s(math.pi*q/D)
+        P['Huefte']=(neig,0,0);P['Bauch']=(3*dr-2*lu,0,0);P['Brust']=(2*dr-3*lu,0,0);P['Kopf']=(-neig*.7+5*dr-4*lu,3*s(t),0)
+        for k,vz in(('R',1),('L',-1)): P['Bein'+k]=(-b-neig,0,0);P['Unterschenkel'+k]=(10*lu,0,0);P['Fuss'+k]=(b*.45-8*lu,0,0);P['Arm'+k]=(10-46*lu,-vz*(24+34*lu),0);P['Unterarm'+k]=(-10-10*dr,0,0)
+        return P
+    ar[name.lower()]=round(S/(n/24.),4);bewegung(name,n,f,1);print(name,'Schritt',round(S,3),'Tempo',round(S/(n/24.),3))
+if BOBO: hopsen('Gehen',28,.34,27,.55,5);hopsen('Laufen',28,.28,32,.95,9)
+else:
+    gang('Gehen',32,1.38,.60,((0,20),(.10,0),(.32,0),(.46,-16),(.60,-46),(.71,-36),(.86,8),(.95,21)),(.013 if kind else .011,.06),.02,vor=-.065,streck=.99,schwung=24 if kind else 20,ell=20 if kind else 16,ells=18,brust=6,dreh=5.5,neig=2.5)
+    gang('Laufen',32,2.2 if kind else 2.05,.38,((0,8),(.07,0),(.20,0),(.38,-46),(.55,-64),(.75,-20),(.92,10)),(.075,.45),.13,schwung=34,ell=62,ells=26,brust=8,dreh=7,neig=8,armx=0,ab=.62,vor=-.09,streck=.985,kopf=0,seit=.012,spur=.8)
+bewegung('Stehen',96,ruhe,4);bewegung('Winken',60,winken,2);bewegung('Erzaehlen',96,erzaehlen,3);bewegung('Huepfen',28,huepfen,1)
 os.makedirs(AUS,exist_ok=True);bpy.ops.wm.save_as_mainfile(filepath=f'{TMP}/{N}.blend',compress=True)
 bpy.ops.export_scene.gltf(filepath=AUS+N+'.glb',export_format='GLB',export_animations=True,export_animation_mode='NLA_TRACKS',export_image_format='WEBP',export_image_quality=82,export_yup=True,export_skins=True,export_extras=True,export_optimize_animation_size=True)
 print(N,'fertig',len(m.polygons),'Flaechen',os.path.getsize(AUS+N+'.glb')//1024,'KB')
