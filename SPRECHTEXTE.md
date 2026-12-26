@@ -381,7 +381,7 @@ Thadeo: 2168 Zeichen, Mama: 16122 Zeichen, Bobo: 9977 Zeichen.
 
 # Bilderbuch auf den Seiten der Reiseziele
 
-Wird beim Antippen eines Bildes vorgelesen. Zusammen 35123 Zeichen.
+Wird beim Antippen eines Bildes vorgelesen. Zusammen 40783 Zeichen.
 
 ## Danzig
 
@@ -415,11 +415,23 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 35123 Zeichen.
 | `breslau-moment-4.mp3` | Prost, kleiner Mann. Dieser Zwerg sitzt an der Hauswand und hebt seinen Becher. Man läuft leicht an ihm vorbei. Thadeo hat ihn trotzdem gefunden. |
 | `breslau-moment-5.mp3` | Ein Pferd im Laden. Der Süßigkeitenladen hat ein eigenes kleines Karussell. Das Pferdchen ist gelb, hat eine blaue Mähne und hält ganz still. |
 | `breslau-moment-6.mp3` | Hand in Hand. Schwarz-weißer Boden, Dosen bis zur Decke und eine rote Schokolinse mit Armen und Beinen. Durchs Fenster sieht man den Marktplatz. Er ist einer der größten alten Marktplätze in Europa. |
-| `breslau-moment-7.mp3` | Kakao für Riesen. Ein blauer Stiefel als Tasse, so groß, dass Thadeo hineinpasst! Darauf steht Wrocław. So heißt Breslau auf Polnisch. Man spricht es ungefähr Wrotswaff. |
-| `breslau-moment-8.mp3` | Hüa, Rentier!. Dieses Rentier ist nur nachgemacht, aber sein Geweih sieht echt aus. Bei Rentieren tragen auch die Mamas ein Geweih. Bei anderen Hirschen haben das nur die Papas. |
-| `breslau-moment-9.mp3` | Bereit zum Abheben. Der rote Schlitten steht schon richtig, und Thadeo hält die Zügel. Der Weihnachtsbaum dahinter ist höher als ein Haus. Zählt mal, wie viele Stockwerke er hat. |
-| `breslau-moment-10.mp3` | Einer muss fahren. Mama macht das Foto, Thadeo lenkt. So kommen wir bestimmt bis zum Nordpol und sind zum Abendessen wieder da. |
-| `breslau-moment-11.mp3` | Post für den Weihnachtsmann. Im großen Sessel wartet Thadeo neben einem Wichtel mit langem Bart. Der rote Briefkasten ist für Wunschzettel. Vier kleine Wichtel auf dem Kamin passen auf, dass keiner verloren geht. |
+| `breslau-moment-7.mp3` | Den Zwergen auf der Spur. Na tropie wrocławskich krasnali steht auf Thadeos Heft. Das heißt: Den Breslauer Zwergen auf der Spur. Damit weiß er, wo er suchen muss. Zwei Wichtel haben sich schon unter den Fliegenpilzen versteckt. |
+| `breslau-moment-8.mp3` | Wasser marsch!. Dieser Zwerg steht auf einer Pumpe und trägt zwei Eimer an einer Stange. Vorn auf der Pumpe steht der Name der Breslauer Wasserwerke. Thadeo hilft ihm beim Tragen. |
+| `breslau-moment-9.mp3` | Ein Zwerg auf der Landkarte. WOTuś ist ein kleiner Soldat. Unter seinen Stiefeln liegt eine Karte aus Stein. Sie zeigt Niederschlesien, das ist die Gegend rund um Breslau. Findet ihr das Wort Wrocław? |
+| `breslau-moment-10.mp3` | Ganz gerade stehen!. Unten am Sockel hebt der Zwerg Weteran die Hand zum Gruß. Über ihm steht eine Kirche aus Bronze. Sie ist so klein, dass man mit den Fingern einmal um sie herumwandern kann. |
+| `breslau-moment-11.mp3` | Da sind sie ja wieder!. Ein anderer Tag, eine andere Jacke, dieselben drei Freunde. Auf Polnisch heißen sie W-Skers, Głuchak und Ślepak. Was ist diesmal anders als auf dem Bild ganz oben? |
+| `breslau-moment-12.mp3` | Ein Laden für Zauberer. Sklepik Magiczny heißt kleiner Zauberladen. Auf dem Schild rührt jemand mit spitzem Hut in einem Kessel. Was würdet ihr euch dort aussuchen: Zauberstab oder Besen? |
+| `breslau-moment-13.mp3` | Eine Uhr mit Sonne und Mond. Am alten Rathaus hängt eine besondere Uhr. In der Mitte lacht eine goldene Sonne, und eine kleine Kugel zeigt den Mond. Darunter dreht sich ein Karussell, und ganz viele Kuscheltiere schauen zu. |
+| `breslau-moment-14.mp3` | Ein Baum aus Lampen. Diese Laterne sieht aus wie ein Baum aus Eisen, mit Zweigen und Ranken. Statt Äpfeln hängen Lampen daran. Wie viele zählt ihr? |
+| `breslau-moment-15.mp3` | Viel Platz zum Hüpfen. So leer ist der große Marktplatz selten. Die Steine liegen in lauter Bögen, wie die Schuppen von einem Fisch. Wer hüpft von Bogen zu Bogen? |
+| `breslau-moment-16.mp3` | Hier geht es ins Märchen. Bajkowy Lasek steht in lauter Glühbirnen über dem Weg. Das heißt Märchenwäldchen. Zwischen den Tannen warten Rotkäppchen, Schneewittchen, Hänsel und Gretel. |
+| `breslau-moment-17.mp3` | Ein Turm mit Flügeln. Hinter Mama und Thadeo steht eine riesige Weihnachtspyramide. Oben hat sie Flügel wie ein Hubschrauber. Bei kleinen Pyramiden schiebt die warme Luft der Kerzen die Flügel an, und alles dreht sich. |
+| `breslau-moment-18.mp3` | Wer guckt denn da?. Aus dieser Hütte schaut ein Elch heraus und hat eine Weihnachtsmütze auf. Sein Geweih ist fast so breit wie die Tür. Hinter ihm guckt ein Kirchturm über das Dach. |
+| `breslau-moment-19.mp3` | Kakao für Riesen. Ein blauer Stiefel als Tasse, so groß, dass Thadeo hineinpasst! Darauf steht Wrocław. So heißt Breslau auf Polnisch. Man spricht es ungefähr Wrotswaff. |
+| `breslau-moment-20.mp3` | Hüa, Rentier!. Dieses Rentier ist nur nachgemacht, aber sein Geweih sieht echt aus. Bei Rentieren tragen auch die Mamas ein Geweih. Bei anderen Hirschen haben das nur die Papas. |
+| `breslau-moment-21.mp3` | Bereit zum Abheben. Der rote Schlitten steht schon richtig, und Thadeo hält die Zügel. Der Weihnachtsbaum dahinter ist höher als ein Haus. Zählt mal, wie viele Stockwerke er hat. |
+| `breslau-moment-22.mp3` | Einer muss fahren. Mama macht das Foto, Thadeo lenkt. So kommen wir bestimmt bis zum Nordpol und sind zum Abendessen wieder da. |
+| `breslau-moment-23.mp3` | Post für den Weihnachtsmann. Im großen Sessel wartet Thadeo neben einem Wichtel mit langem Bart. Der rote Briefkasten ist für Wunschzettel. Vier kleine Wichtel auf dem Kamin passen auf, dass keiner verloren geht. |
 
 ## Köln
 
@@ -674,15 +686,38 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 35123 Zeichen.
 | `wolfsburg-moment-2.mp3` | Ein Löwe hält die Tür auf. Links steht ein rotes Haus mit lauter schwarzen Zacken, fast wie ein Drache. Rechts steht ein Löwe in Winterstiefeln. Wer von beiden ist wilder? |
 | `wolfsburg-moment-3.mp3` | Tiere suchen im Automuseum. Tiere suchen im ZeitHaus steht auf dem Blatt. Zwischen lauter Autos! Thadeo kniet neben dem Rennwagen mit der Nummer 72 und schreibt. Welche Autos kennt ihr, die wie ein Tier heißen? Der Käfer ist schon mal eins. |
 
+## Szaflary
+
+| Dateiname | Text |
+|---|---|
+| `szaflary-moment-1.mp3` | Ein heißer Bach. Hinter uns steht in großen roten Buchstaben Gorący Potok. Das ist Polnisch und heißt heißer Bach. Man spricht es ungefähr Goronzi Potok. Das Wasser im Becken kommt nämlich warm aus der Erde. |
+| `szaflary-moment-2.mp3` | Wie groß bist du?. Die Giraffe trägt das Zebra, und das Zebra trägt den Affen. Wer bis zur roten Linie bei 110 Zentimetern reicht, darf auf die blaue Rutsche. Bis wohin reicht ihr? |
+| `szaflary-moment-3.mp3` | Gleich macht es platsch. Ganz oben hängt ein Eimer, und immer mehr Wasser läuft hinein. Was passiert, wenn er voll ist? Er kippt um! Wer steht dann wohl gerade darunter? |
+| `szaflary-moment-4.mp3` | Hunger nach dem Baden. Przekąski steht auf dem Pfeil. Das heißt Snacks. Der Drache hat Pommes, die Fee ein Eis und die Biene eine Waffel mit Sahne. Nur das Einhorn hat nichts. Wer gibt ihm etwas ab? |
+
 ## Zabrze
 
 | Dateiname | Text |
 |---|---|
-| `zabrze-moment-1.mp3` | Der größte Zwerg der Welt. In Breslau sind die Zwerge so klein wie eine Milchtüte. Dieser hier muss sich hinknien, damit er mit Thadeo aufs Bild passt. Er war zu Besuch auf der Reisemesse im Stadion von Zabrze. |
-| `zabrze-moment-2.mp3` | Achtung, Säbel!. Thadeo gegen den Riesenzwerg! Die Säbel sind nur zum Spielen, aber beide geben alles. Was meint ihr, wer gewonnen hat? |
-| `zabrze-moment-3.mp3` | Der Bergmann mit dem Riesenhammer. Górnik heißt auf Polnisch Bergmann. So heißt auch der Fußballverein von Zabrze, und das hier ist sein Maskottchen. Thadeo trägt den passenden Hut. Zwei gekreuzte Hämmer sind das Zeichen der Bergleute. |
-| `zabrze-moment-4.mp3` | Ein Zwerg mit Sonnenblume. Auf dem Tisch steht ein Breslauer Zwerg aus Metall und hält eine Sonnenblume, die größer ist als sein Kopf. Unter Thadeos Arm guckt ein Hund hervor. Das ist Reksio! In Bielsko-Biała steht er aus Bronze. |
-| `zabrze-moment-5.mp3` | Darf ich auch mal?. Der Zwerg schaut Thadeo neugierig über die Schulter. Vorn steht eine kleine grüne Maschine. Sie sieht aus wie eine Pumpe, die immerzu nickt. |
+| `zabrze-moment-1.mp3` | Glück auf!. So grüßen sich Bergleute. Mama und Thadeo tragen rote Helme, denn sie sind tief unter der Stadt, im Bergwerk Guido. Seht ihr hinter Thadeo die Schaufeln? Damit wurde früher Kohle geschaufelt. |
+| `zabrze-moment-2.mp3` | Alles rot. Hier unten scheint keine Sonne. Es gibt nur das Licht, das Menschen mitbringen. Diese Lampe ist so rot, dass Gesicht, Jacke und Felsen dieselbe Farbe haben. Welche Farbe hat Mamas Jacke wirklich? Schaut noch einmal beim ersten Bild nach! |
+| `zabrze-moment-3.mp3` | Die Treppe, die sich bewegt. Dieses Modell heißt Fahrkunst. An zwei langen Balken saßen kleine Tritte, und die Balken gingen immer auf und ab. Die Bergleute stiegen von einem auf den anderen hinüber. So kamen sie nach oben, ohne eine einzige Leiter zu klettern. |
+| `zabrze-moment-4.mp3` | Da vorn ist Licht!. Dieser lange Tunnel ist voller Wasser. Früher fuhren hier Boote mit Kohle hindurch. Erst ist alles schwarz. Dann wird der helle Punkt immer größer. |
+| `zabrze-moment-5.mp3` | Die Sonne geht schlafen. Früher war in diesem Turm das Wasser für die Stadt. Heute darf man hinauf. Von hier oben sehen die Autos aus wie Spielzeug, und die Sonne rutscht langsam hinter die Häuser. |
+| `zabrze-moment-6.mp3` | Ein Ball aus Licht. So sieht ein winziges Stück Kohlenstoff aus, wenn man es riesengroß nachbaut. Kugeln und leuchtende Stäbe halten sich gegenseitig fest. Das Muster kennt ihr vom Fußball! |
+| `zabrze-moment-7.mp3` | Im Wunderland. Ein Hase mit goldener Schleife und ein Mädchen aus lauter Lämpchen: Das ist Alice im Wunderland! Mama und Thadeo stehen mittendrin. Der Park heißt Park Miliona Świateł. Das bedeutet Park der Million Lichter. |
+| `zabrze-moment-8.mp3` | Die Blume schaut zurück. Im Wunderland können Blumen sprechen. Diese hier hat blaue Blätter und mittendrin ein richtiges Gesicht. Was würde sie euch wohl erzählen? |
+| `zabrze-moment-9.mp3` | Wer wohnt im Spiegel?. Erst ist der goldene Spiegel dunkel. Dann wird er hell, und jemand mit langen Ohren guckt heraus. Habt ihr ihn entdeckt? |
+| `zabrze-moment-10.mp3` | Folgt dem weißen Hasen. Zwei Säulen aus lila Lichtern, und ganz oben leuchten zwei Augen. Neben dem Tor wartet der weiße Hase. Wer von euch geht zuerst hindurch? |
+| `zabrze-moment-11.mp3` | Ein Satz aus Licht. Dieser Satz steht auf keinem Papier. Eine Lampe wirft ihn auf den Boden. Auf Deutsch heißt er: Ich bin nicht verrückt. Meine Wirklichkeit ist nur anders als deine. |
+| `zabrze-moment-12.mp3` | Löwe trifft Löwe. Vor dem Rathaus liegt ein schwarzer Löwe und passt auf die Tür auf. Thadeo hat seine Löwenmütze auf. Da haben sich zwei gefunden! |
+| `zabrze-moment-13.mp3` | Ein Altar aus Kohle. In der Kirche St. Josef steht die heilige Barbara. Sie soll die Bergleute beschützen. Die schwarze Wand um sie herum ist aus Kohle, ganz glatt geschliffen. Und der Tisch davor ist ein Wagen aus dem Bergwerk, mit Rädern! |
+| `zabrze-moment-14.mp3` | Wo die Sonne malt. Diese Fenster sind aus buntem Glas. Wenn die Sonne hindurchscheint, malt sie grüne und rote Flecken auf Stein und Boden. Findet ihr sie? |
+| `zabrze-moment-15.mp3` | Der größte Zwerg der Welt. In Breslau sind die Zwerge so klein wie eine Milchtüte. Dieser hier muss sich hinknien, damit er mit Thadeo aufs Bild passt. Er war zu Besuch auf der Reisemesse im Stadion von Zabrze. |
+| `zabrze-moment-16.mp3` | Achtung, Säbel!. Thadeo gegen den Riesenzwerg! Die Säbel sind nur zum Spielen, aber beide geben alles. Was meint ihr, wer gewonnen hat? |
+| `zabrze-moment-17.mp3` | Der Bergmann mit dem Riesenhammer. Górnik heißt auf Polnisch Bergmann. So heißt auch der Fußballverein von Zabrze, und das hier ist sein Maskottchen. Thadeo trägt den passenden Hut. Zwei gekreuzte Hämmer sind das Zeichen der Bergleute. |
+| `zabrze-moment-18.mp3` | Ein Zwerg mit Sonnenblume. Auf dem Tisch steht ein Breslauer Zwerg aus Metall und hält eine Sonnenblume, die größer ist als sein Kopf. Unter Thadeos Arm guckt ein Hund hervor. Das ist Reksio! In Bielsko-Biała steht er aus Bronze. |
+| `zabrze-moment-19.mp3` | Darf ich auch mal?. Der Zwerg schaut Thadeo neugierig über die Schulter. Vorn steht eine kleine grüne Maschine. Sie sieht aus wie eine Pumpe, die immerzu nickt. |
 
 ## Rezept: Thadeos Gurkenquark
 

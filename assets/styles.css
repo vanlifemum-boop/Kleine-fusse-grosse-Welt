@@ -1,6 +1,6 @@
 /* Kleine Füße, große Welt: Gestaltung. Himmelblau, Sonnengelb, Koralle, Tinte. Caprasimo für Titel, Hanken für Bedienung, Literata zum Lesen. */
 @font-face{font-family:Caprasimo;src:url(schrift/caprasimo.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Caprasimo;src:url(schrift/caprasimo-erweitert.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0141-0142}
+@font-face{font-family:Caprasimo;src:url(schrift/caprasimo-erweitert.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
 @font-face{font-family:Hanken;src:url(schrift/hanken-erweitert.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF}
 @font-face{font-family:Hanken;src:url(schrift/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:Literata;src:url(schrift/literata.woff2) format("woff2");font-weight:200 900;font-display:swap}

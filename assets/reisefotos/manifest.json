@@ -1484,6 +1484,216 @@
       "alt": "Ein großes Eichhörnchen mit blauem Halstuch legt Thadeo die Pfoten auf die Schultern",
       "width": 632,
       "height": 1200
+    },
+    {
+      "file": "zabrze-guido-helme.jpg",
+      "place": "Zabrze",
+      "alt": "Mama und Thadeo mit roten Helmen im Bergwerk, dahinter Schaufeln an einer Holzwand",
+      "width": 1034,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-guido-rot.jpg",
+      "place": "Zabrze",
+      "alt": "Mama und Thadeo mit Helmen in tiefrotem Licht vor einer Felswand",
+      "width": 912,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-fahrkunst.jpg",
+      "place": "Zabrze",
+      "alt": "Kind mit orangem Helm von hinten vor einem Modell mit der Aufschrift Fahrkunst",
+      "width": 714,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-wassertunnel.jpg",
+      "place": "Zabrze",
+      "alt": "Dunkler, gemauerter Tunnel voller Wasser mit einem hellen Ausgang am Ende",
+      "width": 1091,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-wasserturm-sonne.jpg",
+      "place": "Zabrze",
+      "alt": "Sonnenuntergang über Zabrze, aus dem Wasserturm gesehen",
+      "width": 1200,
+      "height": 1024
+    },
+    {
+      "file": "zabrze-leuchtkugel.jpg",
+      "place": "Zabrze",
+      "alt": "Große Kugel aus leuchtenden Stäben und schwarzen Bällen im Dunkeln",
+      "width": 938,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-lichterpark-mit-dir.jpg",
+      "place": "Zabrze",
+      "alt": "Mama und Thadeo in einem großen Leuchtbogen mit Hase und Alice aus Lichtern",
+      "width": 1200,
+      "height": 726
+    },
+    {
+      "file": "zabrze-gesichtsblume.jpg",
+      "place": "Zabrze",
+      "alt": "Leuchtende blaue Blume mit einem Gesicht und grünen Blättern bei Nacht",
+      "width": 1112,
+      "height": 624
+    },
+    {
+      "file": "zabrze-spiegel.jpg",
+      "place": "Zabrze",
+      "alt": "Großer goldener Leuchtspiegel zwischen grünen Lichtgräsern bei Nacht",
+      "width": 1112,
+      "height": 624
+    },
+    {
+      "file": "zabrze-lichtertor.jpg",
+      "place": "Zabrze",
+      "alt": "Lila leuchtendes Tor mit zwei Augen und einem weißen Hasen daneben",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "zabrze-lichterspruch.jpg",
+      "place": "Zabrze",
+      "alt": "Polnischer Satz in roter Lichtschrift auf dem Pflaster",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "zabrze-rathaus-loewe.jpg",
+      "place": "Zabrze",
+      "alt": "Thadeo mit Löwenmütze neben einem großen schwarzen Löwen vor dem Rathaus",
+      "width": 1071,
+      "height": 1200
+    },
+    {
+      "file": "zabrze-kohlealtar.jpg",
+      "place": "Zabrze",
+      "alt": "Altar aus schwarzer Kohle mit der heiligen Barbara, davor ein Grubenwagen als Tisch",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "zabrze-kirchenfenster.jpg",
+      "place": "Zabrze",
+      "alt": "Runder Gang aus Backstein mit bunten Glasfenstern und Fahnen",
+      "width": 1200,
+      "height": 703
+    },
+    {
+      "file": "breslau-zwergenheft.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo mit Löwenmütze und Zwergenheft neben zwei großen Fliegenpilzen",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-wassertraeger.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo neben einem Bronzezwerg mit zwei Eimern auf einer Wasserpumpe",
+      "width": 1200,
+      "height": 1184
+    },
+    {
+      "file": "breslau-wotus.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo neben dem Soldatenzwerg WOTuś auf einer steinernen Landkarte",
+      "width": 948,
+      "height": 1200
+    },
+    {
+      "file": "breslau-weteran.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo zeigt auf einen grüßenden Zwerg unter einem Kirchenmodell aus Bronze",
+      "width": 1097,
+      "height": 1200
+    },
+    {
+      "file": "breslau-drei-zwerge-wieder.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo mit grüner Jacke zeigt auf drei Bronzezwerge vor einer Backsteinwand",
+      "width": 1125,
+      "height": 1200
+    },
+    {
+      "file": "breslau-zauberladen.jpg",
+      "place": "Breslau",
+      "alt": "Thadeo von hinten vor dem orangen Haus mit dem Schild Sklepik Magiczny",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-rathaus.jpg",
+      "place": "Breslau",
+      "alt": "Altes Rathaus von Breslau mit astronomischer Uhr, davor Karussell und Weihnachtsmarkt",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-laterne.jpg",
+      "place": "Breslau",
+      "alt": "Hohe verzierte Laterne auf dem Marktplatz vor Wolken und bunten Häusern",
+      "width": 957,
+      "height": 1200
+    },
+    {
+      "file": "breslau-marktplatz.jpg",
+      "place": "Breslau",
+      "alt": "Leerer Marktplatz mit Bögen aus Pflastersteinen, Buden und Tannenbaum",
+      "width": 1059,
+      "height": 1200
+    },
+    {
+      "file": "breslau-maerchenwald.jpg",
+      "place": "Breslau",
+      "alt": "Schild Bajkowy Lasek aus vielen Glühbirnen über dem Weihnachtsmarkt",
+      "width": 1200,
+      "height": 1152
+    },
+    {
+      "file": "breslau-pyramide-mit-dir.jpg",
+      "place": "Breslau",
+      "alt": "Mama mit pinker Mütze und Thadeo mit Löwenmütze vor einer großen Weihnachtspyramide",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "file": "breslau-elchhuette.jpg",
+      "place": "Breslau",
+      "alt": "Holzhütte auf dem Weihnachtsmarkt mit einem Elchkopf unter dem Giebel",
+      "width": 1132,
+      "height": 1200
+    },
+    {
+      "file": "szaflary-mit-dir.jpg",
+      "place": "Szaflary",
+      "alt": "Mama mit Sonnenbrille und Thadeo mit Hut vor einem blauen Becken und dem Schriftzug Gorący Potok",
+      "width": 1084,
+      "height": 867
+    },
+    {
+      "file": "szaflary-messlatte.jpg",
+      "place": "Szaflary",
+      "alt": "Messlatte mit Giraffe, Zebra und Affe vor einer gelben Wasserrutsche",
+      "width": 1073,
+      "height": 1200
+    },
+    {
+      "file": "szaflary-rutsche.jpg",
+      "place": "Szaflary",
+      "alt": "Gelbe Rutsche und Wassereimer über einem glitzernden Becken",
+      "width": 430,
+      "height": 700
+    },
+    {
+      "file": "szaflary-drache.jpg",
+      "place": "Szaflary",
+      "alt": "Bunte Tafel mit Drache, Fee, Einhorn und Biene, auf dem Pfeil steht Przekąski",
+      "width": 1200,
+      "height": 1006
     }
   ]
 }

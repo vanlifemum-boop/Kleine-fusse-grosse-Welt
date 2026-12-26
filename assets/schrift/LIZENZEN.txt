@@ -1,4 +1,4 @@
-Caprasimo (assets/schrift/caprasimo*.woff2): Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts), SIL Open Font License 1.1, Lizenztext wie unten.
+Caprasimo (assets/schrift/caprasimo*.woff2): Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts), SIL Open Font License 1.1, Lizenztext wie unten. Die polnischen Buchstaben in caprasimo-erweitert.woff2 sind aus Teilen derselben Schrift zusammengesetzt (werkzeug/polnische-buchstaben.py).
 
 Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
 
