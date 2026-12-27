@@ -28,8 +28,8 @@ muenchehagen=[
 ('muenchehagen-mammut.jpg','Der hier ist kein Dinosaurier','Dieser Riese ist ein Mammut. Einen Dinosaurier hat er nie gesehen, denn dazwischen liegen viele Millionen Jahre. Mit seinem dicken Fell blieb das Mammut auch in der Eiszeit schön warm.'),
 ('muenchehagen-thadeo.jpg','Nur der Kopf','Allein dieser Schädel ist größer als Thadeo. An den Zähnen erkennt man, was ein Dinosaurier gefressen hat. Spitze Zähne sind für Fleisch, flache für Blätter. Was gab es wohl bei diesem hier?')],
 cuxhaven=[
-('nordsee-watt-buddeln.jpg','Eine Badewanne im Watt','Thadeo gräbt, und das Loch läuft ganz von allein voll. Im Schlick steckt nämlich überall Wasser. Blaue Schaufel, grüne Schaufel und ein buntes Schiff: Jetzt kann die Reise losgehen.'),
-('nordsee-watt-weite.jpg','Wo ist das Meer?','Es ist Ebbe, und das Wasser ist weit weggelaufen. Die kleinen Punkte ganz hinten sind Menschen. Sie spazieren auf dem Meeresboden. Und rechts in der Pfütze buddelt jemand. Erkennt ihr ihn?'),
+('nordsee-watt-buddeln.jpg','Eine Badewanne im Watt','In Büsum gibt es Matsch, so weit man schaut. Thadeo gräbt, und das Loch läuft ganz von allein voll. Im Schlick steckt nämlich überall Wasser. Blaue Schaufel, grüne Schaufel und ein buntes Schiff: Jetzt kann die Reise losgehen.'),
+('nordsee-watt-weite.jpg','Wo ist das Meer?','In Büsum ist gerade Ebbe, und das Wasser ist weit weggelaufen. Die kleinen Punkte ganz hinten sind Menschen. Sie spazieren auf dem Meeresboden. Und rechts in der Pfütze buddelt jemand. Erkennt ihr ihn?'),
 ('nordsee-wikinger.jpg','Ein Wikingermädchen aus Holz','Es hat gelbe Zöpfe, einen Helm mit Hörnern und ein eigenes Schiff. Die echten Wikinger trugen wahrscheinlich gar keine Hörner. Das haben sich Leute erst viel später ausgedacht.'),
 ('nordsee-kapitaen.jpg','Der Kapitän macht Pause','Weiße Mütze, goldener Anker: So sieht ein Kapitän aus. Auch wenn sein Schiff gerade ein Auto ist. Und jeder Kapitän braucht unterwegs etwas zu essen.')],
 hamburg=[
@@ -277,6 +277,9 @@ genua=[
 ('genua-bustour-bobo-angeschnallt.jpg','Bobo ist angeschnallt','Im Bus ohne Dach fährt der Wind mit. Bobo sitzt auf seinem eigenen Platz, und der Gurt ist zu. Sicher ist sicher.'),
 ('genua-bustour-ausblick.jpg','Fenster ohne Scheibe','Wo sonst Glas ist, sind hier nur zwei gelbe Stangen. So hört und riecht man die ganze Stadt: Roller, Kaffee und das Meer.'),
 ('genua-strand-bagni.jpg','Der Hai passt auf','In Italien heißen die Strandbäder Bagni. Hier ist der Strand grau und voller kleiner Steine. Der Hai mit den großen Zähnen ist zum Glück nur eine Tasche.'),
+'## baden|Baden am Meer',
+('genua-pool-rand.jpg','Erst mal gucken','Der Hut sitzt, und der blaue Schwimmring wartet schon. Thadeo steht an der Leiter und überlegt noch. Das Becken ist mit lauter winzigen Steinchen ausgelegt, blau und weiß. Wer geht zuerst hinein?'),
+('genua-pool-schwimmen.jpg','Schwimmen mit Hut','Der Hut bleibt auf, auch im Wasser. Gleich hinter dem Zaun beginnt das richtige Meer, und ganz weit draußen fährt ein Segelboot. Wie viele Fähnchen flattern über dem Becken?'),
 '## museum|Im Museum',
 ('genua-museum-maus.jpg','Eine Maus mit Koffer','Das ist Geronimo Stilton. Er trägt einen grünen Anzug und einen roten Schlips, und in Italien stehen seine Bücher in vielen Kinderzimmern. Unten steht auf Italienisch: Mach ein Selfie mit mir! Thadeo stand sofort daneben.'),
 ('genua-museum-puzzle.jpg','Ein Puzzle ohne Schachtel','Auf diesem Bildschirm schiebt man die Teile mit den Fingern hin und her. Thadeo braucht dafür beide Hände. Auf dem Schirm daneben ist ein Steuerrad. Was für ein Bild wird es wohl?'),
@@ -323,7 +326,7 @@ berlin=[
 ('berlin-brandenburger-tor.jpg','Vier Pferde auf dem Tor','Die Ampel ist rot, also haben wir Zeit zum Gucken. Oben auf dem Brandenburger Tor steht ein Wagen mit vier grünen Pferden. Grün sind sie, weil Kupfer an der Luft mit den Jahren die Farbe wechselt.'),
 ('berlin-siegessaeule.jpg','Die goldene Frau im Abendlicht','Vorn der Camper, dahinter die Siegessäule. Ganz oben steht Viktoria. Die Berliner nennen sie Goldelse. Zusammen mit der Säule ist sie 67 Meter hoch.'),
 ('berlin-goldelse-mit-dir.jpg','285 Stufen später','Geschafft! Einen Aufzug gibt es nicht, also sind wir im Kreis nach oben gestiegen. Jetzt steht die Goldelse direkt über uns. Man sieht sogar die Falten in ihrem Kleid.'),
-('berlin-siegessaeule-nah.jpg','Was glänzt da an der Säule?','Drei der goldenen Ringe bestehen aus alten Kanonenrohren. Schießen können sie nicht mehr, dafür glänzen sie in der Sonne. Die Goldelse obendrauf ist mehr als acht Meter groß.'),
+('berlin-siegessaeule-nah.jpg','Was glänzt da an der Säule?','Drei der goldenen Ringe bestehen aus alten Kanonenrohren. Schießen können sie nicht mehr, dafür glänzen sie in der Sonne. Die Goldelse obendrauf ist mehr als acht Meter groß. Und wer hält wohl den roten Ballon an der Schnur fest?'),
 ('berlin-muenze-kurbeln.jpg','Siebenmal kurbeln','Zahnräder, Streusel und eine lange Kurbel: Diese Maschine drückt ein neues Bild in eine kleine Münze. Dafür muss man siebenmal drehen. In Köln und in Wien haben wir auch schon solche Maschinen gefunden.')],
 wolfsburg=[
 ('wolfsburg-wer-lenkt.jpg','Ein Schild, das Fragen stellt','Wer lenkt Sie eigentlich? Das steht hier auf einem Wegweiser. Rechts am Wasser stehen riesige Buchstaben. Wir sehen sie nur von hinten. Könnt ihr das Wort trotzdem lesen?'),
@@ -359,3 +362,16 @@ zabrze=[
 ('zabrze-blumenzwerg.jpg','Ein Zwerg mit Sonnenblume','Auf dem Tisch steht ein Breslauer Zwerg aus Metall und hält eine Sonnenblume, die größer ist als sein Kopf. Unter Thadeos Arm guckt ein Hund hervor. Das ist Reksio! In Bielsko-Biała steht er aus Bronze.'),
 ('zabrze-zwerg-schaut.jpg','Darf ich auch mal?','Der Zwerg schaut Thadeo neugierig über die Schulter. Vorn steht eine kleine grüne Maschine. Sie sieht aus wie eine Pumpe, die immerzu nickt.')],
 )
+# Erzählstücke ohne Foto: Ort -> (Anker, Überschrift, Absätze, Link oder None)
+ERZAEHLT={
+'sylt':('rotes-kliff','Das Rote Kliff',[
+'Zwischen Wenningstedt und Kampen hört die Insel plötzlich auf. Da steht eine Wand aus Erde, rund 30 Meter hoch. Das ist so hoch wie ein Haus mit zehn Stockwerken. Oben wächst Gras, unten liegt der Strand. Wenn abends die Sonne tief steht, leuchtet die Wand richtig rot. An manchen Stellen liegen Dünen davor, dort seht ihr nur ein Stück.',
+'Die Erde kam mit dem Eis. Vor weit mehr als hunderttausend Jahren schob ein riesiger Gletscher Lehm, Sand und Steine aus dem Norden hierher. Als er schmolz, blieb alles liegen. Später stieg das Meer und knabberte die Kante ab. Rot ist der Lehm, weil Eisen darin steckt. Eisen rostet, genau wie ein altes Fahrrad im Regen.',
+'Seeleute kennen diese Wand schon lange. Auf einer holländischen Seekarte von 1584 steht sie als Roet Kliff. Wer sie vom Schiff aus sah, wusste sofort: Das ist Sylt.',
+'Bei Sturm holt sich das Meer immer wieder ein Stück. Darum wird seit rund fünfzig Jahren neuer Sand an den Strand gespült. Der bekommt die Wellen ab, damit das Kliff länger stehen bleibt. Klettert bitte nicht hinauf, und spielt nicht direkt unter der Wand. Dort kann Erde herunterfallen.'],None),
+'carolinensiel':('krimi','Norden, wo die Krimis spielen',[
+'Warum wir überhaupt nach Norden gefahren sind? Wegen der Bücher! Wir haben die Ostfriesenkrimis von Klaus-Peter Wolf gehört. Sie spielen genau hier, in Norden und Norddeich. Irgendwann wollten wir die Orte selbst sehen.',
+'Also haben wir uns alles angeschaut. Das Café ten Cate gibt es wirklich, und die Seehunde aus Marzipan auch. Es ist komisch und schön zugleich, wenn man einen Ort schon aus einer Geschichte kennt und dann mitten darin steht.',
+'Die Krimis sind für Große. Für Kinder schreibt Klaus-Peter Wolf zusammen mit Bettina Göschl die Reihe „Die Nordseedetektive“. Darin ziehen Emma und Lukas in ein altes Haus am Deich und lösen ihre eigenen Fälle. Diese Bücher fanden wir auch toll.',
+'Und weil das Mitraten so viel Spaß macht, soll Thadeo bald selbst ermitteln.'],('buecherregal.html#krimi','Krimi-Rätsel mit Thadeo')),
+}

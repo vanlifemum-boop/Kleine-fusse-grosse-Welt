@@ -1893,14 +1893,14 @@
     },
     {
       "file": "nordsee-watt-buddeln.jpg",
-      "place": "Nordsee",
+      "place": "Büsum",
       "alt": "Thadeo gräbt mit einer blauen Schaufel ein großes Loch im Watt, davor ein buntes Spielzeugschiff",
       "width": 1200,
       "height": 800
     },
     {
       "file": "nordsee-watt-weite.jpg",
-      "place": "Nordsee",
+      "place": "Büsum",
       "alt": "Weites Watt bei Ebbe, ganz hinten viele Menschen und vorn ein buddelndes Kind",
       "width": 958,
       "height": 1018
@@ -2146,8 +2146,8 @@
     {
       "file": "berlin-siegessaeule-nah.jpg",
       "place": "Berlin",
-      "alt": "Die Siegessäule mit der goldenen Viktoria vor Wolken",
-      "width": 742,
+      "alt": "Die Siegessäule mit der goldenen Viktoria, daneben schwebt ein roter Ballon",
+      "width": 921,
       "height": 1200
     },
     {
@@ -2170,6 +2170,20 @@
       "alt": "Thadeo lacht vor einer großen gezeichneten Maus mit grünem Anzug und Koffer",
       "width": 618,
       "height": 1050
+    },
+    {
+      "file": "genua-pool-rand.jpg",
+      "place": "Genua",
+      "alt": "Thadeo steht mit Hut und blauem Schwimmring am Rand eines Schwimmbeckens",
+      "width": 477,
+      "height": 610
+    },
+    {
+      "file": "genua-pool-schwimmen.jpg",
+      "place": "Genua",
+      "alt": "Thadeo schwimmt mit Hut und Schwimmring im Becken, dahinter liegt das Meer",
+      "width": 430,
+      "height": 570
     }
   ]
 }

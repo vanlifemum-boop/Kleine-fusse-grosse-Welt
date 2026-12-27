@@ -7,7 +7,7 @@ from daten import *
 from embleme import EMBLEM,STEMPEL
 LEBT={x[:-4] for x in os.listdir('assets/lebendig')} # Fotos mit Videoschleife, siehe werkzeug/lebendig.py
 from fotos import fotos; fotos()
-from momente import MOMENTE,SCHNITT
+from momente import MOMENTE,SCHNITT,ERZAEHLT
 from rezepte import REZEPTE
 from kueste import karte as KUESTE
 e=html.escape; Z={z['id']:z for z in ZIELE}; B={b['id']:b for b in BUECHER}
@@ -103,6 +103,7 @@ for i,b in enumerate(BUECHER):
 seite('buecherregal.html','Geschichten zum Vorlesen','Sechs Vorlesegeschichten mit Thadeo, Mama und Bobo aus Genua und Pisa. Kostenlos lesen, in kurzen Kapiteln, mit Vorlesefunktion und Nachtlicht.',f'''
 <section class="titel-himmel"><div class="container zwei"><div><h1>Geschichten, die euch mitnehmen</h1><p class="lead">Thadeo stellt kluge Fragen, Mama weiß fast alles, und Bobo ist immer dabei. Jede Geschichte spielt an einem Ort, den ihr wirklich besuchen könnt.</p></div>{foto('reisefotos/genua-bustour-bobo-angeschnallt.jpg','Thadeo hat Bobo im Bus angeschnallt','50% 40%',lazy=False)}</div></section>
 <section class="section"><div class="container"><div class="filter-zeile" role="group" aria-label="Wofür interessiert sich dein Kind?"><span>Mein Kind mag</span>{''.join(f'<button class="chip" data-mag="{k}" aria-pressed="false">{t}</button>' for k,t in (('tiere','Tiere'),('schiffe','Schiffe'),('fahrzeuge','Fahrzeuge'),('geschichte','Alte Zeiten'),('meer','Meer')))}</div><div class="regal">{''.join(f'<div data-m="{b["m"]}">{buchkarte(b)}</div>' for b in BUECHER)}</div></div></section>
+<section class="section oben-weg" id="krimi"><div class="container cta-zeile bald"><div><h2>Bald ermittelt Thadeo</h2><p class="lead">Wir denken uns gerade kleine Krimi-Rätselgeschichten für Kinder aus, zum Vorlesen und Mitraten. Auf die Idee sind wir an der Nordsee gekommen.</p></div><a class="btn btn--gold" href="ziel-carolinensiel.html#krimi">Wie es dazu kam</a></div></section>
 <section class="section blau"><div class="container drei-tipps"><div><h2>So macht Vorlesen Spaß</h2></div><div><h3>Abends vor dem Ausflug</h3><p>Erst die Geschichte, dann der Ort. Am nächsten Tag kennt euer Kind den Turm schon.</p></div><div><h3>Kapitel für Kapitel</h3><p>Ein Kapitel dauert meist nur zwei bis vier Minuten. Das passt auch vor den Mittagsschlaf.</p></div><div><h3>Mit Nachtlicht</h3><p>Der dunkle Lesemodus ist sanft für müde Augen, und die Schrift könnt ihr größer stellen.</p></div></div></section>''',js=['leser'])
 # ---------- Thadeos Welt: vom Foto zur bunten Zeichnung, eine Seite je Stadt
 from welt import WELT
@@ -142,12 +143,16 @@ def bilderbuch(i):
         else: n+=1;G[-1][2].append(fig(n,*m))
     buch=lambda F:f'<div class="bilderbuch" data-n="{len(F)}">{"".join(F)}</div>'
     return '<p class="bilderbuch-tipp">Tippt ein Bild an, dann wird die Geschichte dazu vorgelesen.</p>'+''.join(buch(F) if not k else f'<section class="etappe" id="{k}"><h3>{e(t)}</h3>{buch(F)}</section>' for k,t,F in G if F)
+def erzaehlt(i):
+    if i not in ERZAEHLT: return ''
+    k,t,P,l=ERZAEHLT[i]
+    return f'<section class="etappe" id="{k}"><h3>{e(t)}</h3><div class="erzaehltes">'+''.join(f'<p>{e(p)}</p>' for p in P)+(f'<p><a class="btn btn--hell" href="{l[0]}">{e(l[1])}</a></p>' if l else '')+'</div></section>'
 for z in ZIELE:
     er=[t for t in z['tipps'] if t['erlebt']]; no=[t for t in z['tipps'] if not t['erlebt']]; bs=[B[i] for i in z['buecher'] if B[i]['ort']==z['id']]
     nach=[(b if a==z['id'] else a,h) for a,b,h in WEGE if z['id'] in(a,b)]
     fs=[x for x in z['foto'] if 'reisefotos/'+x[0]!=z['bild']] or z['foto']
     erl=f'''<section class="section"><div class="container{" erlebt" if fs else ""}">{"<div class=polaroids>" if fs else ""}{''.join(f'<figure class="polaroid"><img src="assets/reisefotos/{f}" alt="{e(a)}" loading="lazy"><figcaption>{e(a)}</figcaption></figure>' for f,a in fs)}{"</div>" if fs else ""}<div><h2>Das haben wir erlebt</h2><p class="lead">{e(z['erlebt'])}</p>{'<h3>Diese Orte kennen wir</h3><div class="tipps eng">'+''.join(map(tipp,er))+'</div>' if er else ''}</div></div></section>''' if z['erlebt'] else ''
-    if z['id'] in MOMENTE: erl=f'<section class="section"><div class="container"><h2>Das haben wir erlebt</h2><p class="lead">{e(z["erlebt"])}</p>{KUESTE() if z["id"]=="ostsee" else ""}{bilderbuch(z["id"])}'+('<h3 class="orte-titel">Diese Orte kennen wir</h3><div class="tipps">'+''.join(map(tipp,er))+'</div>' if er else '')+'</div></section>'
+    if z['id'] in MOMENTE: erl=f'<section class="section"><div class="container"><h2>Das haben wir erlebt</h2><p class="lead">{e(z["erlebt"])}</p>{KUESTE() if z["id"]=="ostsee" else ""}{bilderbuch(z["id"])}{erzaehlt(z["id"])}'+('<h3 class="orte-titel">Diese Orte kennen wir</h3><div class="tipps">'+''.join(map(tipp,er))+'</div>' if er else '')+'</div></section>'
     st=lambda h:('%g'%h).replace('.25',' ¼').replace('.5',' ½').replace('0.75','¾').replace('.75',' ¾')
     seite(f"ziel-{z['id']}.html",f"{z['name']} mit Kindern",f"{z['name']} mit Kindern: was wir erlebt haben, kindgerechte Museen und Ausflüge mit Altersangabe, Tipps für Regen und Anreise.",f'''
 <section class="titel-himmel"><div class="container zwei"><div><p class="ort-zeile"><a href="ziele.html">Alle Reiseziele</a></p><h1>{z['name']}</h1><p class="lead"><strong>{e(z['claim'])}.</strong> {e(z['text'])}</p><p class="knoepfe"><a class="btn btn--primary" href="reiseplaner.html?ziel={z['id']}">Reise hierher planen</a><a class="btn btn--hell" href="weltkarte.html#{z['id']}">Auf der Weltkarte</a>{WL(z['id'])}</p></div>{zbild(z,z['foto'][0][1] if z['foto'] else z['name']+' auf der Karte',False)}</div></section>

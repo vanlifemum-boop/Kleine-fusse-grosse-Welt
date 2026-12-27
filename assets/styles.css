@@ -231,3 +231,7 @@ video.lebt{display:block;max-width:100%}
 @media(prefers-reduced-motion:reduce){.kw-punkt::before,.kw-punkt svg{animation:none}}
 .kw-blase em{font:500 .95rem/1.2 var(--text);color:var(--tinte2);margin-left:.45em}.kw-blase em:empty{display:none}.kw-blase.tief{z-index:4}.kw-blase.tief::after{bottom:auto;top:calc(var(--lang,16px)*-1);width:26px;height:calc(var(--lang,16px) + 4px);transform:none;border-radius:0;clip-path:polygon(50% 0,56% 0,100% 100%,0 100%)}
 .kw-leiste,.kw-fahrt{transition:opacity .3s}@media(max-width:860px){.kw-buehne:has(.kw-blase.tief:not([hidden])) :is(.kw-leiste,.kw-fahrt){opacity:0;pointer-events:none}}@media(min-width:861px){.kw-blase.tief{width:min(88vw,520px)}}
+/* Erzählstück ohne Foto und Ankündigung */
+.erzaehltes{max-width:42rem}.erzaehltes p{margin:0 0 1.1rem;font-size:1.12rem;line-height:1.65}.erzaehltes p:last-child{margin:0}
+.etappe+.orte-titel{margin-top:clamp(2.6rem,5vw,4.4rem)}
+.bald{background:var(--luft);border-radius:32px;padding:clamp(1.8rem,4vw,3.2rem);scroll-margin-top:70px}.bald h2{margin-top:0}#krimi{scroll-margin-top:70px}

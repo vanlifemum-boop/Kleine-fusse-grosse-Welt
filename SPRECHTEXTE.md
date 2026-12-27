@@ -381,7 +381,7 @@ Thadeo: 2168 Zeichen, Mama: 16122 Zeichen, Bobo: 9977 Zeichen.
 
 # Bilderbuch auf den Seiten der Reiseziele
 
-Wird beim Antippen eines Bildes vorgelesen. Zusammen 56181 Zeichen.
+Wird beim Antippen eines Bildes vorgelesen. Zusammen 56694 Zeichen.
 
 ## Bodensee
 
@@ -422,8 +422,8 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 56181 Zeichen.
 
 | Dateiname | Text |
 |---|---|
-| `cuxhaven-moment-1.mp3` | Eine Badewanne im Watt. Thadeo gräbt, und das Loch läuft ganz von allein voll. Im Schlick steckt nämlich überall Wasser. Blaue Schaufel, grüne Schaufel und ein buntes Schiff: Jetzt kann die Reise losgehen. |
-| `cuxhaven-moment-2.mp3` | Wo ist das Meer?. Es ist Ebbe, und das Wasser ist weit weggelaufen. Die kleinen Punkte ganz hinten sind Menschen. Sie spazieren auf dem Meeresboden. Und rechts in der Pfütze buddelt jemand. Erkennt ihr ihn? |
+| `cuxhaven-moment-1.mp3` | Eine Badewanne im Watt. In Büsum gibt es Matsch, so weit man schaut. Thadeo gräbt, und das Loch läuft ganz von allein voll. Im Schlick steckt nämlich überall Wasser. Blaue Schaufel, grüne Schaufel und ein buntes Schiff: Jetzt kann die Reise losgehen. |
+| `cuxhaven-moment-2.mp3` | Wo ist das Meer?. In Büsum ist gerade Ebbe, und das Wasser ist weit weggelaufen. Die kleinen Punkte ganz hinten sind Menschen. Sie spazieren auf dem Meeresboden. Und rechts in der Pfütze buddelt jemand. Erkennt ihr ihn? |
 | `cuxhaven-moment-3.mp3` | Ein Wikingermädchen aus Holz. Es hat gelbe Zöpfe, einen Helm mit Hörnern und ein eigenes Schiff. Die echten Wikinger trugen wahrscheinlich gar keine Hörner. Das haben sich Leute erst viel später ausgedacht. |
 | `cuxhaven-moment-4.mp3` | Der Kapitän macht Pause. Weiße Mütze, goldener Anker: So sieht ein Kapitän aus. Auch wenn sein Schiff gerade ein Auto ist. Und jeder Kapitän braucht unterwegs etwas zu essen. |
 
@@ -716,9 +716,11 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 56181 Zeichen.
 | `genua-moment-6.mp3` | Bobo ist angeschnallt. Im Bus ohne Dach fährt der Wind mit. Bobo sitzt auf seinem eigenen Platz, und der Gurt ist zu. Sicher ist sicher. |
 | `genua-moment-7.mp3` | Fenster ohne Scheibe. Wo sonst Glas ist, sind hier nur zwei gelbe Stangen. So hört und riecht man die ganze Stadt: Roller, Kaffee und das Meer. |
 | `genua-moment-8.mp3` | Der Hai passt auf. In Italien heißen die Strandbäder Bagni. Hier ist der Strand grau und voller kleiner Steine. Der Hai mit den großen Zähnen ist zum Glück nur eine Tasche. |
-| `genua-moment-9.mp3` | Eine Maus mit Koffer. Das ist Geronimo Stilton. Er trägt einen grünen Anzug und einen roten Schlips, und in Italien stehen seine Bücher in vielen Kinderzimmern. Unten steht auf Italienisch: Mach ein Selfie mit mir! Thadeo stand sofort daneben. |
-| `genua-moment-10.mp3` | Ein Puzzle ohne Schachtel. Auf diesem Bildschirm schiebt man die Teile mit den Fingern hin und her. Thadeo braucht dafür beide Hände. Auf dem Schirm daneben ist ein Steuerrad. Was für ein Bild wird es wohl? |
-| `genua-moment-11.mp3` | Eine Burg auf dem Berg. In Noli liegen die Fischerboote am Strand, gleich neben den Palmen. Oben steht eine alte Burg, und ihre Mauer läuft den Hang hinunter bis in die Stadt. Früher war das kleine Noli ein eigenes Land mit eigenen Schiffen. Wie viele Türme zählt ihr? |
+| `genua-moment-9.mp3` | Erst mal gucken. Der Hut sitzt, und der blaue Schwimmring wartet schon. Thadeo steht an der Leiter und überlegt noch. Das Becken ist mit lauter winzigen Steinchen ausgelegt, blau und weiß. Wer geht zuerst hinein? |
+| `genua-moment-10.mp3` | Schwimmen mit Hut. Der Hut bleibt auf, auch im Wasser. Gleich hinter dem Zaun beginnt das richtige Meer, und ganz weit draußen fährt ein Segelboot. Wie viele Fähnchen flattern über dem Becken? |
+| `genua-moment-11.mp3` | Eine Maus mit Koffer. Das ist Geronimo Stilton. Er trägt einen grünen Anzug und einen roten Schlips, und in Italien stehen seine Bücher in vielen Kinderzimmern. Unten steht auf Italienisch: Mach ein Selfie mit mir! Thadeo stand sofort daneben. |
+| `genua-moment-12.mp3` | Ein Puzzle ohne Schachtel. Auf diesem Bildschirm schiebt man die Teile mit den Fingern hin und her. Thadeo braucht dafür beide Hände. Auf dem Schirm daneben ist ein Steuerrad. Was für ein Bild wird es wohl? |
+| `genua-moment-13.mp3` | Eine Burg auf dem Berg. In Noli liegen die Fischerboote am Strand, gleich neben den Palmen. Oben steht eine alte Burg, und ihre Mauer läuft den Hang hinunter bis in die Stadt. Früher war das kleine Noli ein eigenes Land mit eigenen Schiffen. Wie viele Türme zählt ihr? |
 
 ## Paris
 
@@ -789,7 +791,7 @@ Wird beim Antippen eines Bildes vorgelesen. Zusammen 56181 Zeichen.
 | `berlin-moment-1.mp3` | Vier Pferde auf dem Tor. Die Ampel ist rot, also haben wir Zeit zum Gucken. Oben auf dem Brandenburger Tor steht ein Wagen mit vier grünen Pferden. Grün sind sie, weil Kupfer an der Luft mit den Jahren die Farbe wechselt. |
 | `berlin-moment-2.mp3` | Die goldene Frau im Abendlicht. Vorn der Camper, dahinter die Siegessäule. Ganz oben steht Viktoria. Die Berliner nennen sie Goldelse. Zusammen mit der Säule ist sie 67 Meter hoch. |
 | `berlin-moment-3.mp3` | 285 Stufen später. Geschafft! Einen Aufzug gibt es nicht, also sind wir im Kreis nach oben gestiegen. Jetzt steht die Goldelse direkt über uns. Man sieht sogar die Falten in ihrem Kleid. |
-| `berlin-moment-4.mp3` | Was glänzt da an der Säule?. Drei der goldenen Ringe bestehen aus alten Kanonenrohren. Schießen können sie nicht mehr, dafür glänzen sie in der Sonne. Die Goldelse obendrauf ist mehr als acht Meter groß. |
+| `berlin-moment-4.mp3` | Was glänzt da an der Säule?. Drei der goldenen Ringe bestehen aus alten Kanonenrohren. Schießen können sie nicht mehr, dafür glänzen sie in der Sonne. Die Goldelse obendrauf ist mehr als acht Meter groß. Und wer hält wohl den roten Ballon an der Schnur fest? |
 | `berlin-moment-5.mp3` | Siebenmal kurbeln. Zahnräder, Streusel und eine lange Kurbel: Diese Maschine drückt ein neues Bild in eine kleine Münze. Dafür muss man siebenmal drehen. In Köln und in Wien haben wir auch schon solche Maschinen gefunden. |
 
 ## Wolfsburg
