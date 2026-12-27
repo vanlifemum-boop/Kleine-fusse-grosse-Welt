@@ -362,16 +362,28 @@ zabrze=[
 ('zabrze-blumenzwerg.jpg','Ein Zwerg mit Sonnenblume','Auf dem Tisch steht ein Breslauer Zwerg aus Metall und hält eine Sonnenblume, die größer ist als sein Kopf. Unter Thadeos Arm guckt ein Hund hervor. Das ist Reksio! In Bielsko-Biała steht er aus Bronze.'),
 ('zabrze-zwerg-schaut.jpg','Darf ich auch mal?','Der Zwerg schaut Thadeo neugierig über die Schulter. Vorn steht eine kleine grüne Maschine. Sie sieht aus wie eine Pumpe, die immerzu nickt.')],
 )
-# Erzählstücke ohne Foto: Ort -> (Anker, Überschrift, Absätze, Link oder None)
+# Erzählstücke ohne Foto. Je Ort eine Liste: Anker, Überschrift, Absätze, dazu wahlweise Link, Bild ('autozug' oder 'wegkarte') und vor=True (steht vor den Fotos)
 ERZAEHLT={
-'sylt':('rotes-kliff','Das Rote Kliff',[
+'sylt':[dict(k='autozug',t='Das Auto fährt Zug',vor=True,bild='autozug',P=[
+'Nach Sylt führt keine Straße. Darum nimmt das Auto den Zug! In Niebüll rollt man über eine Rampe auf einen langen Waggon, manchmal sogar hinauf in die obere Etage. Dann heißt es: Motor aus, Handbremse an, sitzen bleiben.',
+'Und schon geht es los. Wir sitzen im eigenen Auto, und trotzdem fährt jemand anderes. Auf dem Hindenburgdamm gibt es links und rechts nur noch Wasser. Oder Watt, wenn gerade Ebbe ist. Nach ungefähr 35 Minuten sind wir in Westerland.',
+'Für uns war das ein tolles Erlebnis. Der Urlaub fing schon auf dem Zug an.']),
+dict(k='faehre',t='Und dann aufs Schiff',bild='wegkarte',l=('ziel-billund.html','Weiter ins Legoland'),P=[
+'Von Sylt sind wir später weitergefahren bis nach Dänemark. Dafür muss man gar nicht wieder über den Damm zurück. Ganz im Norden der Insel, in List, wartet die Autofähre.',
+'Etwa 40 Minuten dauert die Fahrt über das Meer. Dann kommt man auf der dänischen Insel Rømø an. Von dort führt ein langer Damm hinüber zum Festland, und auf dem dürfen Autos selbst fahren.',
+'Unser Ziel war das Legoland in Billund. Zug, Schiff und Straße, alles in einem Urlaub!']),
+dict(k='rotes-kliff',t='Das Rote Kliff',P=[
 'Zwischen Wenningstedt und Kampen hört die Insel plötzlich auf. Da steht eine Wand aus Erde, rund 30 Meter hoch. Das ist so hoch wie ein Haus mit zehn Stockwerken. Oben wächst Gras, unten liegt der Strand. Wenn abends die Sonne tief steht, leuchtet die Wand richtig rot. An manchen Stellen liegen Dünen davor, dort seht ihr nur ein Stück.',
 'Die Erde kam mit dem Eis. Vor weit mehr als hunderttausend Jahren schob ein riesiger Gletscher Lehm, Sand und Steine aus dem Norden hierher. Als er schmolz, blieb alles liegen. Später stieg das Meer und knabberte die Kante ab. Rot ist der Lehm, weil Eisen darin steckt. Eisen rostet, genau wie ein altes Fahrrad im Regen.',
 'Seeleute kennen diese Wand schon lange. Auf einer holländischen Seekarte von 1584 steht sie als Roet Kliff. Wer sie vom Schiff aus sah, wusste sofort: Das ist Sylt.',
-'Bei Sturm holt sich das Meer immer wieder ein Stück. Darum wird seit rund fünfzig Jahren neuer Sand an den Strand gespült. Der bekommt die Wellen ab, damit das Kliff länger stehen bleibt. Klettert bitte nicht hinauf, und spielt nicht direkt unter der Wand. Dort kann Erde herunterfallen.'],None),
-'carolinensiel':('krimi','Norden, wo die Krimis spielen',[
+'Bei Sturm holt sich das Meer immer wieder ein Stück. Darum wird seit rund fünfzig Jahren neuer Sand an den Strand gespült. Der bekommt die Wellen ab, damit das Kliff länger stehen bleibt. Klettert bitte nicht hinauf, und spielt nicht direkt unter der Wand. Dort kann Erde herunterfallen.'])],
+'billund':[dict(k='anfahrt',t='Zug, Schiff, Straße',bild='wegkarte',l=('ziel-sylt.html#autozug','So war es auf dem Autozug'),P=[
+'Wir kamen von Sylt. Dorthin war unser Auto schon mit dem Zug gefahren. Danach nahm es das Schiff: In List rollten wir auf die Fähre, und auf der dänischen Insel Rømø rollten wir wieder herunter.',
+'Erst dann durfte es selbst wieder fahren, quer durchs Land bis nach Billund. Dort waren wir mit dem Auto auf dem Campingplatz.',
+'Ein Auto, das zweimal mitfahren darf, bevor es selbst fährt. Das gibt es auch nicht jeden Tag.'])],
+'carolinensiel':[dict(k='krimi',t='Norden, wo die Krimis spielen',l=('buecherregal.html#krimi','Krimi-Rätsel mit Thadeo'),P=[
 'Warum wir überhaupt nach Norden gefahren sind? Wegen der Bücher! Wir haben die Ostfriesenkrimis von Klaus-Peter Wolf gehört. Sie spielen genau hier, in Norden und Norddeich. Irgendwann wollten wir die Orte selbst sehen.',
 'Also haben wir uns alles angeschaut. Das Café ten Cate gibt es wirklich, und die Seehunde aus Marzipan auch. Es ist komisch und schön zugleich, wenn man einen Ort schon aus einer Geschichte kennt und dann mitten darin steht.',
 'Die Krimis sind für Große. Für Kinder schreibt Klaus-Peter Wolf zusammen mit Bettina Göschl die Reihe „Die Nordseedetektive“. Darin ziehen Emma und Lukas in ein altes Haus am Deich und lösen ihre eigenen Fälle. Diese Bücher fanden wir auch toll.',
-'Und weil das Mitraten so viel Spaß macht, soll Thadeo bald selbst ermitteln.'],('buecherregal.html#krimi','Krimi-Rätsel mit Thadeo')),
+'Und weil das Mitraten so viel Spaß macht, soll Thadeo bald selbst ermitteln.'])],
 }

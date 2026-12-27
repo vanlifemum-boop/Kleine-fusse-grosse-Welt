@@ -10,6 +10,7 @@ from fotos import fotos; fotos()
 from momente import MOMENTE,SCHNITT,ERZAEHLT
 from rezepte import REZEPTE
 from kueste import karte as KUESTE
+from reiseweg import wegkarte,autozug
 e=html.escape; Z={z['id']:z for z in ZIELE}; B={b['id']:b for b in BUECHER}
 NAV=[('reiseplaner.html','Reiseplaner'),('ziele.html','Reiseziele'),('buecherregal.html','Geschichten'),('weltkarte.html','Weltkarte'),('ausmalbilder.html','Ausmalen')]
 MEHR=[('thadeos-welt.html','Thadeos Welt'),('camper.html','Camperabenteuer'),('rezepte.html','Camperküche'),('reisen.html','Traumreisen'),('reisearten.html','Unterwegs mit …'),('ratgeber.html','Ratgeber'),('videos.html','Videos'),('shop.html','Shop'),('ueber-uns.html','Über uns')]
@@ -143,16 +144,18 @@ def bilderbuch(i):
         else: n+=1;G[-1][2].append(fig(n,*m))
     buch=lambda F:f'<div class="bilderbuch" data-n="{len(F)}">{"".join(F)}</div>'
     return '<p class="bilderbuch-tipp">Tippt ein Bild an, dann wird die Geschichte dazu vorgelesen.</p>'+''.join(buch(F) if not k else f'<section class="etappe" id="{k}"><h3>{e(t)}</h3>{buch(F)}</section>' for k,t,F in G if F)
-def erzaehlt(i):
-    if i not in ERZAEHLT: return ''
-    k,t,P,l=ERZAEHLT[i]
-    return f'<section class="etappe" id="{k}"><h3>{e(t)}</h3><div class="erzaehltes">'+''.join(f'<p>{e(p)}</p>' for p in P)+(f'<p><a class="btn btn--hell" href="{l[0]}">{e(l[1])}</a></p>' if l else '')+'</div></section>'
+def erzaehlt(i,vor=False):
+    def st(q):
+        l,b=q.get('l'),q.get('bild');txt='<div class="erzaehltes">'+''.join(f'<p>{e(p)}</p>' for p in q['P'])+(f'<p><a class="btn btn--hell" href="{l[0]}">{e(l[1])}</a></p>' if l else '')+'</div>'
+        if b=='wegkarte': txt=f'<div class="mit-karte">{txt}{wegkarte("ziel-"+i+".html")}</div>'
+        return (autozug() if b=='autozug' else '')+f'<section class="etappe" id="{q["k"]}"><h3>{e(q["t"])}</h3>{txt}</section>'
+    return ''.join(st(q) for q in ERZAEHLT.get(i,[]) if q.get('vor',False)==vor)
 for z in ZIELE:
     er=[t for t in z['tipps'] if t['erlebt']]; no=[t for t in z['tipps'] if not t['erlebt']]; bs=[B[i] for i in z['buecher'] if B[i]['ort']==z['id']]
     nach=[(b if a==z['id'] else a,h) for a,b,h in WEGE if z['id'] in(a,b)]
     fs=[x for x in z['foto'] if 'reisefotos/'+x[0]!=z['bild']] or z['foto']
     erl=f'''<section class="section"><div class="container{" erlebt" if fs else ""}">{"<div class=polaroids>" if fs else ""}{''.join(f'<figure class="polaroid"><img src="assets/reisefotos/{f}" alt="{e(a)}" loading="lazy"><figcaption>{e(a)}</figcaption></figure>' for f,a in fs)}{"</div>" if fs else ""}<div><h2>Das haben wir erlebt</h2><p class="lead">{e(z['erlebt'])}</p>{'<h3>Diese Orte kennen wir</h3><div class="tipps eng">'+''.join(map(tipp,er))+'</div>' if er else ''}</div></div></section>''' if z['erlebt'] else ''
-    if z['id'] in MOMENTE: erl=f'<section class="section"><div class="container"><h2>Das haben wir erlebt</h2><p class="lead">{e(z["erlebt"])}</p>{KUESTE() if z["id"]=="ostsee" else ""}{bilderbuch(z["id"])}{erzaehlt(z["id"])}'+('<h3 class="orte-titel">Diese Orte kennen wir</h3><div class="tipps">'+''.join(map(tipp,er))+'</div>' if er else '')+'</div></section>'
+    if z['id'] in MOMENTE: erl=f'<section class="section"><div class="container"><h2>Das haben wir erlebt</h2><p class="lead">{e(z["erlebt"])}</p>{KUESTE() if z["id"]=="ostsee" else ""}{erzaehlt(z["id"],True)}{bilderbuch(z["id"])}{erzaehlt(z["id"])}'+('<h3 class="orte-titel">Diese Orte kennen wir</h3><div class="tipps">'+''.join(map(tipp,er))+'</div>' if er else '')+'</div></section>'
     st=lambda h:('%g'%h).replace('.25',' ¼').replace('.5',' ½').replace('0.75','¾').replace('.75',' ¾')
     seite(f"ziel-{z['id']}.html",f"{z['name']} mit Kindern",f"{z['name']} mit Kindern: was wir erlebt haben, kindgerechte Museen und Ausflüge mit Altersangabe, Tipps für Regen und Anreise.",f'''
 <section class="titel-himmel"><div class="container zwei"><div><p class="ort-zeile"><a href="ziele.html">Alle Reiseziele</a></p><h1>{z['name']}</h1><p class="lead"><strong>{e(z['claim'])}.</strong> {e(z['text'])}</p><p class="knoepfe"><a class="btn btn--primary" href="reiseplaner.html?ziel={z['id']}">Reise hierher planen</a><a class="btn btn--hell" href="weltkarte.html#{z['id']}">Auf der Weltkarte</a>{WL(z['id'])}</p></div>{zbild(z,z['foto'][0][1] if z['foto'] else z['name']+' auf der Karte',False)}</div></section>
